@@ -12,4 +12,4 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 
 ## Adding a source
 
-Copy [`templates/source-notes.md`](../templates/source-notes.md) to `sources/<platform>/YYYY-MM-DD-<creator>-<topic>.md`, then add a row above.
+Copy [`templates/source-notes.md`](../templates/source-notes.md) to `sources/<platform>/YYYY-MM-DD-<creator>-<topic>.md`, then add a row above and run `python3 scripts/build_index.py`.

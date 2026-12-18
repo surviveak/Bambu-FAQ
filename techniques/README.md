@@ -12,4 +12,5 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 1. Copy [`templates/technique.md`](../templates/technique.md) to `techniques/<category>/<technique>/README.md`.
 2. Put its diagrams and animations in an `images/` folder beside it.
-3. Link the source notes, and add the guide to this index.
+3. Link the source notes, and add the guide to this list.
+4. Run `python3 scripts/build_index.py` to update [INDEX.md](../INDEX.md).

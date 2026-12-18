@@ -1,6 +1,6 @@
 # Bambu Lab H2C FAQ
 
-[← Repo home](../README.md)
+[← Repo home](../README.md) · [Full index](../INDEX.md)
 
 A community-maintained FAQ focused on the **Bambu Lab H2C**, Vortek, AMS/FTS, Bambu Studio, filament profiles, materials, maintenance, and print optimization.
 
