@@ -1,6 +1,6 @@
 # Supports
 
-[← FAQ home](../README.md)
+[← FAQ home](README.md) · [Repo home](../README.md)
 
 ## Q008 — What is “Support for PLA”?
 

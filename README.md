@@ -1,33 +1,38 @@
-# Bambu Lab H2C FAQ
+# 3D Printing Knowledge Base
 
-A community-maintained FAQ focused on the **Bambu Lab H2C**, Vortek, AMS/FTS, Bambu Studio, filament profiles, materials, maintenance, and print optimization.
+Notes, FAQs and technique guides for 3D design and printing, mostly on Bambu Lab printers.
 
-> **Status:** Initial FAQ assembled from hands-on questions and research. Bambu Studio, firmware, and accessory behavior can change; version-sensitive entries should be rechecked against current Bambu documentation.
+## Sections
 
-## FAQ categories
+| Section | What's in it |
+|---|---|
+| [Bambu FAQ](bambu-faq/README.md) | Q&A for the Bambu Lab H2C, Vortek, AMS/FTS, Bambu Studio, materials and maintenance. |
+| [Techniques](techniques/README.md) | One guide per technique or problem, with original diagrams and animations. |
+| [Sources](sources/README.md) | Timestamped notes on the videos and articles the guides are built from. |
+| [Templates](templates/) | Starting points for new technique guides and source notes. |
 
-- [H2C & Vortek](faq/h2c-vortek.md)
-- [AMS, FTS & filament routing](faq/ams-routing.md)
-- [Bambu Studio & model editing](faq/bambu-studio.md)
-- [Filaments & materials](faq/materials.md)
-- [TPU & flexible filament](faq/tpu.md)
-- [Profiles & calibration](faq/profiles-calibration.md)
-- [Supports](faq/supports.md)
-- [Maintenance & troubleshooting](faq/maintenance.md)
-- [Speed & optimization](faq/speed-optimization.md)
-- [Accessories & hardware](faq/accessories.md)
+## Layout
+
+```
+bambu-faq/                 FAQ pages, grouped by topic
+techniques/
+  <category>/
+    <technique>/
+      README.md            the guide
+      images/              diagrams, renders, animations for this guide
+sources/
+  instagram/               YYYY-MM-DD-<creator>-<topic>.md
+  youtube/, web/, ...      added as needed
+templates/
+```
 
 ## Conventions
 
-Original question IDs (Q001, Q002, etc.) are retained as stable references even though questions are now grouped by topic.
-
-## Important note
-
-Settings in this FAQ are starting points, not universal guarantees. Filament formulation, moisture, nozzle diameter, hotend type, firmware, Bambu Studio version, model geometry, and ambient conditions can all change the result.
-
-## Sources
-
-Where manufacturer-specific settings are quoted, prefer the manufacturer's current documentation and downloadable presets. Useful starting points include the [Bambu Lab H2C product/documentation ecosystem](https://bambulab.com/) and [Overture preset documentation](https://wiki.overture3d.com/en/Basics/OverturePreset).
+- **File names:** lowercase, hyphens, no spaces (`elephant-foot`, not `Elephant Foot`).
+- **Technique categories:** `print-quality`, `slicer-settings`, `materials`, `design-for-printing`, `modeling`, `texturing-rendering`. Add a new one only when several guides need it.
+- **Sources stay paraphrased:** source notes summarize and credit the creator with a link. They are not verbatim transcripts.
+- **Each guide links its sources,** and each source note links back to the guides built from it.
+- **Settings are starting points.** Note the printer, slicer version and material where they matter.
 
 ## Contributing
 

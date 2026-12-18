@@ -1,0 +1,15 @@
+# Sources
+
+[← Repo home](../README.md)
+
+Paraphrased, timestamped notes on the videos and articles the technique guides are built from. Each note credits the creator and links the original.
+
+## Instagram
+
+| Date captured | Creator | Topic | Used in |
+|---|---|---|---|
+| 2026-12-18 | @deep3dprint | [Elephant foot (Deep Fix #10)](instagram/2026-12-18-deep3dprint-elephant-foot.md) | Elephant foot guide (in progress) |
+
+## Adding a source
+
+Copy [`templates/source-notes.md`](../templates/source-notes.md) to `sources/<platform>/YYYY-MM-DD-<creator>-<topic>.md`, then add a row above.

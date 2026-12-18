@@ -1,6 +1,6 @@
 # Bambu Studio & Model Editing
 
-[← FAQ home](../README.md)
+[← FAQ home](README.md) · [Repo home](../README.md)
 
 ## Q001 — Where do I change bed temperature?
 

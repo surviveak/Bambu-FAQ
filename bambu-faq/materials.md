@@ -1,6 +1,6 @@
 # Filaments & Materials
 
-[← FAQ home](../README.md)
+[← FAQ home](README.md) · [Repo home](../README.md)
 
 ## Q019–Q021 — How should third-party filament be configured?
 

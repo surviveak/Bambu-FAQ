@@ -1,6 +1,6 @@
 # TPU & Flexible Filament
 
-[← FAQ home](../README.md)
+[← FAQ home](README.md) · [Repo home](../README.md)
 
 ## Q064–Q069 — TPU routing and Feed Assist
 

@@ -1,6 +1,6 @@
 # AMS, FTS & Filament Routing
 
-[← FAQ home](../README.md)
+[← FAQ home](README.md) · [Repo home](../README.md)
 
 ## Q009 — How should TPU be routed?
 

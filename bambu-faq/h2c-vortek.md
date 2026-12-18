@@ -1,6 +1,6 @@
 # H2C & Vortek
 
-[← FAQ home](../README.md)
+[← FAQ home](README.md) · [Repo home](../README.md)
 
 ## Q004–Q007 — How does H2C multicolor printing work?
 

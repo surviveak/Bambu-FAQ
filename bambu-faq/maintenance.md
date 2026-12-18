@@ -1,6 +1,6 @@
 # Maintenance & Troubleshooting
 
-[← FAQ home](../README.md)
+[← FAQ home](README.md) · [Repo home](../README.md)
 
 ## Q014 — How often should I maintain the H2C?
 

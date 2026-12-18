@@ -1,6 +1,6 @@
 # Accessories & Hardware
 
-[← FAQ home](../README.md)
+[← FAQ home](README.md) · [Repo home](../README.md)
 
 ## Q030 — Can the H2 Series cutting upgrade draw with pens/markers?
 

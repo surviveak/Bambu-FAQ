@@ -1,6 +1,6 @@
 # Profiles & Calibration
 
-[← FAQ home](../README.md)
+[← FAQ home](README.md) · [Repo home](../README.md)
 
 ## Q022 — How do I create a custom filament preset?
 

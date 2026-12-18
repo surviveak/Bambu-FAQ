@@ -1,6 +1,6 @@
 # Speed & Optimization
 
-[← FAQ home](../README.md)
+[← FAQ home](README.md) · [Repo home](../README.md)
 
 ## Q026 — Why doesn't increasing mm/s always make the printer faster?
 
