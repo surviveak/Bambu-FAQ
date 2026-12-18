@@ -5,12 +5,12 @@ creator: "@deep3dprint (Instagram)"
 format: Instagram reel, ~1:58, burned-in captions, labeled "AI content" by Instagram
 captured: 2026-12-18
 topic: [3d-printing, first-layer, elephant-foot, PLA, slicer-settings]
-used_in: []            # elephant foot guide in progress
+used_in: [../../techniques/print-quality/elephant-foot/README.md]
 ---
 
 # Source notes: Elephant foot (Deep Fix #10)
 
-[← Sources](../README.md)
+[← Sources](../README.md) · Used in: [Elephant foot guide](../../techniques/print-quality/elephant-foot/README.md)
 
 Timestamped notes from the reel by **@deep3dprint**, written as paraphrase rather than a verbatim transcript.
 Captions and on-screen cards were read frame by frame. Every value is listed as it appeared on screen.

@@ -6,7 +6,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 ## Print quality
 
-- Elephant foot — *guide in progress* · [source notes](../sources/instagram/2026-12-18-deep3dprint-elephant-foot.md)
+- [Elephant foot](print-quality/elephant-foot/README.md): lip at the base of prints. Five fixes, with diagrams and an animation.
 
 ## Adding a guide
 
