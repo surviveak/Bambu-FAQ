@@ -8,6 +8,10 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 - [Elephant foot](print-quality/elephant-foot/README.md): lip at the base of prints. Five fixes, with diagrams and an animation.
 
+## Design for printing
+
+- [Dual-view illusion](design-for-printing/dual-view-illusion/README.md): one print that shows a shape from the front and a word from above. Includes a build123d example model.
+
 ## Materials
 
 - [Clear PETG](materials/clear-petg/README.md): print see-through PETG parts by closing the air gaps between lines.
