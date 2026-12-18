@@ -12,6 +12,10 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 - [Clear PETG](materials/clear-petg/README.md): print see-through PETG parts by closing the air gaps between lines.
 
+## Slicer settings
+
+- [Easy support removal](slicer-settings/easy-support-removal/README.md): support settings that release cleanly without wrecking the underside, plus the multi-material interface trick.
+
 ## Adding a guide
 
 1. Copy [`templates/technique.md`](../templates/technique.md) to `techniques/<category>/<technique>/README.md`.

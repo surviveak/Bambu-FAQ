@@ -10,6 +10,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 |---|---|---|---|
 | 2026-12-18 | @deep3dprint | [Elephant foot (Deep Fix #10)](instagram/2026-12-18-deep3dprint-elephant-foot.md) | [Elephant foot guide](../techniques/print-quality/elephant-foot/README.md) |
 | 2026-12-18 | @sovynx3d | [Clear PETG that looks like glass](instagram/2026-12-18-sovynx3d-clear-petg.md) | [Clear PETG guide](../techniques/materials/clear-petg/README.md) |
+| 2026-12-18 | @impressionado3d | [Supports that come off easily](instagram/2026-12-18-impressionado3d-easy-support-removal.md) | [Easy support removal guide](../techniques/slicer-settings/easy-support-removal/README.md) |
 
 ## Adding a source
 
