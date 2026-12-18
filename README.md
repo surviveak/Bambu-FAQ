@@ -4,6 +4,25 @@ Notes, FAQs and technique guides for 3D design and printing, mostly on Bambu Lab
 
 **[📇 Full index of every document and FAQ question →](INDEX.md)**
 
+## FAQs
+
+Quick answers on the Bambu Lab H2C, AMS, Bambu Studio, materials and more. [All FAQ topics →](bambu-faq/README.md)
+
+<!-- FAQ:START -->
+| Topic | Entries |
+|---|---|
+| [H2C & Vortek](bambu-faq/h2c-vortek.md) | 10 |
+| [AMS, FTS & filament routing](bambu-faq/ams-routing.md) | 10 |
+| [Bambu Studio & model editing](bambu-faq/bambu-studio.md) | 16 |
+| [Filaments & materials](bambu-faq/materials.md) | 13 |
+| [TPU & flexible filament](bambu-faq/tpu.md) | 6 |
+| [Profiles & calibration](bambu-faq/profiles-calibration.md) | 13 |
+| [Supports](bambu-faq/supports.md) | 3 |
+| [Maintenance & troubleshooting](bambu-faq/maintenance.md) | 7 |
+| [Speed & optimization](bambu-faq/speed-optimization.md) | 8 |
+| [Accessories & hardware](bambu-faq/accessories.md) | 6 |
+<!-- FAQ:END -->
+
 ## Sections
 
 | Section | What's in it |

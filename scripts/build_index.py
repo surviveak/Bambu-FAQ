@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild INDEX.md from the docs in this repo.
+"""Rebuild INDEX.md and the FAQ table on README.md from the docs in this repo.
 
 Run from the repo root:  python3 scripts/build_index.py
 """
@@ -105,6 +105,19 @@ def main():
         rel = p.relative_to(ROOT).as_posix()
         t = (fm.get("title") or title_of(text)).replace("Source notes: ", "")
         lines.append(f"| {fm.get('captured', '')} | {fm.get('creator', '')} | [{t}]({rel}) |")
+
+    # FAQ section on the main README, between the FAQ:START / FAQ:END markers
+    readme = ROOT / "README.md"
+    rtext = readme.read_text()
+    if "<!-- FAQ:START -->" in rtext:
+        rows = ["| Topic | Entries |", "|---|---|"]
+        for name, file in faq_order():
+            p = ROOT / "bambu-faq" / file
+            n = sum(1 for h, _ in h2s(p.read_text()) if h not in SKIP_H2)
+            rows.append(f"| [{name}](bambu-faq/{file}) | {n} |")
+        block = "<!-- FAQ:START -->\n" + "\n".join(rows) + "\n<!-- FAQ:END -->"
+        rtext = re.sub(r"<!-- FAQ:START -->.*?<!-- FAQ:END -->", lambda m: block, rtext, flags=re.S)
+        readme.write_text(rtext)
 
     (ROOT / "INDEX.md").write_text("\n".join(lines).rstrip() + "\n")
     print(f"INDEX.md: {len(tech)} techniques, {len(faq_order())} FAQ pages")
