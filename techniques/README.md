@@ -8,6 +8,10 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 - [Elephant foot](print-quality/elephant-foot/README.md): lip at the base of prints. Five fixes, with diagrams and an animation.
 
+## Materials
+
+- [Clear PETG](materials/clear-petg/README.md): print see-through PETG parts by closing the air gaps between lines.
+
 ## Adding a guide
 
 1. Copy [`templates/technique.md`](../templates/technique.md) to `techniques/<category>/<technique>/README.md`.
