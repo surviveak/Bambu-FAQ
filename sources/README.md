@@ -14,6 +14,12 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | 2026-12-18 | @3d.printer.gear | [Dual-view illusion with Mesh Boolean](instagram/2026-12-18-3dprintergear-dual-view-illusion.md) | [Dual-view illusion guide](../techniques/design-for-printing/dual-view-illusion/README.md) |
 | 2026-12-18 | @splitmold.3d | [Concrete planters from one printed master](instagram/2026-12-18-splitmold3d-concrete-planter-mold.md) | [Concrete planter molds guide](../techniques/design-for-printing/concrete-planter-molds/README.md) |
 
+## Web
+
+| Date captured | Creator | Topic | Used in |
+|---|---|---|---|
+| 2026-12-18 | AI search answer (pasted) | [Dip-and-dry hard coatings, fact-checked](web/2026-12-18-ai-answer-dip-coatings.md) | [Hard stone or plaster finish guide](../techniques/finishing/hard-stone-finish/README.md) |
+
 ## Adding a source
 
 Copy [`templates/source-notes.md`](../templates/source-notes.md) to `sources/<platform>/YYYY-MM-DD-<creator>-<topic>.md`, then add a row above and run `python3 scripts/build_index.py`.

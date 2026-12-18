@@ -21,6 +21,10 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 - [Easy support removal](slicer-settings/easy-support-removal/README.md): support settings that release cleanly without wrecking the underside, plus the multi-material interface trick.
 
+## Finishing
+
+- [Hard stone or plaster finish](finishing/hard-stone-finish/README.md): coatings that bury layer lines in a hard, opaque shell (filled epoxy, Jesmonite, high-build primer), plus dip-on seal coats.
+
 ## Adding a guide
 
 1. Copy [`templates/technique.md`](../templates/technique.md) to `techniques/<category>/<technique>/README.md`.

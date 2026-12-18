@@ -53,7 +53,7 @@ INDEX.md                   generated, don't edit by hand
 ## Conventions
 
 - **File names:** lowercase, hyphens, no spaces (`elephant-foot`, not `Elephant Foot`).
-- **Technique categories:** `print-quality`, `slicer-settings`, `materials`, `design-for-printing`, `modeling`, `texturing-rendering`. Add a new one only when several guides need it.
+- **Technique categories:** `print-quality`, `slicer-settings`, `materials`, `design-for-printing`, `finishing`, `modeling`, `texturing-rendering`. Add a new one only when several guides need it.
 - **Sources stay paraphrased:** source notes summarize and credit the creator with a link. They are not verbatim transcripts.
 - **Each guide links its sources,** and each source note links back to the guides built from it.
 - **After adding or renaming a doc,** run `python3 scripts/build_index.py` to rebuild the index.

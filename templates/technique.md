@@ -1,6 +1,6 @@
 ---
 title: ""
-category: ""            # print-quality, slicer-settings, materials, design-for-printing, modeling, texturing-rendering
+category: ""            # print-quality, slicer-settings, materials, design-for-printing, finishing, modeling, texturing-rendering
 printers: []            # e.g. [H2C, X1C, A1]
 slicers: []             # e.g. [Bambu Studio 2.x, OrcaSlicer]
 sources: []             # relative paths to source notes
