@@ -12,6 +12,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | 2026-12-18 | @sovynx3d | [Clear PETG that looks like glass](instagram/2026-12-18-sovynx3d-clear-petg.md) | [Clear PETG guide](../techniques/materials/clear-petg/README.md) |
 | 2026-12-18 | @impressionado3d | [Supports that come off easily](instagram/2026-12-18-impressionado3d-easy-support-removal.md) | [Easy support removal guide](../techniques/slicer-settings/easy-support-removal/README.md) |
 | 2026-12-18 | @3d.printer.gear | [Dual-view illusion with Mesh Boolean](instagram/2026-12-18-3dprintergear-dual-view-illusion.md) | [Dual-view illusion guide](../techniques/design-for-printing/dual-view-illusion/README.md) |
+| 2026-12-18 | @splitmold.3d | [Concrete planters from one printed master](instagram/2026-12-18-splitmold3d-concrete-planter-mold.md) | [Concrete planter molds guide](../techniques/design-for-printing/concrete-planter-molds/README.md) |
 
 ## Adding a source
 
