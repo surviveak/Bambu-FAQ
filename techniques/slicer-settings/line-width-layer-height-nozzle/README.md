@@ -1,7 +1,7 @@
 ---
 title: "Line width, layer height and nozzle size"
 category: slicer-settings
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [Bambu Studio, OrcaSlicer, PrusaSlicer]
 sources:
   - ../../../sources/youtube/2019-10-19-cnc-kitchen-extrusion-width.md

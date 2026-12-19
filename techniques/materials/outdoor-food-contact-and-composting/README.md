@@ -1,7 +1,7 @@
 ---
 title: "Outdoor use, food contact and composting: where prints end up"
 category: materials
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [any]
 sources:
   - ../../../sources/youtube/2026-12-cnc-kitchen-food-safe-3d-printing.md

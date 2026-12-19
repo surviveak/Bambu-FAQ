@@ -1,7 +1,7 @@
 ---
 title: "Arc overhangs: printing flat overhangs without supports"
 category: print-quality
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [PrusaSlicer, OrcaSlicer, SuperSlicer forks]
 sources:
   - ../../../sources/youtube/2022-12-10-cnc-kitchen-arc-overhangs.md

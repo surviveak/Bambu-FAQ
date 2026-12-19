@@ -1,7 +1,7 @@
 ---
 title: "Engineering filaments: PC Blend, PCTG and carbon-fibre nylon"
 category: materials
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [Bambu Studio, OrcaSlicer, PrusaSlicer]
 sources:
   - ../../../sources/youtube/2021-06-12-cnc-kitchen-prusament-pc-blend.md

@@ -1,7 +1,7 @@
 ---
 title: "Printed threads and gears: modeling, fit and materials"
 category: design-for-printing
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [Bambu Studio, OrcaSlicer, PrusaSlicer]
 cad: [Fusion, build123d]
 sources:

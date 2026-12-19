@@ -1,7 +1,7 @@
 ---
 title: "Flow rate and fast printing: max volumetric speed, temperature and pressure advance"
 category: slicer-settings
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [Bambu Studio, OrcaSlicer, PrusaSlicer, Cura]
 sources:
   - ../../../sources/youtube/2020-03-07-cnc-kitchen-how-fast-can-your-hotend-print.md

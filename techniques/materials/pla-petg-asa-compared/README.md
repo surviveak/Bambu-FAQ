@@ -1,7 +1,7 @@
 ---
 title: "PLA vs PETG vs ASA/ABS: strength, stiffness, toughness, heat and cold"
 category: materials
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [Bambu Studio, OrcaSlicer, PrusaSlicer]
 sources:
   - ../../../sources/youtube/2020-02-01-cnc-kitchen-pla-petg-asa-compared.md

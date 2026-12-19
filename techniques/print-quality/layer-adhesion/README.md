@@ -1,7 +1,7 @@
 ---
 title: "Layer adhesion: temperature, cooling, speed and chamber"
 category: print-quality
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [Bambu Studio, OrcaSlicer, PrusaSlicer]
 sources:
   - ../../../sources/youtube/2020-12-19-cnc-kitchen-stronger-at-higher-temperatures.md

@@ -1,7 +1,7 @@
 ---
 title: "Drying and storing filament: how, how long, and what actually works"
 category: materials
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [any]
 sources:
   - ../../../sources/youtube/2018-08-11-cnc-kitchen-why-dry-filament.md
@@ -48,9 +48,10 @@ Wet filament causes stringing, bubbles and brittle parts, and it's one of the mo
 
 **Cost:** about 100–120 W for a dehydrator or oven, roughly €0.30 per overnight run (2018 prices).
 
-### On the H2C and AMS 2 Pro
+### On the H2C, H3C and their AMS units
 
 - The **AMS 2 Pro dries up to 65 °C**, with a vent and spool rotation, and Bambu spools set themselves up via RFID. Bambu suggests PLA at 45–55 °C for 6–8 h. An H2-series printer can power one AMS 2 Pro's drying directly.
+- **The H3C's AMS 3H dries 2 spools at up to 85 °C**, which covers nylon-class temperatures for those two slots. Check each filament's datasheet.
 - **65 °C isn't hot enough** for nylon and some engineering filaments; the AMS will warn you. Use a filament dryer or oven at the datasheet temperature for those.
 
 ## Storing it
@@ -104,4 +105,5 @@ What the 2024 tests showed:
 - CNC Kitchen, *Don't use desiccant bags unless you do this!* (2024): [notes](../../../sources/youtube/2024-10-19-cnc-kitchen-desiccant-bags.md)
 - CNC Kitchen, *Solid-state dehumidifier: the ultimate filament dry box* (2024; units from Rohsal): [notes](../../../sources/youtube/2024-02-24-cnc-kitchen-solid-state-dehumidifier.md)
 - CNC Kitchen, *Filament dry box* (2018): [notes](../../../sources/youtube/2018-02-02-cnc-kitchen-filament-dry-box.md)
+- MatterHackers, [Bambu Lab H3C listing](https://www.matterhackers.com/store/l/bambu-lab-h3c-tool-changer-3d-printer/sk/M5M56N3J) (AMS 3H drying up to 85 °C).
 - Bambu Lab Wiki, [AMS 2 Pro for drying](https://wiki.bambulab.com/en/ams-2-pro/ams-2-pro-for-drying-in-x1-p1-series) (65 °C limit, PLA 45–55 °C for 6–8 h).

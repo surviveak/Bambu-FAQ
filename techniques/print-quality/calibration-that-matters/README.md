@@ -1,7 +1,7 @@
 ---
 title: "Calibration that matters: dimensions, skew, extruder tension, blobs and warping"
 category: print-quality
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [OrcaSlicer, Bambu Studio, PrusaSlicer, Cura]
 sources:
   - ../../../sources/youtube/2024-01-27-cnc-kitchen-calibration-cubes.md

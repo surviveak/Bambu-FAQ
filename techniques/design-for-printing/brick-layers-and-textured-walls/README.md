@@ -1,7 +1,7 @@
 ---
 title: "Brick layers and textured walls: geometry tricks for stronger prints"
 category: design-for-printing
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [OrcaSlicer, Bambu Studio, PrusaSlicer, IdeaMaker]
 sources:
   - ../../../sources/youtube/2024-02-17-cnc-kitchen-brick-layers.md

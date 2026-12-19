@@ -1,7 +1,7 @@
 ---
 title: "Nozzle wear, abrasive filaments and cleaning a dirty nozzle"
 category: print-quality
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [any]
 sources:
   - ../../../sources/youtube/2019-cnc-kitchen-abrasive-filament-nozzle-wear.md
@@ -29,7 +29,7 @@ Brass is used because it's easy to machine and conducts heat well, but it's soft
 | White (titanium dioxide) and other heavy pigments | Low, adds up | The same mild abrasive used in toothpaste. |
 | Anti-warp mineral fillers | Low to medium | Not always on the label. |
 
-On the **H2C** this is mostly handled for you: the induction hotends use **hardened-steel** nozzles, except the 0.2 mm, which is stainless. Keep abrasive filaments off the 0.2 mm, and on any brass-nozzle printer use hardened steel, ruby or tungsten carbide for abrasives. See [Engineering filaments](../../materials/engineering-filaments/README.md) for the trade-off: CNC Kitchen saw weaker layer bonding with a hardened-steel nozzle than with brass.
+On the **H2C** this is mostly handled for you: the induction hotends use **hardened-steel** nozzles, except the 0.2 mm, which is stainless. The **H3C**'s PrintTools also use hardened-steel nozzles (rated to 350 °C). Keep abrasive filaments off the H2C's 0.2 mm, and on any brass-nozzle printer use hardened steel, ruby or tungsten carbide for abrasives. See [Engineering filaments](../../materials/engineering-filaments/README.md) for the trade-off: CNC Kitchen saw weaker layer bonding with a hardened-steel nozzle than with brass.
 
 ## How a nozzle actually wears
 

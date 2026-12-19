@@ -1,7 +1,7 @@
 ---
 title: "PLA variants: PLA+, tough PLA, colour and foaming LW-PLA"
 category: materials
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [Bambu Studio, OrcaSlicer, PrusaSlicer]
 sources:
   - ../../../sources/youtube/2020-08-16-cnc-kitchen-how-much-stronger-pla-plus.md

@@ -1,7 +1,7 @@
 ---
 title: "Flexible filaments (TPU, TPE, PEBA): choosing and printing them"
 category: materials
-printers: [H2C, any]
+printers: [H2C, H3C, any]
 slicers: [Bambu Studio, OrcaSlicer, PrusaSlicer]
 sources:
   - ../../../sources/youtube/2024-07-28-cnc-kitchen-flexible-filaments-tpe.md
