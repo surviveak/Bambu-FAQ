@@ -77,6 +77,10 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [PLA in compost](youtube/2022-02-05-cnc-kitchen-pla-in-compost.md) | [Outdoor, food and compost guide](../techniques/materials/outdoor-food-contact-and-composting/README.md) |
 | 2026-12-19 | CNC Kitchen | [Arc overhangs](youtube/2022-12-10-cnc-kitchen-arc-overhangs.md) | [Arc overhangs guide](../techniques/print-quality/arc-overhangs/README.md) |
 | 2026-12-19 | CNC Kitchen | [Arc overhangs in PrusaSlicer](youtube/2023-03-18-cnc-kitchen-arc-overhangs-prusaslicer.md) | [Arc overhangs guide](../techniques/print-quality/arc-overhangs/README.md) |
+| 2026-12-19 | CNC Kitchen | [How fast can your hotend print?](youtube/2020-03-07-cnc-kitchen-how-fast-can-your-hotend-print.md) | [Flow and fast printing guide](../techniques/slicer-settings/flow-rate-and-fast-printing/README.md) |
+| 2026-12-19 | CNC Kitchen | [Hotend benchmark for fast profiles](youtube/2022-04-02-cnc-kitchen-hotend-benchmark-fast-profiles.md) | [Flow and fast printing guide](../techniques/slicer-settings/flow-rate-and-fast-printing/README.md) |
+| 2026-12-19 | CNC Kitchen | [High-speed printing: hotend and sock](youtube/2021-05-15-cnc-kitchen-high-speed-printing-hotend-sock.md) | [Flow and fast printing guide](../techniques/slicer-settings/flow-rate-and-fast-printing/README.md) |
+| 2026-12-19 | CNC Kitchen | [Automated pressure advance](youtube/2026-07-18-cnc-kitchen-automated-pressure-advance.md) | [Flow and fast printing guide](../techniques/slicer-settings/flow-rate-and-fast-printing/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 
