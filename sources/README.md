@@ -20,6 +20,14 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 |---|---|---|---|
 | 2026-12-18 | AI search answer (pasted) | [Dip-and-dry hard coatings, fact-checked](web/2026-12-18-ai-answer-dip-coatings.md) | [Hard stone or plaster finish guide](../techniques/finishing/hard-stone-finish/README.md) |
 
+## YouTube
+
+| Date captured | Creator | Topic | Used in |
+|---|---|---|---|
+| 2026-12-19 | CNC Kitchen | [Stop Printing Flat: the 45° secret](youtube/2025-10-26-cnc-kitchen-print-orientation.md) | [Print orientation for strength guide](../techniques/design-for-printing/print-orientation-strength/README.md) |
+
+For YouTube, the notes are taken from the video's transcript panel and named by the video's publish date.
+
 ## Adding a source
 
 Copy [`templates/source-notes.md`](../templates/source-notes.md) to `sources/<platform>/YYYY-MM-DD-<creator>-<topic>.md`, then add a row above and run `python3 scripts/build_index.py`.

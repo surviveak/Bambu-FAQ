@@ -12,6 +12,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 - [Dual-view illusion](design-for-printing/dual-view-illusion/README.md): one print that shows a shape from the front and a word from above. Includes a build123d example model.
 - [Concrete planters from a printed master](design-for-printing/concrete-planter-molds/README.md): silicone mold with a hanging printed core, then cast concrete through the foot.
+- [Print orientation for strength](design-for-printing/print-orientation-strength/README.md): why parts are half as strong across layers, when to tilt 45°, and how to make tilted parts print.
 
 ## Materials
 

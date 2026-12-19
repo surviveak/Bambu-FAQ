@@ -27,7 +27,12 @@ def frontmatter(text):
         for line in m.group(1).splitlines():
             if ":" in line and not line.startswith(" "):
                 k, v = line.split(":", 1)
-                out[k.strip()] = v.split("#")[0].strip().strip('"')
+                v = v.strip()
+                if v.startswith('"'):
+                    v = v[1:].split('"', 1)[0]          # quoted value: keep any '#'
+                else:
+                    v = re.split(r"\s#", v, 1)[0].strip()  # strip trailing comments
+                out[k.strip()] = v
     return out
 
 
