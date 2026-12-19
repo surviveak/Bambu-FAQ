@@ -65,6 +65,11 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Carbon fibre nylon](youtube/2025-08-16-cnc-kitchen-carbon-fiber-nylon.md) | [Engineering filaments guide](../techniques/materials/engineering-filaments/README.md) |
 | 2026-12-19 | CNC Kitchen | [Flexible filaments (TPE)](youtube/2024-07-28-cnc-kitchen-flexible-filaments-tpe.md) | [Flexible filaments guide](../techniques/materials/flexible-filaments/README.md) |
 | 2026-12-19 | CNC Kitchen | [VarioShore TPU](youtube/2020-11-28-cnc-kitchen-varioshore-tpu.md) | [Flexible filaments guide](../techniques/materials/flexible-filaments/README.md) |
+| 2026-12-19 | CNC Kitchen | [Why you need to dry filament](youtube/2018-08-11-cnc-kitchen-why-dry-filament.md) | [Drying guide](../techniques/materials/drying-and-storing-filament/README.md) |
+| 2026-12-19 | CNC Kitchen | [Vacuum vs dehydrator](youtube/2020-04-25-cnc-kitchen-vacuum-vs-dehydrator.md) | [Drying guide](../techniques/materials/drying-and-storing-filament/README.md) |
+| 2026-12-19 | CNC Kitchen | [Desiccant bags](youtube/2024-10-19-cnc-kitchen-desiccant-bags.md) | [Drying guide](../techniques/materials/drying-and-storing-filament/README.md) |
+| 2026-12-19 | CNC Kitchen | [Solid-state dehumidifier](youtube/2024-02-24-cnc-kitchen-solid-state-dehumidifier.md) | [Drying guide](../techniques/materials/drying-and-storing-filament/README.md) |
+| 2026-12-19 | CNC Kitchen | [Filament dry box](youtube/2018-02-02-cnc-kitchen-filament-dry-box.md) | [Drying guide](../techniques/materials/drying-and-storing-filament/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 

@@ -84,7 +84,7 @@ Stefan's own picks: PLA for most things; PETG when he needs more toughness and h
 
 - **ASA/ABS:** use Bambu's ABS/ASA profiles with chamber heating on. In Stefan's test, even a 30 °C box added 20% layer strength, and the H2C's active chamber goes much hotter. Keep the part fan low on strength-critical parts.
 - **PLA/PETG:** keep chamber heating **off** and the door or lid as the profile says. A hot chamber softens these filaments in the extruder and causes clogs.
-- Dry PETG and ASA before printing; both pick up moisture.
+- Dry PETG and ASA before printing; both pick up moisture. See [Drying and storing filament](../drying-and-storing-filament/README.md).
 
 ## Related
 

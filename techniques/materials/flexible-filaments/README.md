@@ -82,6 +82,7 @@ Their weak spot is **heat**: TPEs melt, at much lower temperatures than real rub
 
 ## Related
 
+- [Drying and storing filament](../drying-and-storing-filament/README.md)
 - [Engineering filaments](../engineering-filaments/README.md)
 - [PLA variants](../pla-variants/README.md): foaming LW-PLA works the same way as VarioShore.
 

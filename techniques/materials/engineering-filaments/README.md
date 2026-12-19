@@ -92,6 +92,7 @@ He conditioned samples for 3 days at ~75% humidity and 35 °C, using a box with 
 
 ## Related
 
+- [Drying and storing filament](../drying-and-storing-filament/README.md)
 - [PLA vs PETG vs ASA/ABS](../pla-petg-asa-compared/README.md)
 - [Layer adhesion](../../print-quality/layer-adhesion/README.md)
 - [Threads and heat-set inserts](../../design-for-printing/threads-and-inserts/README.md): creep matters for bolted joints too.
