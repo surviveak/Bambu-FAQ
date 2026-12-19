@@ -25,7 +25,7 @@ Vertical holes in FDM prints almost always come out **smaller than drawn**, usua
 2. **The bead lands inside the path.** On a curve, the nozzle cuts the corner, and the squashed bead piles up toward the inside of the hole. Nophead, who invented polyholes, found this was the dominant effect.
 3. **Shrinkage**, which matters less than people assume for small holes. PLA shrinks about 0.35% on big parts, which on a 5 mm hole is only about 0.02 mm.
 
-How big is the error in practice? CNC Kitchen measured his printed holes at **about 0.25 mm under** the CAD size. A published study (Grgić et al., 2023) measured a 45 mm hole printing at 44.80 mm on an Ender-3 Pro.
+How big is the error in practice? CNC Kitchen measured printed holes at **about 0.25 mm under** the CAD size. A published study (2023) measured a 45 mm hole printing at 44.80 mm on an Ender-3 Pro.
 
 ## Fix 1: Measure your printer
 
@@ -75,7 +75,7 @@ Fewer, longer sides give the nozzle straight runs to follow, so there's less cor
 If you're designing the part, add your measured offset to the hole in CAD. It's per hole and the most predictable approach.
 
 - **CNC Kitchen's rule of thumb:** add about **0.2–0.3 mm** to small hole diameters.
-- **Heat-set inserts (M3):** the datasheet's 4.0 mm is the *actual* hole size you want. On his printer, drawing **4.2 mm** gave an easy pre-seat, no burr under the insert, and about **90% of maximum pull-out strength**. Drawing 4.0 mm was tight and left a burr, while larger holes lost strength fast.
+- **Heat-set inserts (M3):** the datasheet's 4.0 mm is the *actual* hole size you want. On the test printer, drawing **4.2 mm** gave an easy pre-seat, no burr under the insert, and about **90% of maximum pull-out strength**. Drawing 4.0 mm was tight and left a burr, while larger holes lost strength fast.
 - **Holes printed sideways** (horizontal) come out differently from vertical ones, often oval and with a sagging top. Test the orientation you'll actually print.
 
 For choosing between inserts, nuts and printed threads, see [Threads and heat-set inserts](../threads-and-inserts/README.md).
@@ -94,7 +94,7 @@ For choosing between inserts, nuts and printed threads, see [Threads and heat-se
 
 - [Source notes: @deep3dprint, Deep Fix #17](../../../sources/instagram/2026-12-19-deep3dprint-tight-holes.md)
 - [Source notes: CNC Kitchen, Are Our Heat-Set Insert Datasheets Wrong?](../../../sources/youtube/2026-03-28-cnc-kitchen-heat-set-insert-hole-size.md)
-- [Grgić et al. (2023), Accuracy of FDM PLA 3D Printing Based on Tolerance Fields, *Processes* 11, 2810](https://doi.org/10.3390/pr11102810)
+- [Accuracy of FDM PLA 3D Printing Based on Tolerance Fields (2023), *Processes* 11, 2810](https://doi.org/10.3390/pr11102810)
 - [Bambu Lab wiki: XY hole / contour compensation](https://wiki.bambulab.com/en/software/bambu-studio/xy-hole-contour-compensation)
 - [OrcaSlicer wiki: Precision settings](https://www.orcaslicer.com/wiki/print_settings/quality/quality_settings_precision)
 - [OrcaSlicer wiki: Tolerance calibration](https://www.orcaslicer.com/wiki/calibration/tolerance_calib)

@@ -1,7 +1,7 @@
 ---
 title: "Source notes: High Speed Printing: Hot End, Temperatures, Silicone Sock and Materials"
 source: https://www.youtube.com/watch?v=hSWjlf5aNIU
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~15 min, published 2021-05-15; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, flow, speed, pressure-advance]
@@ -18,7 +18,7 @@ Original: https://www.youtube.com/watch?v=hSWjlf5aNIU
 
 ## Notes
 
-- Goal: sub-10-min Benchy on Voron 0 (Albert/247printing did <9 min). Side: CF-PA parts creeping; annealed at 160 °C for 2 h, no deformation after hours of hot printing (creep test underway).
+- Goal: sub-10-min Benchy on Voron 0 (another maker had done <9 min). Side: CF-PA parts creeping; annealed at 160 °C for 2 h, no deformation after hours of hot printing (creep test underway).
 - Benchy per SpeedBoatRace rules in ABS ≈9 g → 14 mm³/s average for 10 min; peaks need ≥2× (accel/decel/travel). V6 ≈10–15 mm³/s (with higher temp).
 - Slice Engineering Mosquito (standard) vs Magnum (longer melt zone) on Voron 0, Extrudr DuraPro ABS:
   - Standard: first big drop ~15 mm³/s at 210 °C, ~20 at 240 °C.

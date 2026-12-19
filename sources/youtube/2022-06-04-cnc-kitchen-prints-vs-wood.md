@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Strength Test: 3D Prints VS Wood"
 source: https://www.youtube.com/watch?v=chCmwSdQzcE
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~18 min, published 2022-06-04; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, strength]

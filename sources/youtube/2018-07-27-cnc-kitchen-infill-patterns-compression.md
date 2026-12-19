@@ -1,7 +1,7 @@
 ---
 title: "Source notes: TESTING 3D printed INFILL PATTERNS for their STRENGTH"
 source: https://www.youtube.com/watch?v=upELI0HmzHc
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~9 min, published 2018-07-27; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, infill, walls, strength]

@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Brick Layers: Why did no one do this before?"
 source: https://www.youtube.com/watch?v=5hGm6cubFVs
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~11 min, published 2024-02-17; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, strength, brick-layers]

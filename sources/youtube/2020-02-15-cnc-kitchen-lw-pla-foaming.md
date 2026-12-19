@@ -1,7 +1,7 @@
 ---
 title: "Source notes: A 4th dimension for 3D prints - ColorFabb Light-Weight, foaming PLA"
 source: https://www.youtube.com/watch?v=2tmgzwgi2UI
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~17 min, published 2020-02-15; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, pla]

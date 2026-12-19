@@ -1,7 +1,7 @@
 ---
 title: "Source notes: 3D prints at low temperatures: PLA, PETG, ABS, PA & PC at -20 °C"
 source: https://www.youtube.com/watch?v=w0JVXvSSEWs
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~9 min, published 2018-03-04; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, strength]

@@ -1,7 +1,7 @@
 ---
 title: "Source notes: INFILL pattern and SHELLS - How to get the maximum STRENGTH out of your 3D prints?"
 source: https://www.youtube.com/watch?v=AmEaNAwFSfI
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~10 min, published 2018-02-25; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, infill, walls, strength]

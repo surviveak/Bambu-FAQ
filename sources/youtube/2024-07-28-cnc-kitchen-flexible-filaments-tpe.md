@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Why aren't more people 3D Printing this Indestructible Filament?"
 source: https://www.youtube.com/watch?v=4InFd5DoZa4
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, published 2024-07-28; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials]

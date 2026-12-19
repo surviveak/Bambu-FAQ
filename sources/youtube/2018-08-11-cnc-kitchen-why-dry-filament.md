@@ -1,7 +1,7 @@
 ---
 title: "Source notes: WHY you NEED TO DRY your FILAMENTS!"
 source: https://www.youtube.com/watch?v=FAXUjZZER5E
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, published 2018-08-11; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, drying, storage]

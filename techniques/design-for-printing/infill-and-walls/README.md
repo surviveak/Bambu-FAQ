@@ -43,7 +43,7 @@ On CNC Kitchen's PLA test hook (2019), every reinforced version had the same wei
 
 ## Wall and infill settings
 
-**Rule of thumb (his strong-part default):** about **4 walls and up to 50% infill**. Raise **top and bottom shell layers** too, so the skin is the same thickness all the way around.
+**Rule of thumb (CNC Kitchen's strong-part default):** about **4 walls and up to 50% infill**. Raise **top and bottom shell layers** too, so the skin is the same thickness all the way around.
 
 In Bambu Studio these live under **Process › Strength**: *Wall loops*, *Top/Bottom shell layers*, *Sparse infill density* and *Sparse infill pattern*.
 
@@ -81,7 +81,7 @@ On the hook, an optimized modifier reached about **100 kg**, twice the baseline 
 
 ### Gradient infill
 
-His experimental post-processor (for Cura G-code) varies the infill flow, putting more plastic near the walls and less in the core. It needs a direct-drive extruder. A bending bar was about **30% stiffer at the same weight** and about **60% stiffer at the same print time**, but the hook showed no real gain. It isn't built into mainstream slicers, so treat it as an experiment.
+An experimental post-processor from CNC Kitchen (for Cura G-code) varies the infill flow, putting more plastic near the walls and less in the core. It needs a direct-drive extruder. A bending bar was about **30% stiffer at the same weight** and about **60% stiffer at the same print time**, but the hook showed no real gain. It isn't built into mainstream slicers, so treat it as an experiment.
 
 ## Quick reference
 
@@ -93,7 +93,7 @@ His experimental post-processor (for Cura G-code) varies the infill flow, puttin
 | Maximum strength per gram | Walls first, then FEA modifier zones at 100% |
 | Pure compression | Honeycomb or gyroid |
 
-These tests are from 2018–2020 in PLA. The physics (bending puts load at the surface) doesn't change, but newer slicers add patterns, like Lightning, that he didn't test. Lightning only supports top surfaces, so don't use it for strength.
+These tests are from 2018–2020 in PLA. The physics (bending puts load at the surface) doesn't change, but newer slicers add patterns, like Lightning, that weren't tested. Lightning only supports top surfaces, so don't use it for strength.
 
 ## Sources
 

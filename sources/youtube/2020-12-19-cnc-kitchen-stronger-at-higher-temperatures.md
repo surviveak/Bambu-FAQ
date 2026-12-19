@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Stronger 3D prints at higher temperatures? (strength test!)"
 source: https://www.youtube.com/watch?v=M3bwJx8ZkMA
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~15 min, published 2020-12-19; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, layer-adhesion, strength]

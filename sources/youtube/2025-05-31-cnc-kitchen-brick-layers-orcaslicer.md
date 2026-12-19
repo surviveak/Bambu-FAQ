@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Exploring Brick Layers in OrcaSlicer"
 source: https://www.youtube.com/watch?v=dDgA51zdfLc
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~14 min, published 2025-05-31; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, strength, brick-layers]
@@ -18,7 +18,7 @@ Original: https://www.youtube.com/watch?v=dDgA51zdfLc
 
 ## Notes
 
-- Community tools since the first video: TenTech's post-processing scripts (they shift layers but keep the perimeter order, so the nozzle can drag through printed walls on complex parts), GeekDetour's improved script, Kiri:Moto's "interleave Z", and an OrcaSlicer build with a "staggered perimeters" option under Strength.
+- Community tools since the first video: community post-processing scripts (they shift layers but keep the perimeter order, so the nozzle can drag through printed walls on complex parts), an improved community script, Kiri:Moto's "interleave Z", and an OrcaSlicer build with a "staggered perimeters" option under Strength.
 - Patent: someone patented the brick-layer idea in 2022 despite prior art; old Stratasys patents may count against it. He asks people to publish ideas somewhere searchable and archived (GitHub, blogs, videos), not only Discord, so prior art can be found.
 - Test: large tensile bar, 5 perimeters, 0.2 mm layers, no infill (infill only at the grip lugs), Prusament PLA on a Prusa CORE One, 3 samples per set.
   - Normal walls, 100% flow: 1400 N.

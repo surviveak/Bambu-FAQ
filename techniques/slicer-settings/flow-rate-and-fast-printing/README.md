@@ -27,10 +27,10 @@ Fast printing isn't really about head speed. It's about how much plastic the hot
 
 ## Find your limit: the extrusion test
 
-Stefan's method works on any printer and needs only a milligram scale:
+This method works on any printer and needs only a milligram scale:
 
 1. Heat to your normal temperature and purge.
-2. Extrude a fixed length of filament (he used 200–500 mm) into the air above the bed at a set flow rate, so it coils into a pile. Repeat at increasing flow rates. His later tool automates this as a row of blobs, with G-code for common printers on Printables.
+2. Extrude a fixed length of filament (200–500 mm in the tests) into the air above the bed at a set flow rate, so it coils into a pile. Repeat at increasing flow rates. A later version automates this as a row of blobs, with G-code for common printers on Printables.
 3. **Weigh each pile.** Every pile should weigh the same. When they start getting lighter, the extruder is slipping because the hotend can't melt fast enough.
 
 What it showed:
@@ -47,7 +47,7 @@ What it showed:
 
 ## Heat and the silicone sock
 
-At normal speeds, melting plastic takes under 5 W. At speed-printing flow it can take about 20 W, half of a 40 W heater cartridge. Add a cold room and part-cooling fans, and Stefan's hotend hit **thermal runaway** after moving the printer into a 15 °C basement. A **silicone sock** fixed it, and it also made flow more consistent: with the sock, flow stayed flat to 20 mm³/s instead of sagging gradually. **Keep the sock on** your H2C hotends.
+At normal speeds, melting plastic takes under 5 W. At speed-printing flow it can take about 20 W, half of a 40 W heater cartridge. Add a cold room and part-cooling fans, and the test hotend hit **thermal runaway** after the printer was moved into a 15 °C basement. A **silicone sock** fixed it, and it also made flow more consistent: with the sock, flow stayed flat to 20 mm³/s instead of sagging gradually. **Keep the sock on** your H2C hotends.
 
 ## Pressure advance (PA / K)
 
@@ -58,13 +58,13 @@ The filament and melt act like a **spring**. When the head brakes for a corner, 
 - **Too low:** bulging corners. **Too high:** thin corners and holes.
 - **It depends on the filament**, even its colour, so ideally calibrate per spool.
 - **Bambu printers automate this** ("flow dynamics calibration"). The original X1 scanned a printed pattern with its lidar; newer Bambu printers extrude in the purge area and measure with a hotend sensor. On the H2C, **leave flow dynamics calibration on** for new or unfamiliar filaments, or run it manually from the calibration menu. Bambu Studio's manual PA line or pattern test is the fallback.
-- Stefan rebuilt the idea with a Prusa load cell and a free web tool. He extrudes a slow-fast-slow pattern into air while sweeping K, and picks **the last K before the force dips below the line after slowing down**. It matched printed tests closely for most filaments; hot-printed ASA was the outlier.
+- CNC Kitchen rebuilt the idea with a Prusa load cell and a free web tool. It extrudes a slow-fast-slow pattern into air while sweeping K, and picks **the last K before the force dips below the line after slowing down**. It matched printed tests closely for most filaments; hot-printed ASA was the outlier.
 
 On printers without PA, such as a stock Ender-3, **jerk** is the fallback. Raising it from 8 to 20 mm/s cleaned up corners by spending less time braking.
 
 ## A quick, fast draft profile
 
-On a stock Ender-3, Stefan cut a part from 2 h 12 min to 51 min, with draft quality:
+On a stock Ender-3, CNC Kitchen cut a part from 2 h 12 min to 51 min, with draft quality:
 
 ![Chart: print time falling from 2 h 12 min to 51 min across five profile changes](images/fast-profile-steps.svg)
 

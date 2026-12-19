@@ -1,7 +1,7 @@
 ---
 title: "Source notes: MUCH STRONGER 3D prints due to LESS COOLING! Testing PLA & PETG"
 source: https://www.youtube.com/watch?v=Bl2ESvtBiLo
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~16 min, published 2019-08-10; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, layer-adhesion, strength]

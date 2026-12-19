@@ -29,7 +29,7 @@ Wet filament causes stringing, bubbles and brittle parts, and it's one of the mo
 - **When loading:** a bubbly, frothy strand; the nozzle keeps oozing after the extruder stops; you can hear popping.
 - **When printing:** lots of stringing, bubbles or rough spots on the outer wall, and inconsistent lines.
 
-**Why it matters.** Water boils into steam in the nozzle, which causes voids and uneven flow. It also breaks the plastic's long molecules (hydrolysis), which makes parts brittle. In Stefan's PETG-type test (Spoolworks EDGE), the deliberately wet spool printed horribly, made **upright hooks about 40% weaker**, and lowered impact strength. Flat-printed strength barely changed, and the dried spool printed nearly perfectly.
+**Why it matters.** Water boils into steam in the nozzle, which causes voids and uneven flow. It also breaks the plastic's long molecules (hydrolysis), which makes parts brittle. In CNC Kitchen's PETG-type test (Spoolworks EDGE), the deliberately wet spool printed horribly, made **upright hooks about 40% weaker**, and lowered impact strength. Flat-printed strength barely changed, and the dried spool printed nearly perfectly.
 
 **Which filaments care most:** nylon, TPU, PC and PVA are the worst; nylon goes bad within hours in room air. ABS, ASA and PETG are affected too, and some PLAs. A roll of PLA, PETG or ABS can hold about 5 g of water; nylon can hold up to 30 g per kg.
 
@@ -37,11 +37,11 @@ Wet filament causes stringing, bubbles and brittle parts, and it's one of the mo
 
 **Heat beats vacuum.** A vacuum chamber that boils water at room temperature removed only 0.1–0.2% over several days. A food dehydrator removed more, in about 12 hours. Vacuum plus desiccant is good for *storage*, not for drying.
 
-**How hot:** stay safely below the glass transition temperature. Stefan's numbers are PLA about 45 °C (55 °C was fine in a later test), PETG about 65 °C, and ABS, ASA and nylon about 80 °C.
+**How hot:** stay safely below the glass transition temperature. CNC Kitchen's numbers are PLA about 45 °C (55 °C was fine in a later test), PETG about 65 °C, and ABS, ASA and nylon about 80 °C.
 
 - Check the spool can take it; a PLA or cardboard spool limits you.
 - Leave a filament end poking out: if it softens, it's too hot.
-- Dryers and dehydrators often run hotter or cooler than their dial (his ran 10 °C low).
+- Dryers and dehydrators often run hotter or cooler than their dial (one in the tests ran 10 °C low).
 - Long or excessive heat can damage additives, so don't overdo it.
 
 **How long:** most of the water leaves in the first few hours. For PLA and PETG, **4–6 h** is often enough, and **about 12 h** (overnight) gets the whole spool. Nylon pre-dried at 65 °C still lost a lot more at 85 °C and was still changing after nearly a day. **The best timer is a scale:** weigh the spool until it stops getting lighter.
@@ -55,7 +55,7 @@ Wet filament causes stringing, bubbles and brittle parts, and it's one of the mo
 
 ## Storing it
 
-**A sealed box with plenty of fresh desiccant works.** Stefan's original dry box was an IKEA container with about 1 kg of silica beads for three rolls, a hygrometer, and PTFE tubes so he could print straight out of it. It held below 10% RH. Add a filament dust filter, because silica sheds dust.
+**A sealed box with plenty of fresh desiccant works.** CNC Kitchen's original dry box was an IKEA container with about 1 kg of silica beads for three rolls, a hygrometer, and PTFE tubes so it could be printed straight out of it. It held below 10% RH. Add a filament dust filter, because silica sheds dust.
 
 ![Chart: final humidity in AMS units with used silica, fresh silica and a membrane dehumidifier, empty and with spools](images/dry-box-humidity.svg)
 
@@ -70,7 +70,7 @@ What the 2024 tests showed:
 ![Chart: silica holds 26 g of water per 100 g at 50% RH but only 10 g at 20%; a box of freshly dried PLA rose from 16% to ~35% RH when a used bag was added](images/desiccant-capacity.svg)
 
 - **Most bags in filament packs are already saturated.** Five of six barely absorbed any more. The one that still worked came in an **aluminium (Mylar) bag**; ordinary plastic bags let moisture through over time.
-- **In dry air a used bag releases water.** A box of freshly dried PLA dropped from over 50% to 16% RH, then rose to about 35% after he dropped in a used bag.
+- **In dry air a used bag releases water.** A box of freshly dried PLA dropped from over 50% to 16% RH, then rose to about 35% after a used bag was dropped in.
 - **Use ≥10 g, better 20 g, of fresh desiccant per roll**, and regenerate it before use.
 - **Clay (bentonite) bags** are greener and safer, hold about 25% less, but do better at low humidity. They regenerate too.
 - **Avoid indicating desiccant** where possible: blue/pink contains cobalt chloride, which is toxic, and orange/green should also be handled with care. A cheap hygrometer in each box is a better gauge; regenerate above about 10–25% RH.

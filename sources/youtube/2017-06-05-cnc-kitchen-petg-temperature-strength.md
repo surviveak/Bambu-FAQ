@@ -1,7 +1,7 @@
 ---
 title: "Source notes: 3D Printing with PETG - How does the printing temperature affect strength?"
 source: https://www.youtube.com/watch?v=qif070PErNU
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~8 min, published 2017-06-05; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, layer-adhesion, strength]

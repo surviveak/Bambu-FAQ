@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Clean a DIRTY nozzle with 3dklean filament - It works!"
 source: https://www.youtube.com/watch?v=LtyiM_ZP7Kg
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~5 min, published 2017-11-23; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, nozzles, maintenance]

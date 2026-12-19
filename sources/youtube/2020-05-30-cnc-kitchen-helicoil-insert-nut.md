@@ -1,7 +1,7 @@
 ---
 title: "Source notes: HELICOIL, Threaded Insert or Embedded Nut in 3D Prints?"
 source: https://www.youtube.com/watch?v=2wRc1KbEAU8
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~16 min, published 2020-05-30; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, threads, heat-set-inserts, fasteners, strength]

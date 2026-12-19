@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Filament Dry Box: how to properly store and 3D print Nylon, PC, TPU, PVA"
 source: https://www.youtube.com/watch?v=WEFtUKGAd7k
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~7 min, published 2018-02-02; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, drying, storage]

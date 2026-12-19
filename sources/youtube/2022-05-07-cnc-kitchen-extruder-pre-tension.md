@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Everything about Extruder Pre-Tension!"
 source: https://www.youtube.com/watch?v=5UEUFDP8M30
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~15 min, published 2022-05-07; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, calibration, print-quality]

@@ -25,7 +25,7 @@ For **how strong** printed threads are compared with heat-set inserts and nuts, 
 
 ### Three ways to model them in Fusion
 
-1. **Thread tool** (covers most needs). Draw a cylinder, then use *Create → Thread*. Fusion suggests the standard size: a 10 mm cylinder becomes M10 × 1.5. It includes pipe threads too; Stefan's G 3/4 garden-tap adapter fit on the first print. **Tick "Modeled".** Without it the thread is only a picture, and the STL exports a plain cylinder. Internal threads (nuts) work the same way on a hole.
+1. **Thread tool** (covers most needs). Draw a cylinder, then use *Create → Thread*. Fusion suggests the standard size: a 10 mm cylinder becomes M10 × 1.5. It includes pipe threads too; a G 3/4 garden-tap adapter in the video fit on the first print. **Tick "Modeled".** Without it the thread is only a picture, and the STL exports a plain cylinder. Internal threads (nuts) work the same way on a hole.
 2. **Coil tool** for round threads, like a ball thread or a jar lid. Set the coil to the cylinder's diameter, choose height and pitch, and pick a round section. Fillet the edges afterwards.
 3. **Sweep** for any custom profile. Use the coil tool only to get two helix edges, project them into a sketch, draw your own tooth shape, then *Sweep* (path plus guide rail, profile scaling off) as a cut. Add a chamfer where the thread starts.
 
@@ -45,14 +45,14 @@ Fusion's modeled threads already include a small clearance, but your printer and
 
 ### Will a printed gear last?
 
-Stefan printed a replacement gear in **PLA** for a broken salad spinner. After two years of almost daily use it looked like new, with all teeth intact and barely any wear. His explanation: the spinner runs for only seconds at a time, so the gear sees few cycles. The original gear had probably failed from a single overload (something jammed), and **PLA is very strong at room temperature**. For gears that run continuously, get hot, or take shocks, he'd choose **nylon (PA)**, which slides with less friction and handles impact better. His nylon replacement couldn't be broken with pliers.
+CNC Kitchen printed a replacement gear in **PLA** for a broken salad spinner. After two years of almost daily use it looked like new, with all teeth intact and barely any wear. The explanation: the spinner runs for only seconds at a time, so the gear sees few cycles. The original gear had probably failed from a single overload (something jammed), and **PLA is very strong at room temperature**. For gears that run continuously, get hot, or take shocks, the video recommends **nylon (PA)**, which slides with less friction and handles impact better. The nylon replacement couldn't be broken with pliers.
 
-How he picked a material when he had no nylon:
+How the material was chosen when no nylon was on hand:
 
-| Material | His reasoning |
+| Material | Reasoning |
 |---|---|
-| PLA | Best detail and the best layer bonding of what he had. Brittle. |
-| PETG | His brand bonded poorly between layers, and gear torque loads the teeth across the layers. Rejected. |
+| PLA | Best detail and the best layer bonding of what was on hand. Brittle. |
+| PETG | The PETG brand on hand bonded poorly between layers, and gear torque loads the teeth across the layers. Rejected. |
 | ABS | Tougher, but lower print quality. Mixed results. |
 | Nylon | The best choice for gears. Print it dry and hot. |
 
@@ -69,23 +69,23 @@ A gear generator asks for a few values. Two of them must **match between gears t
   - Measure the **outside diameter**: m = outside diameter ÷ (teeth + 2). Use the biggest gear for the least error.
   - Measure the **distance between the shafts**: m = 2 × distance ÷ (teeth 1 + teeth 2).
 
-  Stefan got 0.96–0.99 mm, so he used the standard **module 1**.
-- **Pressure angle** is hard to measure. It's almost always 20°, sometimes 14.5° or 25°. A smaller angle runs more smoothly; a larger one gives stronger teeth. Stefan overlaid a calibrated photo of the original gear in Fusion (*Insert → Canvas*, then *Calibrate* against a known dimension) to compare tooth shapes.
+  The measurements gave 0.96–0.99 mm, so the standard **module 1** was used.
+- **Pressure angle** is hard to measure. It's almost always 20°, sometimes 14.5° or 25°. A smaller angle runs more smoothly; a larger one gives stronger teeth. The video overlaid a calibrated photo of the original gear in Fusion (*Insert → Canvas*, then *Calibrate* against a known dimension) to compare tooth shapes.
 - **Teeth, thickness, bore** are just counted and measured.
 
 ### Modeling in Fusion
 
-- Use the **SpurGear** add-in (*Utilities → Scripts and Add-Ins*). It makes proper involute teeth. Stefan's first repair used hand-sketched teeth, and that worked too for a slow, lightly loaded gear.
+- Use the **SpurGear** add-in (*Utilities → Scripts and Add-Ins*). It makes proper involute teeth. The first repair used hand-sketched teeth, and that worked too for a slow, lightly loaded gear.
 - **Chamfer all teeth in one go:** the generator builds one tooth and patterns it. Add the chamfer to that one tooth and include it in the circular pattern, instead of picking every edge.
 
 ### Print tweaks for gears
 
-- **Elephant-foot chamfer.** Add a small chamfer around the bottom edge of the teeth (0.3 mm on his module-1 gear) so the squashed first layer doesn't bind. See [Elephant foot](../../print-quality/elephant-foot/README.md).
-- **No supports.** Section the part in your print orientation and chamfer any internal step that would need support; he used 1.2–1.25 mm chamfers on non-critical overhangs.
-- **Backlash.** Thin the teeth slightly. He trimmed tooth thickness after a test fit; the example script has a backlash setting (0.15 mm by default).
+- **Elephant-foot chamfer.** Add a small chamfer around the bottom edge of the teeth (0.3 mm on a module-1 gear) so the squashed first layer doesn't bind. See [Elephant foot](../../print-quality/elephant-foot/README.md).
+- **No supports.** Section the part in your print orientation and chamfer any internal step that would need support; 1.2–1.25 mm chamfers worked on non-critical overhangs.
+- **Backlash.** Thin the teeth slightly. Tooth thickness was trimmed after a test fit; the example script has a backlash setting (0.15 mm by default).
 - **Small nozzle for small gears.** Reprinting with a **0.25 mm nozzle and 0.1 mm layers** made the module-1 teeth much crisper than 0.4 mm. On the H2C, the 0.2 mm nozzle does the same job.
-- **Walls, not solid infill.** The repair gear used 4 walls, 0.15 mm layers and 50% infill; the nylon one used 3 walls and 30% infill. His advice: stress is highest at the surface, so add walls rather than going to 100% infill, which mostly hurts tolerances. See [Infill and walls](../infill-and-walls/README.md).
-- **Nylon settings he used:** dried filament, 280 °C, flow capped at 2 mm³/s for good layer bonding, 80 °C bed with a PA glue. Check your filament's datasheet.
+- **Walls, not solid infill.** The repair gear used 4 walls, 0.15 mm layers and 50% infill; the nylon one used 3 walls and 30% infill. The advice: stress is highest at the surface, so add walls rather than going to 100% infill, which mostly hurts tolerances. See [Infill and walls](../infill-and-walls/README.md).
+- **Nylon settings used:** dried filament, 280 °C, flow capped at 2 mm³/s for good layer bonding, 80 °C bed with a PA glue. Check your filament's datasheet.
 
 ### Free gear script (build123d)
 

@@ -1,7 +1,7 @@
 ---
 title: "Source notes: How much STRONGER is PLA+ really?"
 source: https://www.youtube.com/watch?v=uAoZCpXoPWo
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~12 min, published 2020-08-16; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, pla]

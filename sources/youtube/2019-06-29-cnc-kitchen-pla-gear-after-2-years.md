@@ -1,7 +1,7 @@
 ---
 title: "Source notes: 3D Printed PLA Gear after 2 Years? - Spur Gear Tool in Fusion360"
 source: https://www.youtube.com/watch?v=vuJmWKsCYcU
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~22 min, published 2019-06-29; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, cad, threads, gears]

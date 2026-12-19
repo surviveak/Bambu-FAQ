@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Super Soft TPU by FOAMING! - colorFabb varioShore TPU"
 source: https://www.youtube.com/watch?v=PtYaaBtm3XQ
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~16 min, published 2020-11-28; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials]

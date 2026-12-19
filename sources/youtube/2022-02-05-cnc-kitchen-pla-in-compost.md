@@ -1,7 +1,7 @@
 ---
 title: "Source notes: I put PLA 3D Prints in my Compost and this happened"
 source: https://www.youtube.com/watch?v=tavrkWrazWI
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, published 2022-02-05; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, outdoor, food-contact, composting]

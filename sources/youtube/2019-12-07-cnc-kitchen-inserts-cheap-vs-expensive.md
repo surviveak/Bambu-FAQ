@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Threaded Inserts for 3D Prints - Cheap VS Expensive"
 source: https://www.youtube.com/watch?v=G-UF4tv3Hvc
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~12 min, published 2019-12-07; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, threads, heat-set-inserts, fasteners, strength]

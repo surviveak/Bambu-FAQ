@@ -1,7 +1,7 @@
 ---
 title: "Source notes: What is TOUGH PLA?! Testing AzureFilm Strongman PLA"
 source: https://www.youtube.com/watch?v=to3OxYR_o1I
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~6 min, published 2018-08-24; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, pla]

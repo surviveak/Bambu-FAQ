@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Don't use desiccant bags unless you do this!"
 source: https://www.youtube.com/watch?v=6tHInlFfMcM
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~25 min, published 2024-10-19; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, drying, storage]

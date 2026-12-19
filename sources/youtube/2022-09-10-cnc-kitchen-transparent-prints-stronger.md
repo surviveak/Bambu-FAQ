@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Transparent FDM 3D Prints are Clearly Stronger!"
 source: https://www.youtube.com/watch?v=9qb25Gi4Jv0
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~18 min, published 2022-09-10; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, layer-adhesion, strength]

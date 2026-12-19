@@ -1,7 +1,7 @@
 ---
 title: "Source notes: 3D Printed Gear Repair with Fusion 360"
 source: https://www.youtube.com/watch?v=rHim8AVU9qw
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~19 min, published 2017-04-07; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, cad, threads, gears]

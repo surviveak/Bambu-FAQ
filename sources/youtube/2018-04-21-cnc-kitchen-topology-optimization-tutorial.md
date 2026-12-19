@@ -1,7 +1,7 @@
 ---
 title: "Source notes: TUTORIAL: Topology Optimization in Fusion 360 – 3D printing filament spool holder"
 source: https://www.youtube.com/watch?v=hAGFkWkqocI
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~24 min, published 2018-04-21; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, simulation, fea, topology-optimization]

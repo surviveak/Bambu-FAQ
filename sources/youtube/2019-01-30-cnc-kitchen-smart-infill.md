@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Load dependent Infill placement: Smart Infill for FDM 3D prints!"
 source: https://www.youtube.com/watch?v=q0YsC53mFvY
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~18 min, published 2019-01-30; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, infill, walls, strength]

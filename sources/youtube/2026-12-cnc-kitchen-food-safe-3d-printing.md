@@ -1,7 +1,7 @@
 ---
 title: "Source notes: I Changed My Mind About Food-Safe 3D Printing"
 source: https://www.youtube.com/watch?v=pdzOv-UZ3dE
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~36 min, published December 2026; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, outdoor, food-contact, composting]
@@ -23,7 +23,7 @@ Original: https://www.youtube.com/watch?v=pdzOv-UZ3dE
 - Filament: "food safe" claims often refer only to base resin (e.g. NatureWorks Ingeo 4043D, US FDA conditions); additives/pigments must also comply; each colour/brand differs. Bambu Lab PLA Pure: all ingredients incl. pigments verified for EU food-contact compliance, but limits: not above 60 °C, not for liquid foods. Also suitable grades exist in PETG, PP, some nylons, flexibles, igus wear filaments. Look for documentation for exact colour.
 - Printer path: PTFE tube (abrasion; German BfR: no adverse effects expected from swallowed PTFE particles from scratched pans); extruder gear dust (CF etc.) and grease; baked-on residue (brush; purge; cold pull).
 - Brass nozzles: often contain a few % lead (swab test turns red). Rindelaub et al. 2019: lead the only one of 15 elements detected in extracts from printed parts, not in filament; brass-nozzle samples 7–12× more lead than steel nozzle (nanogram scale); nozzle metal particles found.
-- Estimate: brass nozzle loses ~30 mg per ~10 km filament (~30 kg PLA; Igor/My Tech Fun); 3% lead, evenly distributed → ~30 µg lead per kg printed → 10 g cookie cutter ~0.3 µg ≈ lead in 30 ml tap water at EU limit 10 µg/L. EFSA 2025: adult (70 kg) ~15–30 µg/day from diet → eating the whole cutter adds 1–2%. No known safe level → use steel or lead-free nozzle if easy.
+- Estimate: brass nozzle loses ~30 mg per ~10 km filament (~30 kg PLA; estimate from another YouTube channel); 3% lead, evenly distributed → ~30 µg lead per kg printed → 10 g cookie cutter ~0.3 µg ≈ lead in 30 ml tap water at EU limit 10 µg/L. EFSA 2025: adult (70 kg) ~15–30 µg/day from diet → eating the whole cutter adds 1–2%. No known safe level → use steel or lead-free nozzle if easy.
 - Other contamination: silicone socks, wipers, bed coatings/glue/adhesives on part bottoms; workshop environment; commercial food-contact makers follow Good Manufacturing Practice.
 - Layer lines: bacteria are µm-size; food residue in grooves + moisture → biofilms (Hall et al. 2021 microscope images of biofilm in PLA layer grooves).
 - 2025 Hungarian study: PETG and NonOilen (PLA blend) cups with milk: hand-washed microbial counts rose over 10 days; dishwasher counts fell. But 70 °C dishwasher: PETG lost ~25% layer adhesion, NonOilen ~85%. PLA softens ~55–60 °C; heat+moisture → hydrolysis.

@@ -1,7 +1,7 @@
 ---
 title: "Source notes: (How) I finally got rid of these blobs!"
 source: https://www.youtube.com/watch?v=Hvw3DrVAeTA
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~8 min, published 2020-01-18; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, calibration, print-quality]

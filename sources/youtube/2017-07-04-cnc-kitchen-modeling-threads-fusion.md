@@ -1,7 +1,7 @@
 ---
 title: "Source notes: 3D printed threads - 3 ways to model them in Fusion 360"
 source: https://www.youtube.com/watch?v=1nhcKn7Kt8w
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~18 min, published 2017-07-04; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, cad, threads, gears]

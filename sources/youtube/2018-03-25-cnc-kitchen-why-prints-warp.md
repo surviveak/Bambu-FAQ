@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Understand WHY 3D prints WARP - Simple explanation with experiment!"
 source: https://www.youtube.com/watch?v=HNAtHl6kB7Y
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~2 min, published 2018-03-25; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, calibration, print-quality]

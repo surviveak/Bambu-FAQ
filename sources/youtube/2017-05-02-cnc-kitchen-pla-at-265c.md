@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Printing PLA at 265°C? How does printing temperature affect strength?"
 source: https://www.youtube.com/watch?v=mwS_2R2mIvo
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~10 min, published 2017-05-02; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, layer-adhesion, strength]

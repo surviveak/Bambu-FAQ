@@ -1,7 +1,7 @@
 ---
 title: "Source notes: I Automated Pressure Advance Using a Bed-Leveling Sensor"
 source: https://www.youtube.com/watch?v=sHLGrTBLxLg
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~21 min, published 2026-07-18; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, flow, speed, pressure-advance]

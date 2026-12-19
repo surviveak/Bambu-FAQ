@@ -25,7 +25,7 @@ updated: 2026-12-19
 
 ## PLA+ and tough PLA
 
-Modified PLAs ("PLA+", "Tough PLA", "Impact PLA", even "Eco ABS") blend PLA with modifiers such as elastomers or acrylic polymers. Stefan compared Polymaker's plain PolyLite PLA with its modified PolyMax PLA (2020), and earlier tested AzureFilm Strongman (2018).
+Modified PLAs ("PLA+", "Tough PLA", "Impact PLA", even "Eco ABS") blend PLA with modifiers such as elastomers or acrylic polymers. CNC Kitchen compared Polymaker's plain PolyLite PLA with its modified PolyMax PLA (2020), and earlier tested AzureFilm Strongman (2018).
 
 ![Six small charts comparing regular PLA and PLA+: tensile flat and upright, stiffness, hooks flat and upright, impact](images/pla-vs-pla-plus.svg)
 
@@ -38,7 +38,7 @@ Modified PLAs ("PLA+", "Tough PLA", "Impact PLA", even "Eco ABS") blend PLA with
 - **Printing is a little easier:** PolyMax warped less and printed matte. Quality was otherwise the same.
 - **It costs more:** PolyMax was about twice the price per kg, and other brands charge 5–40% extra.
 
-**When it's worth it:** clips, cases and parts that get dropped or knocked, where a bend is better than a snap. Stefan's question: for that job, is PETG a cheaper alternative? It's tough, yields, and handles more heat (see [PLA vs PETG vs ASA](../pla-petg-asa-compared/README.md)). For stiff, strong brackets that are loaded slowly, plain PLA is better.
+**When it's worth it:** clips, cases and parts that get dropped or knocked, where a bend is better than a snap. The video's question: for that job, is PETG a cheaper alternative? It's tough, yields, and handles more heat (see [PLA vs PETG vs ASA](../pla-petg-asa-compared/README.md)). For stiff, strong brackets that are loaded slowly, plain PLA is better.
 
 Strongman tuning, as a template for any new tough PLA: about 107% flow, a fan tower that settled on 85%, and a temperature tower that settled on 220 °C for layer adhesion.
 
@@ -56,11 +56,11 @@ Ten colours of dasFilament PLA, all made from the same base pellets with only th
 
 What to do with this:
 
-- **Avoid matte, silk and other specialty finishes for load-bearing parts.** They were consistently weaker, and Stefan finds they print less reliably too.
+- **Avoid matte, silk and other specialty finishes for load-bearing parts.** They were consistently weaker, and they tend to print less reliably too.
 - **If a filament gives you trouble, try another colour** before giving up on the brand.
 - **Don't treat colours as interchangeable** in a critical design. Test the colour you'll actually use, and expect bigger differences between brands than between colours.
 
-> **About annealing.** Stefan described annealing (about 30 min at 100 °C, then slow cooling) as lifting PLA from about 60 °C to over 170 °C. That's close to PLA's melting point, so it overstates the gain. As a reference, Polymaker's datasheet for its annealable HT-PLA lists a heat deflection temperature (1.8 MPa load) of about 59 °C as printed and about 72 °C after annealing. Under a lighter 0.45 MPa load, the annealed value is about 107 °C. Real gains depend on the grade, and standard PLA crystallises less. He also explained the warping: printing traps stress in each layer, and heating releases it, so parts shrink in X and Y and grow in Z.
+> **About annealing.** The video described annealing (about 30 min at 100 °C, then slow cooling) as lifting PLA from about 60 °C to over 170 °C. That's close to PLA's melting point, so it overstates the gain. As a reference, Polymaker's datasheet for its annealable HT-PLA lists a heat deflection temperature (1.8 MPa load) of about 59 °C as printed and about 72 °C after annealing. Under a lighter 0.45 MPa load, the annealed value is about 107 °C. Real gains depend on the grade, and standard PLA crystallises less. It also explained the warping: printing traps stress in each layer, and heating releases it, so parts shrink in X and Y and grow in Z.
 
 ## Foaming lightweight PLA (LW-PLA)
 
@@ -69,8 +69,8 @@ ColorFabb LW-PLA contains a **blowing agent** that releases gas in a hot nozzle.
 How to tune it:
 
 1. Print single-wall test parts across a temperature range. Below about 210 °C it behaves like normal PLA. Foaming starts around 215 °C and maxes out around 240–250 °C.
-2. **Reduce flow as it foams**, or you'll over-extrude. Measure the wall thickness and adjust; repeat, because speed and flow also change the foaming. Stefan reached a bit over 2× volume, about 44% density.
-3. Expect **stringing on travel moves**. More retraction helps, but too much clogs: 2.5 mm was his limit on a Prusa MK3S.
+2. **Reduce flow as it foams**, or you'll over-extrude. Measure the wall thickness and adjust; repeat, because speed and flow also change the foaming. The tests reached a bit over 2× volume, about 44% density.
+3. Expect **stringing on travel moves**. More retraction helps, but too much clogs: 2.5 mm was the limit on a Prusa MK3S.
 
 ![Line chart: tensile strength, stiffness and layer adhesion vs density for LW-PLA, all falling below the weight line](images/lw-pla-density.svg)
 
@@ -78,7 +78,7 @@ How to tune it:
 - **It stays tough.** Even foamed parts yielded rather than shattering, and upright impact samples absorbed similar energy at all densities.
 - **Annealing didn't help**: hooks annealed at 100 °C for 1 h broke at the same loads, and upright parts warped.
 - **Where it shines:** RC aircraft skins and other big, light, lightly loaded parts. Add stiffness with carbon rods or ribs. You can also vary temperature by height to make a dense/foamed sandwich.
-- **On a multi-nozzle printer like the H2C**, an idea Stefan wanted to try is printing a foamed LW-PLA skin with a solid PLA internal structure from the second nozzle.
+- **On a multi-nozzle printer like the H2C**, an idea suggested in the video is printing a foamed LW-PLA skin with a solid PLA internal structure from the second nozzle.
 
 ## Related
 

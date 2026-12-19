@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Solid-State Dehumidifier: The Ultimate Filament Dry Box"
 source: https://www.youtube.com/watch?v=n7EWexck8NE
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~17 min, published 2024-02-24; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, drying, storage]

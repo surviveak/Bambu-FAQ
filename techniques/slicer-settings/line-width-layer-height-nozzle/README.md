@@ -54,11 +54,11 @@ Line width (Bambu Studio: **Process › Quality › Line width**, with separate 
 
 ![Material laid down per second by nozzle size](images/nozzle-throughput.svg)
 
-He printed hooks with a 0.4 mm nozzle (2 or 4 walls), a 0.8 mm nozzle (1 or 2 walls) and an "emulated" 0.8 mm nozzle (0.4 mm nozzle at 210% width), with no infill.
+CNC Kitchen printed hooks with a 0.4 mm nozzle (2 or 4 walls), a 0.8 mm nozzle (1 or 2 walls) and an "emulated" 0.8 mm nozzle (0.4 mm nozzle at 210% width), with no infill.
 
 - **At the same wall thickness, all three were equally strong**, even per gram. A bigger nozzle doesn't bond layers better. Its parts are stronger only because the walls get thicker when you keep the same wall count.
 - **The real advantage is time.** A 0.8 mm nozzle at double the width and double the layer height puts down about **4×** the plastic per second, so you get much more strength **per hour**.
-- **Emulating a bigger nozzle with wider lines works too**, within your hotend's flow limit. His suggestion: emulate a 0.6 mm nozzle with a 0.4 mm one for a fast, strong profile.
+- **Emulating a bigger nozzle with wider lines works too**, within your hotend's flow limit. The suggestion: emulate a 0.6 mm nozzle with a 0.4 mm one for a fast, strong profile.
 
 **On the H2C**, the swappable Vortek hotends come in 0.2, 0.4, 0.6 and 0.8 mm, so switching nozzle size is easy. For big functional parts, a **0.6 mm hotend at 0.3 mm layers** is a sweet spot. Use 0.4 mm with wide lines when you need fine detail in the same print.
 
@@ -68,7 +68,7 @@ The line-width test found **wider lines bonded slightly better** and beat more n
 
 ## Quick reference (0.4 mm nozzle unless noted)
 
-These starting points apply his rules (layer ≤ ½ nozzle, wider lines for strength). They are not values he tested directly.
+These starting points apply these rules (layer ≤ ½ nozzle, wider lines for strength). They are not values that were tested directly.
 
 | Goal | Layer height | Line width |
 |---|---|---|

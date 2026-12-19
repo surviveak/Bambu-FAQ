@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Texturing 3D Prints for Strength!"
 source: https://www.youtube.com/watch?v=3-ygdNQThAs
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~10 min, published 2021-04-24; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, strength, brick-layers]

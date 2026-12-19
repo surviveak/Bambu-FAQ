@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Which LAYER HEIGHT gives you the STRONGEST 3D prints?"
 source: https://www.youtube.com/watch?v=fbSQvJJjw2Q
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~14 min, published 2019-05-04; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, line-width, layer-height, nozzle-size, strength]

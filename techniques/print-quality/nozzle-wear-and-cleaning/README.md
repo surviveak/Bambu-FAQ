@@ -19,17 +19,17 @@ Nozzles wear out and get dirty, and both show up as print problems that look lik
 
 ## Which filaments wear nozzles
 
-Brass is used because it's easy to machine and conducts heat well, but it's soft. Plain PLA, PETG and ABS hardly wear it, though Stefan still found visible wear on a nozzle after more than 1000 hours. The additives are what grind:
+Brass is used because it's easy to machine and conducts heat well, but it's soft. Plain PLA, PETG and ABS hardly wear it, though CNC Kitchen still found visible wear on a nozzle after more than 1000 hours. The additives are what grind:
 
 | Additive | Wear risk on brass | Notes |
 |---|---|---|
 | Carbon or glass fibre | **High** | 360 g of CF-PETG destroyed a cheap brass nozzle. |
-| Glow-in-the-dark (strontium aluminate) | Varies | Online reports say a few hundred grams; his 330 g of DasFilament glow PLA left no measurable wear. Particle size probably matters. |
+| Glow-in-the-dark (strontium aluminate) | Varies | Online reports say a few hundred grams; 330 g of DasFilament glow PLA left no measurable wear. Particle size probably matters. |
 | Wood, metal fills | Medium to high | Fibres and metal particles grind. |
 | White (titanium dioxide) and other heavy pigments | Low, adds up | The same mild abrasive used in toothpaste. |
 | Anti-warp mineral fillers | Low to medium | Not always on the label. |
 
-On the **H2C** this is mostly handled for you: the induction hotends use **hardened-steel** nozzles, except the 0.2 mm, which is stainless. Keep abrasive filaments off the 0.2 mm, and on any brass-nozzle printer use hardened steel, ruby or tungsten carbide for abrasives. See [Engineering filaments](../../materials/engineering-filaments/README.md) for the trade-off: Stefan saw weaker layer bonding with a hardened-steel nozzle than with brass.
+On the **H2C** this is mostly handled for you: the induction hotends use **hardened-steel** nozzles, except the 0.2 mm, which is stainless. Keep abrasive filaments off the 0.2 mm, and on any brass-nozzle printer use hardened steel, ruby or tungsten carbide for abrasives. See [Engineering filaments](../../materials/engineering-filaments/README.md) for the trade-off: CNC Kitchen saw weaker layer bonding with a hardened-steel nozzle than with brass.
 
 ## How a nozzle actually wears
 
@@ -44,7 +44,7 @@ On the **H2C** this is mostly handled for you: the induction hotends use **harde
 
 ## Measuring the inside: the cold pull
 
-A cold pull pulls out an imprint of the nozzle's interior, so you can see residue and even measure the bore. Stefan's method for PLA:
+A cold pull pulls out an imprint of the nozzle's interior, so you can see residue and even measure the bore. The method for PLA:
 
 1. Use **very dry PLA** (bubbles spoil the imprint). Heat to about 180 °C and push a few mm through.
 2. Let it cool below 40 °C, and release the extruder tension so the gears don't mark the filament.
@@ -61,7 +61,7 @@ Plastic that sits hot for too long degrades and leaves dark residue inside the n
 - When you extrude by hand, the strand is uneven and curls sideways instead of hanging straight down.
 - A cold-pull imprint comes out black and crusty.
 
-Stefan's ruined ABS nozzle couldn't be saved by repeated cold pulls. A **cleaning (purge) filament** did it. He used 3Dklean, the 3D-printing version of the purge compounds used on injection-moulding machines:
+A ruined ABS nozzle couldn't be saved by repeated cold pulls. A **cleaning (purge) filament** did it. The test used 3Dklean, the 3D-printing version of the purge compounds used on injection-moulding machines:
 
 1. Heat to about 230 °C and push cleaning filament through until the old plastic is gone.
 2. **Wait about 5 minutes.** Bubbles are normal.

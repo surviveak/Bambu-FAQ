@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Heated Chambers: Game-Changer for 3D Prints?"
 source: https://www.youtube.com/watch?v=WrQiUL0jAzc
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~12 min, published 2023-10-21; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, layer-adhesion, strength]

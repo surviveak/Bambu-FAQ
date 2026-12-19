@@ -1,7 +1,7 @@
 ---
 title: "Source notes: BIG nozzles - HOW they (can) make your 3D prints STRONGER"
 source: https://www.youtube.com/watch?v=QfASQ8VgAbk
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~13 min, published 2019-11-23; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, line-width, layer-height, nozzle-size, strength]

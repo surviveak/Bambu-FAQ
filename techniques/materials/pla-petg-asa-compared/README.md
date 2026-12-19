@@ -21,7 +21,7 @@ Which of the three everyday filaments should a part be printed in? CNC Kitchen's
 
 ## The head-to-head (Prusament, 2020)
 
-Stefan printed the same parts in Prusament PLA, PETG and ASA on a stock Prusa MK3S with stock settings and no enclosure. PLA ran at 215 °C with full fan, PETG at 250 °C with 30–50% fan, and ASA at 260 °C with 20% fan.
+CNC Kitchen printed the same parts in Prusament PLA, PETG and ASA on a stock Prusa MK3S with stock settings and no enclosure. PLA ran at 215 °C with full fan, PETG at 250 °C with 30–50% fan, and ASA at 260 °C with 20% fan.
 
 ![Six small charts comparing PLA, PETG and ASA: flat hook, upright hook, stiffness, impact, oven failure temperature and cost per metre](images/pla-petg-asa-compared.svg)
 
@@ -29,7 +29,7 @@ What the numbers mean:
 
 - **Strength:** PLA's flat-printed hook held 73 kg against 57 kg for ASA and 55 kg for PETG. PLA and ASA snapped suddenly. PETG never snapped; it just kept stretching, which makes PETG parts forgiving.
 - **Layer adhesion:** printed upright, PLA kept 55% of its flat strength and PETG 46%. ASA kept only 29%. ASA, like ABS, wants a warm chamber and little fan. Even a ~30 °C enclosure gave its upright hooks 20% more strength. See [Layer adhesion](../../print-quality/layer-adhesion/README.md).
-- **Stiffness:** PLA is the stiffest at 3300 MPa, ASA is at 2300 MPa, and PETG is the floppiest at 1900 MPa. (In the video he called PETG "70% of PLA"; his own numbers work out to about 58%.)
+- **Stiffness:** PLA is the stiffest at 3300 MPa, ASA is at 2300 MPa, and PETG is the floppiest at 1900 MPa. (The video called PETG "70% of PLA"; the measured numbers work out to about 58%.)
 - **Impact:** in a notched Izod test, ASA absorbed more than three times PLA's energy (18 vs 5 kJ/m²). PETG, despite its stretchy behaviour in slow tests, managed only 8.6 kJ/m². A material can be ductile under slow loads and still break easily when hit.
 - **Heat:** loaded in an oven, PLA started to give at 60 °C and failed at 65 °C. PETG held to about 80 °C and failed at 85 °C. ASA softened at 110 °C and failed at 120 °C, hot enough for boiling water. (Bambu's own guidance puts PLA softening around 45 °C and PETG around 70 °C, so treat the oven numbers as the upper limit for a lightly loaded part.)
 - **Print quality:** all three looked great when tuned. PETG strung slightly; ASA bridged worst but handled steep overhangs best, and showed a little more shrinkage.
@@ -38,7 +38,7 @@ What the numbers mean:
 
 ## Stiffness ranking (2018)
 
-When a part needs to stay rigid rather than just not break, look at **stiffness** (modulus), not strength. Stefan bent solid 120 × 12 × 4 mm bars on a home-made 3-point jig.
+When a part needs to stay rigid rather than just not break, look at **stiffness** (modulus), not strength. CNC Kitchen bent solid 120 × 12 × 4 mm bars on a home-made 3-point jig.
 
 ![Chart: bending modulus of PP, nylon, ABS, PETG, PLA, carbon-fibre PETG and nano-diamond PLA](images/stiffness-ranking.svg)
 
@@ -50,13 +50,13 @@ When a part needs to stay rigid rather than just not break, look at **stiffness*
 
 ## In the cold (−20 °C, 2018)
 
-Will prints survive winter? Stefan chilled hooks and impact samples in an ice-salt bath to about −20 °C.
+Will prints survive winter? CNC Kitchen chilled hooks and impact samples in an ice-salt bath to about −20 °C.
 
 ![Chart: hook failure loads at about 20 °C vs −20 °C for PLA, PC, PETG, nylon and ABS](images/cold-temperature-hooks.svg)
 
 - **Every material got stronger** in the hook test; PLA went past 100 kg.
 - **But they got more brittle.** PETG stretched less and then shattered. Polycarbonate's impact energy roughly halved, and nylon's dropped from 36% to 25%. ABS barely changed.
-- His conclusion: none of them changed character at −20 °C, so parts stay usable. Brittle parts give less warning before they break, though, and colder climates will push this further.
+- Conclusion: none of them changed character at −20 °C, so parts stay usable. Brittle parts give less warning before they break, though, and colder climates will push this further.
 
 ## How do prints compare with wood? (2022)
 
@@ -78,11 +78,11 @@ Will prints survive winter? Stefan chilled hooks and impact samples in an ice-sa
 | Maximum stiffness | Carbon- or glass-filled filaments, or just a thicker section | Fillers roughly double stiffness along the print direction. |
 | Light and stiff | Rethink the design (ribs, thicker walls, plywood?) | Prints are heavy for their stiffness. |
 
-Stefan's own picks: PLA for most things; PETG when he needs more toughness and heat resistance without the smell of ASA; ASA for hot or demanding jobs. For a drone frame, he'd use PLA or ASA, not PETG, because PETG is heavy for its strength and stiffness and barely tougher than PLA under impact.
+CNC Kitchen's own picks: PLA for most things; PETG when you need more toughness and heat resistance without the smell of ASA; ASA for hot or demanding jobs. For a drone frame, the video suggests PLA or ASA, not PETG, because PETG is heavy for its strength and stiffness and barely tougher than PLA under impact.
 
 ### On the H2C
 
-- **ASA/ABS:** use Bambu's ABS/ASA profiles with chamber heating on. In Stefan's test, even a 30 °C box added 20% layer strength, and the H2C's active chamber goes much hotter. Keep the part fan low on strength-critical parts.
+- **ASA/ABS:** use Bambu's ABS/ASA profiles with chamber heating on. In CNC Kitchen's test, even a 30 °C box added 20% layer strength, and the H2C's active chamber goes much hotter. Keep the part fan low on strength-critical parts.
 - **PLA/PETG:** keep chamber heating **off** and the door or lid as the profile says. A hot chamber softens these filaments in the extruder and causes clogs.
 - Dry PETG and ASA before printing; both pick up moisture. See [Drying and storing filament](../drying-and-storing-filament/README.md).
 

@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Vacuum VS Dehydrator! What's the best way to dry filament?"
 source: https://www.youtube.com/watch?v=eqQRN9TUw08
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~17 min, published 2020-04-25; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, drying, storage]

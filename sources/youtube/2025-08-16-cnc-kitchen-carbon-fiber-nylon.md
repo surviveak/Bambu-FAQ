@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Everyone gets this Wrong when 3D Printing Carbon Fiber Nylon"
 source: https://www.youtube.com/watch?v=u8dIpwd6tzo
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~22 min, published 2025-08-16; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials]

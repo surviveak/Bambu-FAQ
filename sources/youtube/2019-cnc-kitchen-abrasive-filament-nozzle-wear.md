@@ -1,7 +1,7 @@
 ---
 title: "Source notes: HOW MUCH abrasive filaments damage your nozzle!"
 source: https://www.youtube.com/watch?v=uvlMeTnjriQ
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, publish date not captured (about 2019); read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, nozzles, maintenance]

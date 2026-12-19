@@ -61,7 +61,7 @@ PEBA and FiberFlex 30D lost only about a quarter of their energy per bounce. The
 
 ![Chart: VarioShore Shore A hardness vs print temperature, minimum at 220 °C](images/varioshore-hardness.svg)
 
-- **Tune flow per temperature** by printing single walls and measuring them. Stefan needed 113% flow at 190 °C (no foam) and only 57% at 220 °C (maximum foam, double the volume). Above 220 °C it foamed less.
+- **Tune flow per temperature** by printing single walls and measuring them. The test needed 113% flow at 190 °C (no foam) and only 57% at 220 °C (maximum foam, double the volume). Above 220 °C it foamed less.
 - At 220 °C it measured 65A, almost as soft as the hard-to-print Diabase X60 (59A), yet it's easy enough to print on a Bowden Ender-3. Being half as dense made it more than four times softer by indentation depth.
 - **Extras:** foamed parts are matte and paintable, float (about 0.5–0.6 g/cm³), and barely absorb water (about 1% in 14 h; the bubbles are closed). Expect stringing on travel moves.
 

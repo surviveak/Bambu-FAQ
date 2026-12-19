@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Which is the MOST RIGID 3D printing material?"
 source: https://www.youtube.com/watch?v=te0Wwf7Dxj4
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~8 min, published 2018-10-07; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, strength]

@@ -20,21 +20,21 @@ Three questions that come up constantly: Will it survive outside? Can it touch f
 - **Food:** it depends on the filament, the printer and especially the use. A cookie cutter is low risk; a water bottle isn't.
 - **Compost:** PLA doesn't break down in a home compost. "Biodegradable" usually means *industrial* composting.
 
-> Stefan is a mechanical engineer, not a food-safety expert, and says so. Nothing here certifies a part as food safe. If you **sell** anything for food contact, you're responsible for showing the finished product meets food-contact regulations. He wouldn't sell printed kitchenware without that.
+> The source video comes from a mechanical engineer, not a food-safety expert, and says so. Nothing here certifies a part as food safe. If you **sell** anything for food contact, you're responsible for showing the finished product meets food-contact regulations. The video's advice is not to sell printed kitchenware without that.
 
 ![Animation: a PLA and a PLA/PHB test card over 100 days in a garden compost; PLA only fades, the PHB blend crumbles at the thin steps](images/compost.gif)
 
 ## Outdoors: seven years on a fence
 
-At RMRRF 2024 Stefan met Stan Baldwin (3D PT), who hung identical test chips on a **west-facing fence in Denver for seven years**, with a matching control chip of each kept indoors.
+At RMRRF 2024, CNC Kitchen covered a maker's experiment that hung identical test chips on a **west-facing fence in Denver for seven years**, with a matching control chip of each kept indoors.
 
 - **PLA was the worst:** very brittle and badly faded (a pink went pale) within 1–2 years. That's fine for a garden marker you don't mind replacing.
 - **PETG and nylon were the best:** mostly just some colour loss.
 - **Carbon-fibre filaments** held up well, if black is OK.
-- ABS, PP, TPU, wood, cork and metal fills were also in the set; Stan sells the full report.
+- ABS, PP, TPU, wood, cork and metal fills were also in the set.
 - **Secure your experiment:** squirrels knocked the board down, and several samples broke in the fall rather than from weathering.
 
-For outdoor parts, ASA is the usual UV-resistant choice (see [PLA vs PETG vs ASA](../pla-petg-asa-compared/README.md)). Stan didn't test it, so the seven-year result doesn't cover it.
+For outdoor parts, ASA is the usual UV-resistant choice (see [PLA vs PETG vs ASA](../pla-petg-asa-compared/README.md)). It wasn't in the test, so the seven-year result doesn't cover it.
 
 ## Food contact: what actually matters
 
@@ -55,7 +55,7 @@ For outdoor parts, ASA is the usual UV-resistant choice (see [PLA vs PETG vs ASA
 There's no known safe level of lead, so **use a steel or lead-free nozzle** when it's easy. On the **H2C** it is: the induction hotends are hardened steel, and the 0.2 mm is stainless.
 
 **4. Layer lines and cleaning.** The grooves between layers trap food residue, where bacteria can form **biofilms**.
-- In Stefan's agar-plate demo, deliberately contaminated prints still grew hundreds of colonies after washing. Dishwashed PETG was worst; it came out heavier, likely because water had got into the infill.
+- In CNC Kitchen's agar-plate demo, deliberately contaminated prints still grew hundreds of colonies after washing. Dishwashed PETG was worst; it came out heavier, likely because water had got into the infill.
 - In a 2025 study, dishwashing kept germ counts down better than hand washing, but a 70 °C cycle cost PETG about a quarter of its layer strength and a PLA blend about 85%.
 - PLA softens at 55–60 °C, so it isn't dishwasher-safe.
 
@@ -63,7 +63,7 @@ There's no known safe level of lead, so **use a steel or lead-free nozzle** when
 
 **6. Keep perspective.** Scratched plastic cutting boards also shed plastic and hide bacteria. A 2022 European test found almost a quarter of 44 shop-bought silicone baking moulds released too much or increasing amounts of substances. Hold printed parts to the same standard as everything else in the kitchen.
 
-### What he'd print and what he wouldn't
+### What to print and what to buy
 
 ![Three columns: fine (cookie cutters, dry scoops), think first (egg separator, liquid funnel), buy instead (cups, bottles, hot food, baby items)](images/kitchen-print-verdict.svg)
 
@@ -85,7 +85,7 @@ There's no known safe level of lead, so **use a steel or lead-free nozzle** when
 - **Industrially compostable** plastics like PLA only do that at the high temperatures and humidity of an industrial composting plant.
 - **Bio-based isn't the same as biodegradable.** Bio-PET doesn't break down, while fossil-based PVA does.
 
-Stefan buried four "bio" filaments plus his coffee-filled PLA in an insulated garden thermo-composter for 100 days.
+CNC Kitchen buried four "bio" filaments plus a coffee-filled PLA in an insulated garden thermo-composter for 100 days.
 
 ![Chart: flat and upright tensile strength before and after 100 days in compost for PLA, PLA/PHA, GreenTEC Pro and NonOilen](images/compost-strength.svg)
 
@@ -103,6 +103,6 @@ Stefan buried four "bio" filaments plus his coffee-filled PLA in an insulated ga
 
 ## Sources
 
-- CNC Kitchen, *I changed my mind about food-safe 3D printing* (December 2026; no sponsor; mentions his own store's lead-free nozzles): [notes](../../../sources/youtube/2026-12-cnc-kitchen-food-safe-3d-printing.md). The video cites Rindelaub et al. (2019), Hall et al. (2021), a 2025 Hungarian dishwasher study, Ak, Cliver and Kaspar (1994), a 2023 *Nature Nanotechnology* study, BEUC (2022), EFSA (2025) and BfR guidance.
-- CNC Kitchen, *3D prints outside for 7 years* (RMRRF 2024; Stan Baldwin's experiment): [notes](../../../sources/youtube/2024-05-11-cnc-kitchen-rmrrf-prints-outside-7-years.md)
+- CNC Kitchen, *I changed my mind about food-safe 3D printing* (December 2026; no sponsor; mentions the channel's own store's lead-free nozzles): [notes](../../../sources/youtube/2026-12-cnc-kitchen-food-safe-3d-printing.md). The video cites several peer-reviewed studies (1994–2025) plus BEUC, EFSA and BfR guidance; see its description for the list.
+- CNC Kitchen, *3D prints outside for 7 years* (RMRRF 2024; a seven-year outdoor experiment): [notes](../../../sources/youtube/2024-05-11-cnc-kitchen-rmrrf-prints-outside-7-years.md)
 - CNC Kitchen, *I put PLA 3D prints in my compost* (2022): [notes](../../../sources/youtube/2022-02-05-cnc-kitchen-pla-in-compost.md)

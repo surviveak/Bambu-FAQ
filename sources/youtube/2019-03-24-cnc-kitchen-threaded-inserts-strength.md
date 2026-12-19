@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Threaded Inserts in 3D Prints - How strong are they?"
 source: https://www.youtube.com/watch?v=iR6OBlSzp7I
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~12 min, published 2019-03-24; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, threads, heat-set-inserts, fasteners, strength]

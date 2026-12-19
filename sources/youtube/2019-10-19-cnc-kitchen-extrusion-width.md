@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Extrusion Width - The magic parameter for strong 3D prints?"
 source: https://www.youtube.com/watch?v=9YaJ0wSKKHA
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~15 min, published 2019-10-19; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, line-width, layer-height, nozzle-size, strength]

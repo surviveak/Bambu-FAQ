@@ -1,7 +1,7 @@
 ---
 title: "Source notes: The BEST 3D printing material? Comparing PLA, PETG & ASA (ABS) feat. Prusament"
 source: https://www.youtube.com/watch?v=ycGDR752fT0
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~17 min, published 2020-02-01; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, strength]

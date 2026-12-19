@@ -35,7 +35,7 @@ If you "fix" steps/mm from a cube, you're likely to make things worse.
 
 ![Diagram: outer and inner dimensions of a ring with correct and too much flow; the average stays on the centreline](images/inner-outer-measurement.svg)
 
-Stefan uses the **CaliFlower** from Vector3D (paid; a spreadsheet does the maths). It has 100 mm and 50 mm references, flat measuring faces with stops, and chamfers top and bottom. You take 10 dimensions, three times each, which takes about 5 minutes and gives X/Y error **and** skew.
+CNC Kitchen uses the **CaliFlower** from Vector3D (paid; a spreadsheet does the maths). It has 100 mm and 50 mm references, flat measuring faces with stops, and chamfers top and bottom. You take 10 dimensions, three times each, which takes about 5 minutes and gives X/Y error **and** skew.
 
 1. **Tune the filament first**: temperature, flow, retraction and pressure advance.
 2. **Use decent calipers** with steady pressure, held parallel to the face.
@@ -44,11 +44,11 @@ Stefan uses the **CaliFlower** from Vector3D (paid; a spreadsheet does the maths
 
 ![Chart: scale-up needed for PLA, PETG, ABS and ASA, and measured skew of a dozen printers](images/shrink-and-skew.svg)
 
-- PLA needed **+0.35%**, PETG **+0.4%**, and ABS/ASA about **+0.7%**. All the printers he tested printed slightly **undersized**, mostly from thermal shrinkage.
+- PLA needed **+0.35%**, PETG **+0.4%**, and ABS/ASA about **+0.7%**. All the printers tested printed slightly **undersized**, mostly from thermal shrinkage.
 - **OrcaSlicer** has a per-filament shrinkage setting (Cura too). In other slicers, scale the model.
 - X and Y errors weren't always equal, so occasionally scale the axes separately.
-- **Skew under 0.1° is normal.** Most of his Bambu and Prusa machines were near zero; a pre-production A1 Mini was 0.55°, about 1.7 mm across the bed.
-- One round of measuring and correcting cut his error by roughly 10×. Under 0.1 mm is good enough for most work. Check by reprinting.
+- **Skew under 0.1° is normal.** Most of the Bambu and Prusa machines were near zero; a pre-production A1 Mini was 0.55°, about 1.7 mm across the bed.
+- One round of measuring and correcting cut the error by roughly 10×. Under 0.1 mm is good enough for most work. Check by reprinting.
 
 **Calibration cubes still have a use** as a quick visual quality check: wall consistency, corners (pressure advance), top surface (flow), and the letters (cooling and overhangs). See [Accurate holes](../../design-for-printing/accurate-holes/README.md) for sizing holes and pins.
 
@@ -63,11 +63,11 @@ Stefan uses the **CaliFlower** from Vector3D (paid; a spreadsheet does the maths
 
 In flow tests on a Prusa (Bondtech gears), Hemera, OmniaDrop and LGX, **any reasonable tension gave the same result once the teeth bit**. Only the extremes hurt. On the LGX, the tightest gap settings were "devastating" for PLA, while on an Ender-3 extruder **lowering** tension improved high-flow results.
 
-**Stefan's rule:** about 95% of feeding problems are *downstream* of the extruder. Check the PTFE tube, dirty or worn gears, a partial clog, heat creep from a failed hotend fan, too-low temperature, or exceeding your flow limit ([Flow rate and fast printing](../../slicer-settings/flow-rate-and-fast-printing/README.md)). Only then look at the filament's bite marks. If your extruder has no tension adjustment, as is common on enclosed consumer printers, this list *is* the troubleshooting.
+**Rule of thumb:** about 95% of feeding problems are *downstream* of the extruder. Check the PTFE tube, dirty or worn gears, a partial clog, heat creep from a failed hotend fan, too-low temperature, or exceeding your flow limit ([Flow rate and fast printing](../../slicer-settings/flow-rate-and-fast-printing/README.md)). Only then look at the filament's bite marks. If your extruder has no tension adjustment, as is common on enclosed consumer printers, this list *is* the troubleshooting.
 
 ## Ugly, inconsistent layers: check the drive gear
 
-His Cetus printer had rough, uneven layers for two years. He worked through the usual suspects:
+A Cetus printer in the tests had rough, uneven layers for two years. The usual suspects, worked through in order: the usual suspects:
 
 | Suspect | How to check |
 |---|---|
@@ -75,7 +75,7 @@ His Cetus printer had rough, uneven layers for two years. He worked through the 
 | Play | Loose pulley set screws (random layer shifts), a loose hotend or nozzle |
 | Uneven flow | Filament diameter, acceleration lag (print very slowly to compare; use pressure advance), extruder slip, Bowden drag |
 
-The cause was **an off-centre bore in the extruder drive gear**. The gear wobbled, so the amount of filament fed changed through every rotation, giving a repeating over/under-extrusion. He spotted it by running the extruder fast with G-code and watching the gear. Swapping the gear (plus a new spring-loaded idler) made the printer print "just shy of perfect".
+The cause was **an off-centre bore in the extruder drive gear**. The gear wobbled, so the amount of filament fed changed through every rotation, giving a repeating over/under-extrusion. It was spotted by running the extruder fast with G-code and watching the gear. Swapping the gear (plus a new spring-loaded idler) made the printer print "just shy of perfect".
 
 ## Random blobs on smooth walls: too many tiny moves
 
@@ -87,7 +87,7 @@ Modern 32-bit boards like the H2C's rarely choke like this. Bambu Studio and Orc
 
 ## Why prints warp
 
-Plastic shrinks as it cools from over 200 °C. Each new layer contracts and pulls on the layers beneath it. Stefan demonstrated this with stacked strips of pre-stretched tape. Once the combined pull beats the bed adhesion, the corners lift. Higher-temperature, higher-shrink plastics (ABS, ASA, PC, nylon) warp most. The fixes all reduce that pull or increase the grip:
+Plastic shrinks as it cools from over 200 °C. Each new layer contracts and pulls on the layers beneath it. CNC Kitchen demonstrated this with stacked strips of pre-stretched tape. Once the combined pull beats the bed adhesion, the corners lift. Higher-temperature, higher-shrink plastics (ABS, ASA, PC, nylon) warp most. The fixes all reduce that pull or increase the grip:
 
 - A warm chamber (the H2C's heated chamber for ABS/ASA/PC).
 - Less part cooling on those materials.

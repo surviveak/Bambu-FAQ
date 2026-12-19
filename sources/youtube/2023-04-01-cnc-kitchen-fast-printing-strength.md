@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Fast 3D printing is bad for Strength! (and how to fix it!)"
 source: https://www.youtube.com/watch?v=qBvTWFEd7rk
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, ~15 min, published 2023-04-01; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, layer-adhesion, strength]

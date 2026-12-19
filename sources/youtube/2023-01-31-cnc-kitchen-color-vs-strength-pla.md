@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Myth Busting: Color vs Strength in PLA"
 source: https://www.youtube.com/watch?v=BMSp1WDqtpI
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, published 2023-01-31; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, materials, pla]

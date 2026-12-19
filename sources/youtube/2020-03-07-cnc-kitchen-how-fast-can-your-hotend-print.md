@@ -1,7 +1,7 @@
 ---
 title: "Source notes: How fast can your hotend print?"
 source: https://www.youtube.com/watch?v=0xRtypDjNvI
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, published 2020-03-07; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, flow, speed, pressure-advance]

@@ -1,7 +1,7 @@
 ---
 title: "Source notes: Stop Printing Flat, the 45° secret for stronger parts"
 source: https://www.youtube.com/watch?v=7aJ4dDyyf20
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, 17:04, published 2025-10-26; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, print-orientation, strength, anisotropy, surface-quality]

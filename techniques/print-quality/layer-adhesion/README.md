@@ -61,9 +61,9 @@ A fresh bead has to re-melt the top of the layer below to bond with it. If that 
 
 Fast printers can move faster than their hotends can melt plastic. **Matte bands** on an otherwise glossy print are the giveaway: that's where flow went past the melt limit.
 
-- **Stock Bambu X1 hotend (PLA):** clean to about 23 mm³/s in the flow test. Layer strength slipped from 36 MPa at 12 mm³/s to 31 MPa at 28 mm³/s. That drop was smaller than he expected, but real parts printed at full default speed broke noticeably early.
+- **Stock Bambu X1 hotend (PLA):** clean to about 23 mm³/s in the flow test. Layer strength slipped from 36 MPa at 12 mm³/s to 31 MPa at 28 mm³/s. That drop was smaller than expected, but real parts printed at full default speed broke noticeably early.
 - **High-flow CHT nozzle:** held 35–37 MPa at every rate and ran clean to about 34 mm³/s, roughly 50% more flow.
-- **His fix:** lower the filament's **max volumetric speed** step by step until under-extrusion disappears and the layers bond well.
+- **The fix:** lower the filament's **max volumetric speed** step by step until under-extrusion disappears and the layers bond well.
 
 On your printer, run the max flow (volumetric speed) calibration for each filament, then set that filament's max volumetric speed a little below the result for structural parts.
 
@@ -78,12 +78,12 @@ On your printer, run the max flow (volumetric speed) calibration for each filame
 | **Actively heated to 65 °C** | **74%** | **77%** |
 
 - **Why it helps:** the layer below is already warm and the new layer cools more slowly, so they weld more deeply. A warm chamber also reduces warping, lets stretched extrudate relax and stops ABS from cracking between layers. Fracture surfaces went from flat and clean to torn through several layers.
-- **The H2C heats its chamber to 65 °C**, the same setting he tested. Use it for ABS, ASA, PC and nylon.
+- **The H2C heats its chamber to 65 °C**, the same setting that was tested. Use it for ABS, ASA, PC and nylon.
 - **Not for PLA, and usually not PETG.** A hot chamber makes PLA curl and can cause **heat creep** (the filament softens before the hotend and jams). Leave the chamber unheated and vented for PLA.
 
 ## Going further: fully dense prints
 
-The [clear PETG](../../materials/clear-petg/README.md) recipe has these properties: slow, hot, no fan, 100% aligned infill and about 102% flow. It isn't only good for clarity. In his tests it took PETG layer strength from **65% to 75%** of flat, and over **80%** with 30% fan to reduce print defects. Larger samples reached **93%**, nearly isotropic. The catch is that it's very slow and only practical for simple shapes.
+The [clear PETG](../../materials/clear-petg/README.md) recipe has these properties: slow, hot, no fan, 100% aligned infill and about 102% flow. It isn't only good for clarity. In the tests it took PETG layer strength from **65% to 75%** of flat, and over **80%** with 30% fan to reduce print defects. Larger samples reached **93%**, nearly isotropic. The catch is that it's very slow and only practical for simple shapes.
 
 ## Recipe for strong functional parts
 
@@ -94,7 +94,7 @@ The [clear PETG](../../materials/clear-petg/README.md) recipe has these properti
 | ABS / ASA | Upper end | Minimal | Below the max-flow limit | **Heated, 65 °C** |
 | PC / PC blends | Upper end | Minimal | Below the max-flow limit | **Heated, 65 °C** |
 
-Temperatures in the table come from his tests. Stay inside the range where your own filament still prints cleanly, since one PETG peaked at 245 °C and another at 220 °C.
+Temperatures in the table come from CNC Kitchen's tests. Stay inside the range where your own filament still prints cleanly, since one PETG peaked at 245 °C and another at 220 °C.
 
 Combine this with [print orientation](../../design-for-printing/print-orientation-strength/README.md), so the load runs along the layers where you can, and **dry your filament**. Wet PETG gave noticeably weaker parts on a humid day.
 

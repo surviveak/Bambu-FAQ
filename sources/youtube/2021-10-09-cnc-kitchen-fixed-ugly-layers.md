@@ -1,7 +1,7 @@
 ---
 title: "Source notes: (HOW) I fixed the Ugly Layers on my 3D Printer"
 source: https://www.youtube.com/watch?v=a3oQy6v3MrA
-creator: "CNC Kitchen (Stefan Hermann), YouTube"
+creator: "CNC Kitchen, YouTube"
 format: YouTube video, published 2021-10-09; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, calibration, print-quality]
