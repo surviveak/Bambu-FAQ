@@ -31,7 +31,7 @@ def frontmatter(text):
                 if v.startswith('"'):
                     v = v[1:].split('"', 1)[0]          # quoted value: keep any '#'
                 else:
-                    v = re.split(r"\s#", v, 1)[0].strip()  # strip trailing comments
+                    v = re.split(r"\s#", v, maxsplit=1)[0].strip()  # strip trailing comments
                 out[k.strip()] = v
     return out
 
