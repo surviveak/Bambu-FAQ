@@ -81,6 +81,11 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Hotend benchmark for fast profiles](youtube/2022-04-02-cnc-kitchen-hotend-benchmark-fast-profiles.md) | [Flow and fast printing guide](../techniques/slicer-settings/flow-rate-and-fast-printing/README.md) |
 | 2026-12-19 | CNC Kitchen | [High-speed printing: hotend and sock](youtube/2021-05-15-cnc-kitchen-high-speed-printing-hotend-sock.md) | [Flow and fast printing guide](../techniques/slicer-settings/flow-rate-and-fast-printing/README.md) |
 | 2026-12-19 | CNC Kitchen | [Automated pressure advance](youtube/2026-07-18-cnc-kitchen-automated-pressure-advance.md) | [Flow and fast printing guide](../techniques/slicer-settings/flow-rate-and-fast-printing/README.md) |
+| 2026-12-19 | CNC Kitchen | [Calibration cubes: more harm than good?](youtube/2024-01-27-cnc-kitchen-calibration-cubes.md) | [Calibration guide](../techniques/print-quality/calibration-that-matters/README.md) |
+| 2026-12-19 | CNC Kitchen | [Extruder pre-tension](youtube/2022-05-07-cnc-kitchen-extruder-pre-tension.md) | [Calibration guide](../techniques/print-quality/calibration-that-matters/README.md) |
+| 2026-12-19 | CNC Kitchen | [Fixing ugly layers](youtube/2021-10-09-cnc-kitchen-fixed-ugly-layers.md) | [Calibration guide](../techniques/print-quality/calibration-that-matters/README.md) |
+| 2026-12-19 | CNC Kitchen | [Getting rid of blobs](youtube/2020-01-18-cnc-kitchen-got-rid-of-blobs.md) | [Calibration guide](../techniques/print-quality/calibration-that-matters/README.md) |
+| 2026-12-19 | CNC Kitchen | [Why prints warp](youtube/2018-03-25-cnc-kitchen-why-prints-warp.md) | [Calibration guide](../techniques/print-quality/calibration-that-matters/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 

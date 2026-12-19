@@ -37,7 +37,7 @@ Status: ✅ guide published · 🔄 in progress · ⏳ planned
 |---|---|---|
 | ✅ | [Arc overhangs](../../techniques/print-quality/arc-overhangs/README.md) | Arc overhangs (B0yo-o47688) · Arc overhangs in PrusaSlicer (TGa_KvKLDR8) |
 | ✅ | [Flow rate and fast printing](../../techniques/slicer-settings/flow-rate-and-fast-printing/README.md) | How fast can your hotend print? (0xRtypDjNvI) · Hotend benchmark (lBi0-NotcP0) · High-speed printing (hSWjlf5aNIU) · Pressure advance with a probe (sHLGrTBLxLg) |
-| ⏳ | Calibration that matters | Calibration cubes (H7OsnMLDIMw) · Extruder pre-tension (5UEUFDP8M30) · Fixing ugly layers (a3oQy6v3MrA) · Blobs (Hvw3DrVAeTA) · Warping explained (HNAtHl6kB7Y) |
+| ✅ | [Calibration that matters](../../techniques/print-quality/calibration-that-matters/README.md) | Calibration cubes (H7OsnMLDIMw) · Extruder pre-tension (5UEUFDP8M30) · Fixing ugly layers (a3oQy6v3MrA) · Blobs (Hvw3DrVAeTA) · Warping explained (HNAtHl6kB7Y) |
 | ⏳ | Surface textures and non-planar tricks | Anti-aliasing / micro non-planar (0Hi9lBjZGIM) · Better than fuzzy skin (rTBkjR7JvzI) · BumpMesh (Y_vkCFwDIBY) · Embossing plate (hgOzJW-heT8) · Conical slicing (1i-1TEdByZY) |
 
 ## Batch 4: Post-processing

@@ -8,6 +8,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 - [Nozzle wear and cleaning](print-quality/nozzle-wear-and-cleaning/README.md): which filaments wear nozzles, how wear shows up in prints, cold pulls, and rescuing a dirty nozzle.
 - [Arc overhangs](print-quality/arc-overhangs/README.md): print flat overhangs into thin air with self-supporting arcs, and how to stop them warping.
+- [Calibration that matters](print-quality/calibration-that-matters/README.md): why calibration cubes mislead, measuring size and skew properly, per-material shrinkage, extruder tension, blobs and warping.
 - [Layer adhesion: temperature, cooling, speed and chamber](print-quality/layer-adhesion/README.md): CNC Kitchen's test data on the four settings that make layers bond, with a recipe per material.
 - [Elephant foot](print-quality/elephant-foot/README.md): lip at the base of prints. Five fixes, with diagrams and an animation.
 
