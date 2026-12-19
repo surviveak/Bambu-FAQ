@@ -11,6 +11,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 ## Design for printing
 
+- [Printed threads and gears](design-for-printing/printed-threads-and-gears/README.md): modeling threads and involute gears, measuring a broken gear, and fit tweaks. Includes a free gear script.
 - [Threads and heat-set inserts](design-for-printing/threads-and-inserts/README.md): screws, printed threads, inserts, Helicoils and captive nuts compared, plus insert hole sizing and installation.
 - [Brick layers and textured walls](design-for-printing/brick-layers-and-textured-walls/README.md): staggered walls that interlock layers (+10–29% in tests, with extra flow), and rib patterns that stop thin walls warping.
 - [Simulation and topology optimization](design-for-printing/simulation-and-topology-optimization/README.md): find weak spots with FEA, let a solver suggest the shape, and redraw it for printing. Includes a free Python script.

@@ -49,6 +49,9 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Texturing 3D prints for strength](youtube/2021-04-24-cnc-kitchen-texturing-for-strength.md) | [Brick layers guide](../techniques/design-for-printing/brick-layers-and-textured-walls/README.md) |
 | 2026-12-19 | CNC Kitchen | [Simulation in Fusion 360](youtube/2018-09-16-cnc-kitchen-fusion-simulation.md) | [Simulation guide](../techniques/design-for-printing/simulation-and-topology-optimization/README.md) |
 | 2026-12-19 | CNC Kitchen | [Topology optimization tutorial](youtube/2018-04-21-cnc-kitchen-topology-optimization-tutorial.md) | [Simulation guide](../techniques/design-for-printing/simulation-and-topology-optimization/README.md) |
+| 2026-12-19 | CNC Kitchen | [Modeling threads in Fusion 360](youtube/2017-07-04-cnc-kitchen-modeling-threads-fusion.md) | [Threads and gears guide](../techniques/design-for-printing/printed-threads-and-gears/README.md) |
+| 2026-12-19 | CNC Kitchen | [Gear repair with Fusion 360](youtube/2017-04-07-cnc-kitchen-gear-repair.md) | [Threads and gears guide](../techniques/design-for-printing/printed-threads-and-gears/README.md) |
+| 2026-12-19 | CNC Kitchen | [PLA gear after 2 years](youtube/2019-06-29-cnc-kitchen-pla-gear-after-2-years.md) | [Threads and gears guide](../techniques/design-for-printing/printed-threads-and-gears/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 
