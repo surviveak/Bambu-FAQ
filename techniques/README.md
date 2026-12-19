@@ -25,6 +25,8 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 - [PLA vs PETG vs ASA/ABS](materials/pla-petg-asa-compared/README.md): strength, layer adhesion, stiffness, impact, heat and cold compared, plus how prints stack up against wood.
 - [PLA variants](materials/pla-variants/README.md): PLA+ and tough PLA tested, how colour changes strength, and foaming lightweight LW-PLA.
+- [Engineering filaments](materials/engineering-filaments/README.md): PCTG, PC Blend and carbon-fibre nylon (PA6/PA12), including moisture, creep and annealing.
+- [Flexible filaments](materials/flexible-filaments/README.md): TPU, TPC and PEBA compared for hardness, toughness, grip and bounce, plus the DAB printing rules.
 - [Clear PETG](materials/clear-petg/README.md): print see-through PETG parts by closing the air gaps between lines.
 
 ## Slicer settings

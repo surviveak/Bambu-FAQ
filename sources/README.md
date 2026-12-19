@@ -60,6 +60,11 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Tough PLA (Strongman)](youtube/2018-08-24-cnc-kitchen-tough-pla-strongman.md) | [PLA variants guide](../techniques/materials/pla-variants/README.md) |
 | 2026-12-19 | CNC Kitchen | [Colour vs strength in PLA](youtube/2023-01-31-cnc-kitchen-color-vs-strength-pla.md) | [PLA variants guide](../techniques/materials/pla-variants/README.md) |
 | 2026-12-19 | CNC Kitchen | [Foaming LW-PLA](youtube/2020-02-15-cnc-kitchen-lw-pla-foaming.md) | [PLA variants guide](../techniques/materials/pla-variants/README.md) |
+| 2026-12-19 | CNC Kitchen | [Prusament PC Blend](youtube/2021-06-12-cnc-kitchen-prusament-pc-blend.md) | [Engineering filaments guide](../techniques/materials/engineering-filaments/README.md) |
+| 2026-12-19 | CNC Kitchen | [PCTG](youtube/2021-05-29-cnc-kitchen-pctg.md) | [Engineering filaments guide](../techniques/materials/engineering-filaments/README.md) |
+| 2026-12-19 | CNC Kitchen | [Carbon fibre nylon](youtube/2025-08-16-cnc-kitchen-carbon-fiber-nylon.md) | [Engineering filaments guide](../techniques/materials/engineering-filaments/README.md) |
+| 2026-12-19 | CNC Kitchen | [Flexible filaments (TPE)](youtube/2024-07-28-cnc-kitchen-flexible-filaments-tpe.md) | [Flexible filaments guide](../techniques/materials/flexible-filaments/README.md) |
+| 2026-12-19 | CNC Kitchen | [VarioShore TPU](youtube/2020-11-28-cnc-kitchen-varioshore-tpu.md) | [Flexible filaments guide](../techniques/materials/flexible-filaments/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 
