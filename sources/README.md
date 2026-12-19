@@ -44,6 +44,9 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Extrusion width](youtube/2019-10-19-cnc-kitchen-extrusion-width.md) | [Line width, layer height and nozzle guide](../techniques/slicer-settings/line-width-layer-height-nozzle/README.md) |
 | 2026-12-19 | CNC Kitchen | [Big nozzles](youtube/2019-11-23-cnc-kitchen-big-nozzles.md) | [Line width, layer height and nozzle guide](../techniques/slicer-settings/line-width-layer-height-nozzle/README.md) |
 | 2026-12-19 | CNC Kitchen | [Threaded inserts: how strong?](youtube/2019-03-24-cnc-kitchen-threaded-inserts-strength.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
+| 2026-12-19 | CNC Kitchen | [Brick Layers: why did no one do this before?](youtube/2024-02-17-cnc-kitchen-brick-layers.md) | [Brick layers guide](../techniques/design-for-printing/brick-layers-and-textured-walls/README.md) |
+| 2026-12-19 | CNC Kitchen | [Exploring Brick Layers in OrcaSlicer](youtube/2025-05-31-cnc-kitchen-brick-layers-orcaslicer.md) | [Brick layers guide](../techniques/design-for-printing/brick-layers-and-textured-walls/README.md) |
+| 2026-12-19 | CNC Kitchen | [Texturing 3D prints for strength](youtube/2021-04-24-cnc-kitchen-texturing-for-strength.md) | [Brick layers guide](../techniques/design-for-printing/brick-layers-and-textured-walls/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 
