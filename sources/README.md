@@ -40,6 +40,9 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Testing infill patterns for strength](youtube/2018-07-27-cnc-kitchen-infill-patterns-compression.md) | [Infill and walls guide](../techniques/design-for-printing/infill-and-walls/README.md) |
 | 2026-12-19 | CNC Kitchen | [Smart infill](youtube/2019-01-30-cnc-kitchen-smart-infill.md) | [Infill and walls guide](../techniques/design-for-printing/infill-and-walls/README.md) |
 | 2026-12-19 | CNC Kitchen | [Gradient infill](youtube/2020-01-11-cnc-kitchen-gradient-infill.md) | [Infill and walls guide](../techniques/design-for-printing/infill-and-walls/README.md) |
+| 2026-12-19 | CNC Kitchen | [Which layer height is strongest?](youtube/2019-05-04-cnc-kitchen-layer-height-strength.md) | [Line width, layer height and nozzle guide](../techniques/slicer-settings/line-width-layer-height-nozzle/README.md) |
+| 2026-12-19 | CNC Kitchen | [Extrusion width](youtube/2019-10-19-cnc-kitchen-extrusion-width.md) | [Line width, layer height and nozzle guide](../techniques/slicer-settings/line-width-layer-height-nozzle/README.md) |
+| 2026-12-19 | CNC Kitchen | [Big nozzles](youtube/2019-11-23-cnc-kitchen-big-nozzles.md) | [Line width, layer height and nozzle guide](../techniques/slicer-settings/line-width-layer-height-nozzle/README.md) |
 
 For YouTube, the notes are taken from the video's transcript panel and named by the video's publish date.
 

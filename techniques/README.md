@@ -23,6 +23,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 ## Slicer settings
 
+- [Line width, layer height and nozzle size](slicer-settings/line-width-layer-height-nozzle/README.md): layer height ≤ ½ nozzle, wider lines for strength in the same time, and what bigger nozzles really change.
 - [Easy support removal](slicer-settings/easy-support-removal/README.md): support settings that release cleanly without wrecking the underside, plus the multi-material interface trick.
 
 ## Finishing
