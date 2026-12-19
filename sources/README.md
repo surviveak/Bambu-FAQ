@@ -56,6 +56,10 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Most rigid material](youtube/2018-10-07-cnc-kitchen-most-rigid-material.md) | [PLA vs PETG vs ASA guide](../techniques/materials/pla-petg-asa-compared/README.md) |
 | 2026-12-19 | CNC Kitchen | [Prints at −20 °C](youtube/2018-03-04-cnc-kitchen-prints-at-minus-20c.md) | [PLA vs PETG vs ASA guide](../techniques/materials/pla-petg-asa-compared/README.md) |
 | 2026-12-19 | CNC Kitchen | [3D prints vs wood](youtube/2022-06-04-cnc-kitchen-prints-vs-wood.md) | [PLA vs PETG vs ASA guide](../techniques/materials/pla-petg-asa-compared/README.md) |
+| 2026-12-19 | CNC Kitchen | [How much stronger is PLA+?](youtube/2020-08-16-cnc-kitchen-how-much-stronger-pla-plus.md) | [PLA variants guide](../techniques/materials/pla-variants/README.md) |
+| 2026-12-19 | CNC Kitchen | [Tough PLA (Strongman)](youtube/2018-08-24-cnc-kitchen-tough-pla-strongman.md) | [PLA variants guide](../techniques/materials/pla-variants/README.md) |
+| 2026-12-19 | CNC Kitchen | [Colour vs strength in PLA](youtube/2023-01-31-cnc-kitchen-color-vs-strength-pla.md) | [PLA variants guide](../techniques/materials/pla-variants/README.md) |
+| 2026-12-19 | CNC Kitchen | [Foaming LW-PLA](youtube/2020-02-15-cnc-kitchen-lw-pla-foaming.md) | [PLA variants guide](../techniques/materials/pla-variants/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 

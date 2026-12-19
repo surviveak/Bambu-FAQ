@@ -24,6 +24,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 ## Materials
 
 - [PLA vs PETG vs ASA/ABS](materials/pla-petg-asa-compared/README.md): strength, layer adhesion, stiffness, impact, heat and cold compared, plus how prints stack up against wood.
+- [PLA variants](materials/pla-variants/README.md): PLA+ and tough PLA tested, how colour changes strength, and foaming lightweight LW-PLA.
 - [Clear PETG](materials/clear-petg/README.md): print see-through PETG parts by closing the air gaps between lines.
 
 ## Slicer settings
