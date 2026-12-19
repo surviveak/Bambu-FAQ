@@ -24,7 +24,7 @@ Status: ✅ guide published · 🔄 in progress · ⏳ planned
 
 | Status | Topic guide | Videos |
 |---|---|---|
-| ⏳ | PLA, PETG, ASA/ABS compared | Best material? PLA, PETG & ASA (ycGDR752fT0) · Most rigid material (te0Wwf7Dxj4) · Prints at −20 °C (w0JVXvSSEWs) · Prints vs wood (chCmwSdQzcE) |
+| ✅ | [PLA vs PETG vs ASA/ABS](../../techniques/materials/pla-petg-asa-compared/README.md) | Best material? PLA, PETG & ASA (ycGDR752fT0) · Most rigid material (te0Wwf7Dxj4) · Prints at −20 °C (w0JVXvSSEWs) · Prints vs wood (chCmwSdQzcE) |
 | ⏳ | PLA variants | PLA+ (uAoZCpXoPWo) · Tough PLA (to3OxYR_o1I) · Color vs strength in PLA (BMSp1WDqtpI) · Lightweight foaming PLA (2tmgzwgi2UI) |
 | ⏳ | Engineering filaments | PC Blend (onjT1Y7oFuU) · PCTG (-FtnXYDi7z0) · Carbon fiber nylon (u8dIpwd6tzo) · Indestructible filament (4InFd5DoZa4) · Foaming TPU (PtYaaBtm3XQ) |
 | ⏳ | Drying and storing filament | Why you need to dry (FAXUjZZER5E) · Vacuum vs dehydrator (eqQRN9TUw08) · Desiccant bags (6tHInlFfMcM) · Solid-state dehumidifier (n7EWexck8NE) · Dry box (WEFtUKGAd7k) |

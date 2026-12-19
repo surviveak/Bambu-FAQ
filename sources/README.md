@@ -52,6 +52,10 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Modeling threads in Fusion 360](youtube/2017-07-04-cnc-kitchen-modeling-threads-fusion.md) | [Threads and gears guide](../techniques/design-for-printing/printed-threads-and-gears/README.md) |
 | 2026-12-19 | CNC Kitchen | [Gear repair with Fusion 360](youtube/2017-04-07-cnc-kitchen-gear-repair.md) | [Threads and gears guide](../techniques/design-for-printing/printed-threads-and-gears/README.md) |
 | 2026-12-19 | CNC Kitchen | [PLA gear after 2 years](youtube/2019-06-29-cnc-kitchen-pla-gear-after-2-years.md) | [Threads and gears guide](../techniques/design-for-printing/printed-threads-and-gears/README.md) |
+| 2026-12-19 | CNC Kitchen | [PLA vs PETG vs ASA (Prusament)](youtube/2020-02-01-cnc-kitchen-pla-petg-asa-compared.md) | [PLA vs PETG vs ASA guide](../techniques/materials/pla-petg-asa-compared/README.md) |
+| 2026-12-19 | CNC Kitchen | [Most rigid material](youtube/2018-10-07-cnc-kitchen-most-rigid-material.md) | [PLA vs PETG vs ASA guide](../techniques/materials/pla-petg-asa-compared/README.md) |
+| 2026-12-19 | CNC Kitchen | [Prints at −20 °C](youtube/2018-03-04-cnc-kitchen-prints-at-minus-20c.md) | [PLA vs PETG vs ASA guide](../techniques/materials/pla-petg-asa-compared/README.md) |
+| 2026-12-19 | CNC Kitchen | [3D prints vs wood](youtube/2022-06-04-cnc-kitchen-prints-vs-wood.md) | [PLA vs PETG vs ASA guide](../techniques/materials/pla-petg-asa-compared/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 
