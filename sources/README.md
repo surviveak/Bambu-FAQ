@@ -43,6 +43,9 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Which layer height is strongest?](youtube/2019-05-04-cnc-kitchen-layer-height-strength.md) | [Line width, layer height and nozzle guide](../techniques/slicer-settings/line-width-layer-height-nozzle/README.md) |
 | 2026-12-19 | CNC Kitchen | [Extrusion width](youtube/2019-10-19-cnc-kitchen-extrusion-width.md) | [Line width, layer height and nozzle guide](../techniques/slicer-settings/line-width-layer-height-nozzle/README.md) |
 | 2026-12-19 | CNC Kitchen | [Big nozzles](youtube/2019-11-23-cnc-kitchen-big-nozzles.md) | [Line width, layer height and nozzle guide](../techniques/slicer-settings/line-width-layer-height-nozzle/README.md) |
+| 2026-12-19 | CNC Kitchen | [Threaded inserts: how strong?](youtube/2019-03-24-cnc-kitchen-threaded-inserts-strength.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
+| 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
+| 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 
 For YouTube, the notes are taken from the video's transcript panel and named by the video's publish date.
 

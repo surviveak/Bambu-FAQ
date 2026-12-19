@@ -11,6 +11,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 ## Design for printing
 
+- [Threads and heat-set inserts](design-for-printing/threads-and-inserts/README.md): screws, printed threads, inserts, Helicoils and captive nuts compared, plus insert hole sizing and installation.
 - [Infill and walls](design-for-printing/infill-and-walls/README.md): why more walls beat more infill, which infill pattern for which load, and FEA "smart infill" with modifiers.
 - [Dual-view illusion](design-for-printing/dual-view-illusion/README.md): one print that shows a shape from the front and a word from above. Includes a build123d example model.
 - [Concrete planters from a printed master](design-for-printing/concrete-planter-molds/README.md): silicone mold with a hanging printed core, then cast concrete through the foot.

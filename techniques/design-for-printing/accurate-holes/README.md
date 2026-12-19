@@ -78,6 +78,8 @@ If you're designing the part, add your measured offset to the hole in CAD. It's 
 - **Heat-set inserts (M3):** the datasheet's 4.0 mm is the *actual* hole size you want. On his printer, drawing **4.2 mm** gave an easy pre-seat, no burr under the insert, and about **90% of maximum pull-out strength**. Drawing 4.0 mm was tight and left a burr, while larger holes lost strength fast.
 - **Holes printed sideways** (horizontal) come out differently from vertical ones, often oval and with a sagging top. Test the orientation you'll actually print.
 
+For choosing between inserts, nuts and printed threads, see [Threads and heat-set inserts](../threads-and-inserts/README.md).
+
 ## Quick reference
 
 | Situation | Do this |

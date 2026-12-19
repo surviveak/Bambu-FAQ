@@ -5,12 +5,12 @@ creator: "CNC Kitchen (Stefan Hermann), YouTube"
 format: YouTube video, 18:29, published 2026-03-28; read from YouTube's transcript panel
 captured: 2026-12-19
 topic: [3d-printing, heat-set-inserts, holes, dimensional-accuracy, strength]
-used_in: [../../techniques/design-for-printing/accurate-holes/README.md]
+used_in: [../../techniques/design-for-printing/accurate-holes/README.md, ../../techniques/design-for-printing/threads-and-inserts/README.md]
 ---
 
 # Source notes: Are Our Heat-Set Insert Datasheets Wrong? (CNC Kitchen)
 
-[← Sources](../README.md) · Used in: [Accurate holes guide](../../techniques/design-for-printing/accurate-holes/README.md)
+[← Sources](../README.md) · Used in: [Accurate holes guide](../../techniques/design-for-printing/accurate-holes/README.md) · [Threads and heat-set inserts guide](../../techniques/design-for-printing/threads-and-inserts/README.md)
 
 Paraphrased, timestamped notes. Not a verbatim transcript. The sponsor segment (7:13–8:45) is skipped. CNC Kitchen sells the inserts tested.
 
