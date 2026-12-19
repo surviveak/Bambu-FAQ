@@ -6,6 +6,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 ## Print quality
 
+- [Nozzle wear and cleaning](print-quality/nozzle-wear-and-cleaning/README.md): which filaments wear nozzles, how wear shows up in prints, cold pulls, and rescuing a dirty nozzle.
 - [Layer adhesion: temperature, cooling, speed and chamber](print-quality/layer-adhesion/README.md): CNC Kitchen's test data on the four settings that make layers bond, with a recipe per material.
 - [Elephant foot](print-quality/elephant-foot/README.md): lip at the base of prints. Five fixes, with diagrams and an animation.
 
