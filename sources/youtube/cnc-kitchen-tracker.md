@@ -29,7 +29,7 @@ Status: ✅ guide published · 🔄 in progress · ⏳ planned
 | ✅ | [Engineering filaments](../../techniques/materials/engineering-filaments/README.md) and [Flexible filaments](../../techniques/materials/flexible-filaments/README.md) | PC Blend (onjT1Y7oFuU) · PCTG (-FtnXYDi7z0) · Carbon fiber nylon (u8dIpwd6tzo) · Indestructible filament (4InFd5DoZa4) · Foaming TPU (PtYaaBtm3XQ) |
 | ✅ | [Drying and storing filament](../../techniques/materials/drying-and-storing-filament/README.md) | Why you need to dry (FAXUjZZER5E) · Vacuum vs dehydrator (eqQRN9TUw08) · Desiccant bags (6tHInlFfMcM) · Solid-state dehumidifier (n7EWexck8NE) · Dry box (WEFtUKGAd7k) |
 | ✅ | [Nozzle wear and cleaning](../../techniques/print-quality/nozzle-wear-and-cleaning/README.md) | Abrasive filament nozzle wear (uvlMeTnjriQ) · Nozzle cleaning filament (LtyiM_ZP7Kg) |
-| ⏳ | Outdoor durability and food safety | Prints outside for 7 years (jkdXbqaRQV4) · Food-safe 3D printing (pdzOv-UZ3dE) · PLA in compost (tavrkWrazWI) |
+| ✅ | [Outdoor, food contact and composting](../../techniques/materials/outdoor-food-contact-and-composting/README.md) | Prints outside for 7 years (jkdXbqaRQV4) · Food-safe 3D printing (pdzOv-UZ3dE) · PLA in compost (tavrkWrazWI) |
 
 ## Batch 3: Print quality and settings
 

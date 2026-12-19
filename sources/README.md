@@ -72,6 +72,9 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Filament dry box](youtube/2018-02-02-cnc-kitchen-filament-dry-box.md) | [Drying guide](../techniques/materials/drying-and-storing-filament/README.md) |
 | 2026-12-19 | CNC Kitchen | [Abrasive filaments and nozzle wear](youtube/2019-cnc-kitchen-abrasive-filament-nozzle-wear.md) | [Nozzle wear guide](../techniques/print-quality/nozzle-wear-and-cleaning/README.md) |
 | 2026-12-19 | CNC Kitchen | [Cleaning a dirty nozzle (3Dklean)](youtube/2017-11-23-cnc-kitchen-3dklean-nozzle-cleaning.md) | [Nozzle wear guide](../techniques/print-quality/nozzle-wear-and-cleaning/README.md) |
+| 2026-12-19 | CNC Kitchen | [Food-safe 3D printing](youtube/2026-12-cnc-kitchen-food-safe-3d-printing.md) | [Outdoor, food and compost guide](../techniques/materials/outdoor-food-contact-and-composting/README.md) |
+| 2026-12-19 | CNC Kitchen | [Prints outside for 7 years (RMRRF 2024)](youtube/2024-05-11-cnc-kitchen-rmrrf-prints-outside-7-years.md) | [Outdoor, food and compost guide](../techniques/materials/outdoor-food-contact-and-composting/README.md) |
+| 2026-12-19 | CNC Kitchen | [PLA in compost](youtube/2022-02-05-cnc-kitchen-pla-in-compost.md) | [Outdoor, food and compost guide](../techniques/materials/outdoor-food-contact-and-composting/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 

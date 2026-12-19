@@ -29,6 +29,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 - [Engineering filaments](materials/engineering-filaments/README.md): PCTG, PC Blend and carbon-fibre nylon (PA6/PA12), including moisture, creep and annealing.
 - [Flexible filaments](materials/flexible-filaments/README.md): TPU, TPC and PEBA compared for hardness, toughness, grip and bounce, plus the DAB printing rules.
 - [Drying and storing filament](materials/drying-and-storing-filament/README.md): how hot and how long to dry, dry boxes, the AMS 2 Pro, and why used desiccant bags can make things worse.
+- [Outdoor, food contact and composting](materials/outdoor-food-contact-and-composting/README.md): which filaments survive years outside, what matters for food-contact prints, and why PLA doesn't compost at home.
 - [Clear PETG](materials/clear-petg/README.md): print see-through PETG parts by closing the air gaps between lines.
 
 ## Slicer settings
