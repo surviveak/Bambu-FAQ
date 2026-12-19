@@ -23,10 +23,20 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 
 ## YouTube
 
+CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen-tracker.md).
+
 | Date captured | Creator | Topic | Used in |
 |---|---|---|---|
 | 2026-12-19 | CNC Kitchen | [Stop Printing Flat: the 45° secret](youtube/2025-10-26-cnc-kitchen-print-orientation.md) | [Print orientation for strength guide](../techniques/design-for-printing/print-orientation-strength/README.md) |
 | 2026-12-19 | CNC Kitchen | [Are Our Heat-Set Insert Datasheets Wrong?](youtube/2026-03-28-cnc-kitchen-heat-set-insert-hole-size.md) | [Accurate holes guide](../techniques/design-for-printing/accurate-holes/README.md) |
+
+| 2026-12-19 | CNC Kitchen | [Printing PLA at 265 °C?](youtube/2017-05-02-cnc-kitchen-pla-at-265c.md) | [Layer adhesion guide](../techniques/print-quality/layer-adhesion/README.md) |
+| 2026-12-19 | CNC Kitchen | [PETG printing temperature vs strength](youtube/2017-06-05-cnc-kitchen-petg-temperature-strength.md) | [Layer adhesion guide](../techniques/print-quality/layer-adhesion/README.md) |
+| 2026-12-19 | CNC Kitchen | [Much stronger prints due to less cooling](youtube/2019-08-10-cnc-kitchen-less-cooling-stronger.md) | [Layer adhesion guide](../techniques/print-quality/layer-adhesion/README.md) |
+| 2026-12-19 | CNC Kitchen | [Stronger prints at higher temperatures?](youtube/2020-12-19-cnc-kitchen-stronger-at-higher-temperatures.md) | [Layer adhesion guide](../techniques/print-quality/layer-adhesion/README.md) |
+| 2026-12-19 | CNC Kitchen | [Transparent FDM prints are clearly stronger](youtube/2022-09-10-cnc-kitchen-transparent-prints-stronger.md) | [Layer adhesion guide](../techniques/print-quality/layer-adhesion/README.md) |
+| 2026-12-19 | CNC Kitchen | [Fast 3D printing is bad for strength](youtube/2023-04-01-cnc-kitchen-fast-printing-strength.md) | [Layer adhesion guide](../techniques/print-quality/layer-adhesion/README.md) |
+| 2026-12-19 | CNC Kitchen | [Heated chambers (QIDI-sponsored)](youtube/2023-10-21-cnc-kitchen-heated-chambers.md) | [Layer adhesion guide](../techniques/print-quality/layer-adhesion/README.md) |
 
 For YouTube, the notes are taken from the video's transcript panel and named by the video's publish date.
 

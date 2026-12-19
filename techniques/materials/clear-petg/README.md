@@ -57,6 +57,10 @@ The reel calls the result "crystal-clear glass." Many people who tried it got ha
 - **Polishing helps.** Sanding up through fine grits and then polishing the viewing faces makes a big difference. Many of the clearest photos online are polished.
 - **It's slow.** 100% infill at ~20 mm/s means long prints, even for small parts.
 
+## Bonus: it's also much stronger
+
+CNC Kitchen tested this recipe for strength. PETG layer adhesion rose from 65% to 75% of flat strength, over 80% with 30% fan, and 93% on larger samples. See [Layer adhesion](../../print-quality/layer-adhesion/README.md#going-further-fully-dense-prints).
+
 ## Quick start
 
 1. Dry the PETG.
@@ -66,6 +70,8 @@ The reel calls the result "crystal-clear glass." Many people who tried it got ha
 5. Change one thing at a time: temperature, then flow, then speed.
 
 ## Sources
+
+- [Source notes: CNC Kitchen, Transparent FDM prints are clearly stronger](../../../sources/youtube/2022-09-10-cnc-kitchen-transparent-prints-stronger.md)
 
 - [Source notes: @sovynx3d, clear PETG reel](../../../sources/instagram/2026-12-18-sovynx3d-clear-petg.md)
 - [Bambu Lab wiki: Transparent PETG](https://wiki.bambulab.com/en/knowledge-sharing/transparent-petg)
