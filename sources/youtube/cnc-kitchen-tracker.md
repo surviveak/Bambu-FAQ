@@ -17,7 +17,7 @@ Status: ✅ guide published · 🔄 in progress · ⏳ planned
 | ✅ | [Line width, layer height and nozzle size](../../techniques/slicer-settings/line-width-layer-height-nozzle/README.md) | Extrusion width (9YaJ0wSKKHA) · Which layer height is strongest? (fbSQvJJjw2Q) · Big nozzles (QfASQ8VgAbk) |
 | ✅ | [Threads and heat-set inserts](../../techniques/design-for-printing/threads-and-inserts/README.md) | Threaded inserts, how strong? (iR6OBlSzp7I) · Cheap vs expensive inserts (G-UF4tv3Hvc) · Helicoil vs insert vs embedded nut (2wRc1KbEAU8) · Insert datasheets (B5g7R53hcH4) |
 | ✅ | [Brick layers and textured walls](../../techniques/design-for-printing/brick-layers-and-textured-walls/README.md) | Brick Layers (5hGm6cubFVs) · Brick Layers in OrcaSlicer (dDgA51zdfLc) · Texturing prints for strength (3-ygdNQThAs) |
-| ⏳ | Simulation and topology optimization | FEA simulation in Fusion 360 (LBZAH5RMR2c) · Topology optimization tutorial (hAGFkWkqocI) |
+| ✅ | [Simulation and topology optimization](../../techniques/design-for-printing/simulation-and-topology-optimization/README.md) | FEA simulation in Fusion 360 (LBZAH5RMR2c) · Topology optimization tutorial (hAGFkWkqocI) |
 | ⏳ | Printed threads and gears | Modeling threads in Fusion 360 (1nhcKn7Kt8w) · PLA gear after 2 years (vuJmWKsCYcU) · Gear repair (rHim8AVU9qw) |
 
 ## Batch 2: Materials

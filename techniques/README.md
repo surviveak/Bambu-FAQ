@@ -13,6 +13,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 - [Threads and heat-set inserts](design-for-printing/threads-and-inserts/README.md): screws, printed threads, inserts, Helicoils and captive nuts compared, plus insert hole sizing and installation.
 - [Brick layers and textured walls](design-for-printing/brick-layers-and-textured-walls/README.md): staggered walls that interlock layers (+10–29% in tests, with extra flow), and rib patterns that stop thin walls warping.
+- [Simulation and topology optimization](design-for-printing/simulation-and-topology-optimization/README.md): find weak spots with FEA, let a solver suggest the shape, and redraw it for printing. Includes a free Python script.
 - [Infill and walls](design-for-printing/infill-and-walls/README.md): why more walls beat more infill, which infill pattern for which load, and FEA "smart infill" with modifiers.
 - [Dual-view illusion](design-for-printing/dual-view-illusion/README.md): one print that shows a shape from the front and a word from above. Includes a build123d example model.
 - [Concrete planters from a printed master](design-for-printing/concrete-planter-molds/README.md): silicone mold with a hanging printed core, then cast concrete through the foot.
