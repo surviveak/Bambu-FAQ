@@ -15,6 +15,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 ## Design for printing
 
+- [Folded flat prints](design-for-printing/folded-flat-prints/README.md): print a box or vase as a flat net and fold it up, so every outside face is the smooth or patterned build-plate side with no layer lines.
 - [Splitting large models](design-for-printing/splitting-large-models/README.md): Cleave for Blender (shape-aware seams, pegs, magnets, ball joints, build-volume check) vs Bambu Studio's Cut tool.
 - [Support fins](design-for-printing/support-fins/README.md): designed-in breakaway supports with tines and a bed pad, so parts can print at 45° for strength without slicer supports.
 - [Printed threads and gears](design-for-printing/printed-threads-and-gears/README.md): modeling threads and involute gears, measuring a broken gear, and fit tweaks. Includes a free gear script.
