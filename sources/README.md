@@ -16,6 +16,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | 2026-12-19 | @deep3dprint | [Printed holes coming out tight (Deep Fix #17)](instagram/2026-12-19-deep3dprint-tight-holes.md) | [Accurate holes guide](../techniques/design-for-printing/accurate-holes/README.md) |
 | 2026-12-19 | @sovynx3d | [Stop exporting STL, use STEP](instagram/2026-12-19-sovynx3d-step-vs-stl.md) | [STEP vs STL and arc fitting guide](../techniques/slicer-settings/step-vs-stl-and-arc-fitting/README.md) |
 | 2026-12-19 | @whatsmanufacturing | [ASA-CF support settings](instagram/2026-12-19-whatsmanufacturing-asa-cf-supports.md) | [Easy support removal guide](../techniques/slicer-settings/easy-support-removal/README.md) |
+| 2026-12-20 | @codigoimpresso | [Car and name illusion in the slicer](instagram/2026-12-20-codigoimpresso-car-name-illusion.md) | [Dual-view illusion guide](../techniques/design-for-printing/dual-view-illusion/README.md) |
 
 ## Web
 

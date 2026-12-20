@@ -5,7 +5,8 @@ printers: [any]
 slicers: [Bambu Studio, OrcaSlicer, PrusaSlicer]
 sources:
   - ../../../sources/instagram/2026-12-18-3dprintergear-dual-view-illusion.md
-updated: 2026-12-18
+  - ../../../sources/instagram/2026-12-20-codigoimpresso-car-name-illusion.md
+updated: 2026-12-20
 ---
 
 # Dual-view illusion
@@ -29,11 +30,20 @@ Make two solids with the same bounding box. Extrude one front to back and the ot
 1. **Import a flat silhouette:** an STL of a 2D outline, or an SVG (Bambu Studio imports SVGs). Pick a solid shape with a flat bottom edge.
 2. **Stand it upright:** rotate it 90° so it faces the front.
 3. **Size it:** open Scale and set X to your width (e.g. **100 mm**). Then turn off uniform scaling and set the thickness, Y, to the depth you want the word to have (e.g. **30 mm**).
-4. **Add the text:** use the Text tool, type your word, choose a bold font, and **tighten the letter spacing until the letters touch**.
+4. **Add the text:** use the Text tool, type your word and choose a bold font. Under **Advanced**, lower **Text Gap** until the letters just touch, so the word prints as one piece.
 5. **Match the sizes:** scale the text to the same X and Y as the silhouette, and set its **Z to exactly the silhouette's Z height**.
-6. **Line them up:** copy the silhouette's X/Y position into the text's position fields so both are centered on the same point. Rounding the numbers makes this easier.
-7. **Intersect:** select both (Ctrl+click), open **Mesh Boolean** from the top toolbar, choose **Intersection**, and click **Execute**.
+6. **Line them up:** press **Ctrl+A** to select both, then use the Move tool's align-to-center option. Or copy the silhouette's X/Y position into the text's position fields. Rounding the numbers makes this easier.
+7. **Intersect:** select both (Ctrl+A or Ctrl+click), open **Mesh Boolean** from the top toolbar, choose **Intersection**, and click **Execute**. Turn off **Keep original models** if you only want the result left on the plate; leave it on while you're still adjusting.
 8. **Check both views** in the 3D view before slicing: front, then top.
+
+**Worked example (car and a name).** A second reel makes a car that reads as a name from above:
+
+| | X (length) | Y (depth) | Z (height) |
+|---|---|---|---|
+| Car silhouette, stood upright, uniform scale | **120 mm** | 40 mm | 37.47 mm |
+| Name, uniform scale off, typed to match | **120 mm** | **40 mm** | **37.47 mm** |
+
+Size the silhouette first with uniform scale on, read off its Y and Z, then type those exact values into the text's scale fields with uniform scale off. Small mismatches leave the ends of letters or the roof of the car cut off.
 
 Bambu's wiki documents the tool. Some forum users find Mesh Boolean unreliable on complex or broken meshes, and it can crash or produce huge triangle counts. If it fails, repair the input meshes first, or use the CAD route below.
 
@@ -55,6 +65,7 @@ To make your own, change `LETTERS` and the silhouette sketch, keeping `W`, `D` a
 ## Sources
 
 - [Source notes: @3d.printer.gear, dual-view reel](../../../sources/instagram/2026-12-18-3dprintergear-dual-view-illusion.md)
+- [Source notes: @codigoimpresso, car and name illusion reel](../../../sources/instagram/2026-12-20-codigoimpresso-car-name-illusion.md)
 - [Bambu Lab wiki: Mesh Boolean](https://wiki.bambulab.com/en/software/bambu-studio/mesh-boolean)
 
 Diagram, renders, animation and example model are original to this repo.
