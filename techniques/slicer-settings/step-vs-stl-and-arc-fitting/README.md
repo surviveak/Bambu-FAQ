@@ -5,7 +5,8 @@ printers: [H2C, H3C, any]
 slicers: [Bambu Studio, OrcaSlicer]
 sources:
   - ../../../sources/instagram/2026-12-19-sovynx3d-step-vs-stl.md
-updated: 2026-12-19
+  - ../../../sources/instagram/2026-12-20-sovynx3d-editing-stl-vs-step.md
+updated: 2026-12-20
 ---
 
 # STEP vs STL, and what arc fitting really does
@@ -56,6 +57,27 @@ The **chord tolerance** is how far a flat may sit inside the true curve. For a 2
 - **Faceting does make holes tight**, because the flats sit inside the circle. A coarse 0.1 mm mesh takes about 0.19 mm off a 20 mm hole across the flats, enough to matter for a bearing.
 - **A fine mesh makes it negligible.** Below about 0.01 mm the error is a few hundredths of a millimetre, smaller than shrinkage, the elephant's foot and wall-to-wall variation. For fits, the [accurate holes guide](../../design-for-printing/accurate-holes/README.md) matters far more than the file format.
 
+## Editing: where STEP really wins
+
+![Diagram: stretching an STL turns every hole oval; changing one value in a solid widens only that hole](images/mesh-vs-solid-edit.png)
+
+For printing, a fine STL and a STEP behave much the same. **For editing, they're very different.**
+
+- **An STL is a hollow skin of triangles.** Nothing in it says "this is a 7 mm hole". Widening one hole means moving dozens of triangles by hand. **Scaling** the part to make room stretches everything, so round holes become ovals and screw spacing changes.
+- **A STEP is a real solid** with faces and edges. In any CAD program you can select the hole's face and push it out (direct editing), and the rest stays exact.
+- **A parametric source file** (Fusion, Onshape, SolidWorks, FreeCAD, or a build123d script) goes one step further: it remembers the dimensions. Change one hole from 7 to 12 mm and the part rebuilds around it. A STEP doesn't carry that feature history, only the finished shape.
+
+**When you only have an STL:**
+
+1. Look for a STEP or source file first. Many designers on Printables and MakerWorld include one, or will share it if asked.
+2. For a quick fix to holes and fits, use the slicer:
+   - X-Y hole compensation (see [Accurate holes](../../design-for-printing/accurate-holes/README.md)).
+   - A **negative part** (a cylinder subtracted from the model) to enlarge or add one hole.
+3. For bigger changes, many CAD programs can convert a simple mesh into a solid, recognising flat faces and cylinders. Results vary with how clean the mesh is. Remodelling the feature on top of the mesh is often faster.
+4. **Never scale non-uniformly** to make something fit around holes or threads. Scale only along an axis without holes, or edit the solid.
+
+**For your own designs:** keep the parametric file, and export STEP or 3MF alongside the STL when you share or sell a model, so buyers can adjust fits.
+
 ## What to do
 
 1. **Exporting STEP and dropping it into Bambu Studio is a fine habit.** You get a fine mesh by default, the assembly view keeps parts in place, and the files are often smaller than a high-resolution STL.
@@ -73,6 +95,7 @@ The **chord tolerance** is how far a flat may sit inside the true curve. For a 2
 ## Sources
 
 - [Source notes: @sovynx3d, "Stop exporting your 3D prints as STL files"](../../../sources/instagram/2026-12-19-sovynx3d-step-vs-stl.md)
+- [Source notes: @sovynx3d, editing an STL vs a STEP](../../../sources/instagram/2026-12-20-sovynx3d-editing-stl-vs-step.md)
 - Bambu Lab wiki, [STEP import](https://wiki.bambulab.com/en/software/bambu-studio/step), [Arc move](https://wiki.bambulab.com/en/software/bambu-studio/acr-move) and [High-speed print at quality](https://wiki.bambulab.com/en/software/bambu-studio/high-speed-print-at-quality).
 - Bambu Studio [base process profile](https://github.com/bambulab/BambuStudio/blob/master/resources/profiles/BBL/process/fdm_process_common.json) (resolution 0.012 mm, arc fitting off).
 - OrcaSlicer wiki, [Precision: arc fitting](https://orcaslicer.com/wiki/print_settings/quality/quality_settings_precision.html).

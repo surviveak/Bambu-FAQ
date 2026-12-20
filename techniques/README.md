@@ -45,7 +45,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 - [Line width, layer height and nozzle size](slicer-settings/line-width-layer-height-nozzle/README.md): layer height ≤ ½ nozzle, wider lines for strength in the same time, and what bigger nozzles really change.
 - [Easy support removal](slicer-settings/easy-support-removal/README.md): support settings that release cleanly without wrecking the underside, an ASA-CF recipe, plus the multi-material interface trick.
 - [Batch plates: clone, fill and arrange](slicer-settings/batch-plates-clone-and-arrange/README.md): fill a plate or make an exact number of copies, pick a safe spacing, and protect a big production plate.
-- [STEP vs STL, and what arc fitting really does](slicer-settings/step-vs-stl-and-arc-fitting/README.md): why STEP imports print smoother curves, how fine an STL needs to be, and when G2/G3 arcs actually help.
+- [STEP vs STL, and what arc fitting really does](slicer-settings/step-vs-stl-and-arc-fitting/README.md): why STEP imports print smoother curves, how fine an STL needs to be, when G2/G3 arcs actually help, and why STEP or parametric files are far easier to edit.
 
 ## Finishing
 
