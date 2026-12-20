@@ -44,6 +44,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 ## Finishing
 
 - [Annealing and remelting](finishing/annealing-and-remelting/README.md): what oven annealing really does to heat resistance and strength, warp-free annealing in salt or plaster, and remelting prints to fuse the layers.
+- [Smoothing, solvents and coatings](finishing/smoothing-solvents-and-coatings/README.md): vapor smoothing ABS/ASA and PolySmooth, what disinfecting with IPA does to 10 materials, and why glue coatings and solvent-bonded layers don't add strength.
 - [Hard stone or plaster finish](finishing/hard-stone-finish/README.md): coatings that bury layer lines in a hard, opaque shell (filled epoxy, Jesmonite, high-build primer), plus dip-on seal coats.
 
 ## Adding a guide

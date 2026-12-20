@@ -98,6 +98,10 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Remelting in salt](youtube/2020-10-24-cnc-kitchen-salt-remelting.md) | [Annealing and remelting guide](../techniques/finishing/annealing-and-remelting/README.md) |
 | 2026-12-19 | CNC Kitchen | [PC-core ABS annealing](youtube/2020-07-18-cnc-kitchen-pc-core-abs.md) | [Annealing and remelting guide](../techniques/finishing/annealing-and-remelting/README.md) |
 | 2026-12-19 | CNC Kitchen | [Heat resistance of annealed prints](youtube/2017-06-24-cnc-kitchen-annealed-heat-resistance.md) | [Annealing and remelting guide](../techniques/finishing/annealing-and-remelting/README.md) |
+| 2026-12-19 | CNC Kitchen | [Vapor smoothing and strength](youtube/2019-06-15-cnc-kitchen-vapor-smoothing-strength.md) | [Smoothing, solvents and coatings guide](../techniques/finishing/smoothing-solvents-and-coatings/README.md) |
+| 2026-12-19 | CNC Kitchen | [IPA and strength](youtube/2020-03-28-cnc-kitchen-ipa-and-strength.md) | [Smoothing, solvents and coatings guide](../techniques/finishing/smoothing-solvents-and-coatings/README.md) |
+| 2026-12-19 | CNC Kitchen | [Solvent on every layer](youtube/2022-08-20-cnc-kitchen-solvent-every-layer.md) | [Smoothing, solvents and coatings guide](../techniques/finishing/smoothing-solvents-and-coatings/README.md) |
+| 2026-12-19 | CNC Kitchen | [Glue and carbon fibres](youtube/2019-12-21-cnc-kitchen-glue-and-carbon-fibers.md) | [Smoothing, solvents and coatings guide](../techniques/finishing/smoothing-solvents-and-coatings/README.md) |
 
 For YouTube, the notes are taken from the video's transcript panel and named by the video's publish date.
 
