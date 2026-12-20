@@ -44,6 +44,6 @@ Status: ✅ guide published · 🔄 in progress · ⏳ planned
 
 | Status | Topic guide | Videos |
 |---|---|---|
-| ⏳ | Annealing and remelting | Annealing PLA (dOzVuoBP9gY) · Annealing in plaster (bG8dlxTX3AI) · Remelting in salt (DyAKtS1b3SQ) · PC-core ABS (z3aUGmfnmIg) · Heat resistance of annealed prints (vLrISrkg46g) |
+| ✅ | [Annealing and remelting](../../techniques/finishing/annealing-and-remelting/README.md) | Annealing PLA (dOzVuoBP9gY) · Annealing in plaster (bG8dlxTX3AI) · Remelting in salt (DyAKtS1b3SQ) · PC-core ABS (z3aUGmfnmIg) · Heat resistance of annealed prints (vLrISrkg46g) |
 | ⏳ | Smoothing, solvents and coatings | Vapor smoothing and strength (yJHcoFY4er8) · IPA and strength (txrXX0CQHhU) · Solvent on every layer (YzZqJtEOWjE) · Glue and carbon fibers (wN1AFG08P28) |
 | ⏳ | Resin prints | Curing resin prints (886X2geCRrA) · Tough resin (Yjm7aRKISMI) · Inserts in resin prints (4nbvU2kGzxc) |

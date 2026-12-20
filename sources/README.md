@@ -93,6 +93,11 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [BumpMesh update](youtube/2026-07-11-cnc-kitchen-bumpmesh-update.md) | [Surface textures guide](../techniques/print-quality/surface-textures-and-non-planar/README.md) |
 | 2026-12-19 | CNC Kitchen | [Embossing build plate](youtube/2025-06-24-cnc-kitchen-embossing-build-plate.md) | [Surface textures guide](../techniques/print-quality/surface-textures-and-non-planar/README.md) |
 | 2026-12-19 | CNC Kitchen | [Conical slicing](youtube/2022-11-12-cnc-kitchen-conical-slicing.md) | [Surface textures guide](../techniques/print-quality/surface-textures-and-non-planar/README.md) |
+| 2026-12-19 | CNC Kitchen | [Annealing PLA](youtube/2019-09-28-cnc-kitchen-annealing-pla.md) | [Annealing and remelting guide](../techniques/finishing/annealing-and-remelting/README.md) |
+| 2026-12-19 | CNC Kitchen | [Annealing in plaster](youtube/2020-09-19-cnc-kitchen-plaster-annealing.md) | [Annealing and remelting guide](../techniques/finishing/annealing-and-remelting/README.md) |
+| 2026-12-19 | CNC Kitchen | [Remelting in salt](youtube/2020-10-24-cnc-kitchen-salt-remelting.md) | [Annealing and remelting guide](../techniques/finishing/annealing-and-remelting/README.md) |
+| 2026-12-19 | CNC Kitchen | [PC-core ABS annealing](youtube/2020-07-18-cnc-kitchen-pc-core-abs.md) | [Annealing and remelting guide](../techniques/finishing/annealing-and-remelting/README.md) |
+| 2026-12-19 | CNC Kitchen | [Heat resistance of annealed prints](youtube/2017-06-24-cnc-kitchen-annealed-heat-resistance.md) | [Annealing and remelting guide](../techniques/finishing/annealing-and-remelting/README.md) |
 
 For YouTube, the notes are taken from the video's transcript panel and named by the video's publish date.
 
