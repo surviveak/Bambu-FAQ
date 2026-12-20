@@ -6,6 +6,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 ## Print quality
 
+- [Scarf seams and ironing](print-quality/scarf-seams-and-ironing/README.md): hide the Z seam on round parts and smooth flat tops in Bambu Studio, with starting values and tuning.
 - [Nozzle wear and cleaning](print-quality/nozzle-wear-and-cleaning/README.md): which filaments wear nozzles, how wear shows up in prints, cold pulls, and rescuing a dirty nozzle.
 - [Arc overhangs](print-quality/arc-overhangs/README.md): print flat overhangs into thin air with self-supporting arcs, and how to stop them warping.
 - [Calibration that matters](print-quality/calibration-that-matters/README.md): why calibration cubes mislead, measuring size and skew properly, per-material shrinkage, extruder tension, blobs and warping.
