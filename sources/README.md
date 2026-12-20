@@ -22,6 +22,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | 2026-12-20 | @dancrafted_ | [No-layer-line box, printed flat and folded](instagram/2026-12-20-dancrafted-folded-no-layer-line-box.md) | [Folded flat prints guide](../techniques/design-for-printing/folded-flat-prints/README.md) |
 | 2026-12-20 | @sovynx3d | [Editing an STL vs a STEP](instagram/2026-12-20-sovynx3d-editing-stl-vs-step.md) | [STEP vs STL and arc fitting guide](../techniques/slicer-settings/step-vs-stl-and-arc-fitting/README.md) |
 | 2026-12-20 | @sovynx3d | [Scarf seam and ironing](instagram/2026-12-20-sovynx3d-scarf-seam-and-ironing.md) | [Scarf seams and ironing guide](../techniques/print-quality/scarf-seams-and-ironing/README.md) |
+| 2026-12-20 | @sovynx3d | [Clean 100 mm bridges](instagram/2026-11-30-sovynx3d-bridging.md) | [Bridging guide](../techniques/print-quality/bridging/README.md) |
 
 ## Web
 
