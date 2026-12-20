@@ -8,7 +8,8 @@ sources:
   - ../../../sources/youtube/2017-07-04-cnc-kitchen-modeling-threads-fusion.md
   - ../../../sources/youtube/2019-06-29-cnc-kitchen-pla-gear-after-2-years.md
   - ../../../sources/youtube/2017-04-07-cnc-kitchen-gear-repair.md
-updated: 2026-12-19
+  - ../../../sources/instagram/2026-12-20-sovynx3d-thread-xy-compensation.md
+updated: 2026-12-20
 ---
 
 # Printed threads and gears: modeling, fit and materials
@@ -40,6 +41,23 @@ Fusion's modeled threads already include a small clearance, but your printer and
 - **Small threads need thin layers**, 0.1 mm or less. Use variable layer height so only the threaded zone is printed fine.
 - **Print the axis upright** so each turn of the thread is built from layers, not from a drooping overhang. (This is also the strong direction for threads; see the inserts guide.)
 - **PLA is the easiest** for threads: it handles overhangs well and is easy to clean up. A tight thread may need force for the first few turns while it wears in, and you can chase a printed thread with a normal tap.
+
+### Or fix the fit in the slicer
+
+![Diagram: hole compensation enlarges the nut's hole, contour compensation shrinks the bolt's outline](images/xy-compensation-threads.svg)
+
+If a downloaded screw and nut bind and you can't (or don't want to) edit the model, Bambu Studio can open up the fit for you. Go to **Process › Quality › Precision**:
+
+- **X-Y hole compensation +0.1 mm:** enlarges every closed hole, such as the nut's threaded bore. Outer outlines don't change.
+- **X-Y contour compensation −0.1 mm:** shrinks the outer outline, such as the screw's threads. Holes stay the same.
+
+Both values apply **per side**. Bambu's own example: +0.1 mm contour turns a 5 × 6 mm part into 5.2 × 6.2 mm. So this pair adds about 0.4 mm of diametral clearance. Re-slice the same file and test.
+
+Caveats:
+
+- **It changes every part on the plate.** Contour −0.1 mm makes *all* outer dimensions 0.2 mm smaller, and hole +0.1 mm opens *all* holes. If other parts must stay to size, put the screw and nut on their own plate, or apply the change only to those objects with per-object settings in the object list.
+- **Only closed holes count.** Compensation works layer by layer. Where a hole is open to the side on a layer, it isn't treated as a hole there, so only contour compensation applies.
+- **Fix the cause where you can.** Holes print small mainly because the nozzle drags material inward. If every hole on your printer is small, see [Accurate holes](../accurate-holes/README.md) for a test print and a printer-wide value. Modelled clearance (above) is the most predictable fix for parts you design yourself.
 
 ## Gears
 
@@ -109,3 +127,5 @@ Notes on the script:
 - CNC Kitchen, *3D printed threads: 3 ways to model them in Fusion 360* (2017): [notes](../../../sources/youtube/2017-07-04-cnc-kitchen-modeling-threads-fusion.md)
 - CNC Kitchen, *3D Printed Gear Repair with Fusion 360* (2017): [notes](../../../sources/youtube/2017-04-07-cnc-kitchen-gear-repair.md)
 - CNC Kitchen, *3D Printed PLA Gear after 2 Years? Spur Gear Tool in Fusion 360* (2019): [notes](../../../sources/youtube/2019-06-29-cnc-kitchen-pla-gear-after-2-years.md)
+- [Source notes: @sovynx3d, screw won't thread into the nut](../../../sources/instagram/2026-12-20-sovynx3d-thread-xy-compensation.md)
+- Bambu Lab wiki: [X-Y hole and contour compensation](https://wiki.bambulab.com/en/software/bambu-studio/xy-hole-contour-compensation)

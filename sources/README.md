@@ -18,6 +18,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | 2026-12-19 | @whatsmanufacturing | [ASA-CF support settings](instagram/2026-12-19-whatsmanufacturing-asa-cf-supports.md) | [Easy support removal guide](../techniques/slicer-settings/easy-support-removal/README.md) |
 | 2026-12-20 | @codigoimpresso | [Car and name illusion in the slicer](instagram/2026-12-20-codigoimpresso-car-name-illusion.md) | [Dual-view illusion guide](../techniques/design-for-printing/dual-view-illusion/README.md) |
 | 2026-12-20 | @rodrigojulianib | [Cloning objects in the slicer](instagram/2026-12-20-rodrigojulianib-clone-and-fill-plate.md) | [Batch plates guide](../techniques/slicer-settings/batch-plates-clone-and-arrange/README.md) |
+| 2026-12-20 | @sovynx3d | [Screw won't thread into the nut](instagram/2026-12-20-sovynx3d-thread-xy-compensation.md) | [Printed threads and gears guide](../techniques/design-for-printing/printed-threads-and-gears/README.md) |
 
 ## Web
 
