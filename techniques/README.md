@@ -29,6 +29,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 
 - [PLA vs PETG vs ASA/ABS](materials/pla-petg-asa-compared/README.md): strength, layer adhesion, stiffness, impact, heat and cold compared, plus how prints stack up against wood.
 - [PLA variants](materials/pla-variants/README.md): PLA+ and tough PLA tested, how colour changes strength, and foaming lightweight LW-PLA.
+- [Resin prints: curing, strength and inserts](materials/resin-prints-curing-and-inserts/README.md): heat during post-cure for about 40% more strength, how tough resin compares with FDM, and threads and glued inserts in resin parts.
 - [Engineering filaments](materials/engineering-filaments/README.md): PCTG, PC Blend and carbon-fibre nylon (PA6/PA12), including moisture, creep and annealing.
 - [Flexible filaments](materials/flexible-filaments/README.md): TPU, TPC and PEBA compared for hardness, toughness, grip and bounce, plus the DAB printing rules.
 - [Drying and storing filament](materials/drying-and-storing-filament/README.md): how hot and how long to dry, dry boxes, the AMS 2 Pro, and why used desiccant bags can make things worse.

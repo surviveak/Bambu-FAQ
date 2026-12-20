@@ -102,6 +102,9 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [IPA and strength](youtube/2020-03-28-cnc-kitchen-ipa-and-strength.md) | [Smoothing, solvents and coatings guide](../techniques/finishing/smoothing-solvents-and-coatings/README.md) |
 | 2026-12-19 | CNC Kitchen | [Solvent on every layer](youtube/2022-08-20-cnc-kitchen-solvent-every-layer.md) | [Smoothing, solvents and coatings guide](../techniques/finishing/smoothing-solvents-and-coatings/README.md) |
 | 2026-12-19 | CNC Kitchen | [Glue and carbon fibres](youtube/2019-12-21-cnc-kitchen-glue-and-carbon-fibers.md) | [Smoothing, solvents and coatings guide](../techniques/finishing/smoothing-solvents-and-coatings/README.md) |
+| 2026-12-19 | CNC Kitchen | [Curing resin prints](youtube/2024-03-09-cnc-kitchen-heat-curing-resin.md) | [Resin prints guide](../techniques/materials/resin-prints-curing-and-inserts/README.md) |
+| 2026-12-19 | CNC Kitchen | [Tough resin](youtube/2019-04-19-cnc-kitchen-tough-resin.md) | [Resin prints guide](../techniques/materials/resin-prints-curing-and-inserts/README.md) |
+| 2026-12-19 | CNC Kitchen | [Inserts in resin prints](youtube/2022-10-29-cnc-kitchen-inserts-in-resin.md) | [Resin prints guide](../techniques/materials/resin-prints-curing-and-inserts/README.md) |
 
 For YouTube, the notes are taken from the video's transcript panel and named by the video's publish date.
 
