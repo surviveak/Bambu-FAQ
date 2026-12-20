@@ -109,6 +109,7 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Curing resin prints](youtube/2024-03-09-cnc-kitchen-heat-curing-resin.md) | [Resin prints guide](../techniques/materials/resin-prints-curing-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Tough resin](youtube/2019-04-19-cnc-kitchen-tough-resin.md) | [Resin prints guide](../techniques/materials/resin-prints-curing-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts in resin prints](youtube/2022-10-29-cnc-kitchen-inserts-in-resin.md) | [Resin prints guide](../techniques/materials/resin-prints-curing-and-inserts/README.md) |
+| 2026-12-20 | @matthew.trahan | [Support fins and printfins.com](youtube/2026-09-19-support-fins-printfins.md) | [Support fins guide](../techniques/design-for-printing/support-fins/README.md) |
 
 For YouTube, the notes are taken from the video's transcript panel and named by the video's publish date.
 
