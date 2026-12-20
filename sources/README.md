@@ -24,6 +24,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | Date captured | Creator | Topic | Used in |
 |---|---|---|---|
 | 2026-12-18 | AI search answer (pasted) | [Dip-and-dry hard coatings, fact-checked](web/2026-12-18-ai-answer-dip-coatings.md) | [Hard stone or plaster finish guide](../techniques/finishing/hard-stone-finish/README.md) |
+| 2026-12-20 | v4ss3ur (Gumroad) | [Cleave Blender add-on](web/2026-12-20-cleave-blender-addon.md) | [Splitting large models guide](../techniques/design-for-printing/splitting-large-models/README.md) |
 
 ## YouTube
 
