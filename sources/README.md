@@ -88,6 +88,11 @@ CNC Kitchen coverage is planned in the [CNC Kitchen tracker](youtube/cnc-kitchen
 | 2026-12-19 | CNC Kitchen | [Why prints warp](youtube/2018-03-25-cnc-kitchen-why-prints-warp.md) | [Calibration guide](../techniques/print-quality/calibration-that-matters/README.md) |
 | 2026-12-19 | CNC Kitchen | [Inserts: cheap vs expensive](youtube/2019-12-07-cnc-kitchen-inserts-cheap-vs-expensive.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
 | 2026-12-19 | CNC Kitchen | [Helicoil vs insert vs nut](youtube/2020-05-30-cnc-kitchen-helicoil-insert-nut.md) | [Threads and inserts guide](../techniques/design-for-printing/threads-and-inserts/README.md) |
+| 2026-12-19 | CNC Kitchen | [Z anti-aliasing](youtube/2026-02-07-cnc-kitchen-z-anti-aliasing.md) | [Surface textures guide](../techniques/print-quality/surface-textures-and-non-planar/README.md) |
+| 2026-12-19 | CNC Kitchen | [BumpMesh texturing tool](youtube/2026-04-04-cnc-kitchen-bumpmesh-textures.md) | [Surface textures guide](../techniques/print-quality/surface-textures-and-non-planar/README.md) |
+| 2026-12-19 | CNC Kitchen | [BumpMesh update](youtube/2026-07-11-cnc-kitchen-bumpmesh-update.md) | [Surface textures guide](../techniques/print-quality/surface-textures-and-non-planar/README.md) |
+| 2026-12-19 | CNC Kitchen | [Embossing build plate](youtube/2025-06-24-cnc-kitchen-embossing-build-plate.md) | [Surface textures guide](../techniques/print-quality/surface-textures-and-non-planar/README.md) |
+| 2026-12-19 | CNC Kitchen | [Conical slicing](youtube/2022-11-12-cnc-kitchen-conical-slicing.md) | [Surface textures guide](../techniques/print-quality/surface-textures-and-non-planar/README.md) |
 
 For YouTube, the notes are taken from the video's transcript panel and named by the video's publish date.
 
