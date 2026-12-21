@@ -7,6 +7,7 @@ sources:
   - ../../../sources/instagram/2026-12-18-impressionado3d-easy-support-removal.md
   - ../../../sources/instagram/2026-12-19-whatsmanufacturing-asa-cf-supports.md
   - ../../../sources/instagram/2026-12-20-deep3dprint-support-gap-fixes.md
+  - ../../../sources/instagram/2026-12-20-sovynx3d-woven-support-roof.md
 updated: 2026-12-20
 ---
 
@@ -57,6 +58,27 @@ So the only change from Bambu's defaults is one extra interface layer. The reel 
 - If the defaults already release cleanly with your filament, adding a third interface layer is the cheapest improvement to try first.
 
 Carbon-fibre filaments need a hardened nozzle; the H2C and H3C ship with hardened steel (see [nozzle wear and cleaning](../../print-quality/nozzle-wear-and-cleaning/README.md)). ASA prints best in the heated chamber.
+
+## A third recipe: a woven roof (interlaced interface)
+
+Another reel uses auto **tree** supports and four changes aimed at a stiff, "woven" roof that snaps off in one piece:
+
+| Setting | Default | PLA reel | ASA-CF reel | Woven-roof reel |
+|---|---|---|---|---|
+| Top Z distance | 0.2 mm | 0.24 mm | 0.2 mm | **0.16 mm** |
+| Top interface layers | 2 | 3 | 3 | **5** |
+| Top interface spacing | 0.5 mm | 0.1 mm | 0.5 mm | **0.35 mm** |
+| Interface pattern | Default | – | – | **Rectilinear Interlaced** |
+
+![Diagram: rectilinear interface layers all run one way; interlaced layers alternate 90°](images/interface-interlaced.svg)
+
+- **Why it can work:** Rectilinear Interlaced turns each interface layer 90°. Five crossed layers make a stiff, flat roof even at medium spacing, so the part's underside is well supported. The whole roof then peels away as one sheet instead of in strands.
+- **The catch is the gap.** 0.16 mm is *smaller* than one 0.2 mm layer, which risks fusing, especially with PETG. With "independent support layer height" off, the slicer has to fit the gap to layer heights, so what prints may differ from what you typed. Check the sliced preview.
+- **Known quirks:** forum users report Interlaced falling back to plain Rectilinear with *Normal* supports in some Bambu Studio versions; it works with *Tree*. Others find Interlaced scars more than Rectilinear on their filament.
+
+**For PETG** (asked in the reel's comments): don't use 0.16 mm. Start at about **2× layer height** (0.4 mm at 0.2 mm layers), as in the table below. Or use PETG with a PLA interface or a dedicated support filament (see the multi-material option).
+
+**Easiest of all** (another commenter's point): if you can re-orient the part so the overhang disappears, do that first. See [CAD rules for FDM](../../design-for-printing/cad-rules-for-fdm/README.md) and [Support fins](../../design-for-printing/support-fins/README.md).
 
 ## If supports are still stuck, or the underside is rough
 
@@ -116,6 +138,8 @@ On a printer that can switch filaments, print **only the support interface** in 
 - [Source notes: @deep3dprint, five fixes for supports that won't come off](../../../sources/instagram/2026-12-20-deep3dprint-support-gap-fixes.md)
 - Feng et al., *Analysis of the Influencing Factors of FDM-Supported Positions for the Compressive Strength of Printing Components*, [Materials 2021, 14(14), 4008](https://www.mdpi.com/1996-1944/14/14/4008).
 - Richter & Wu, *Interfacial adhesion between dissimilar thermoplastics fabricated via material extrusion-based multi-material additive manufacturing*, Materials & Design 252 (2025) 113688.
+- [Source notes: @sovynx3d, woven support roof](../../../sources/instagram/2026-12-20-sovynx3d-woven-support-roof.md)
+- Bambu forum: [Rectilinear Interlaced with Normal supports](https://forum.bambulab.com/t/rectilinear-interlaced-broken-for-normal-supports-or-misunderstanding/259214), [interface pattern mix-ups](https://forum.bambulab.com/t/support-interface-option-bugged/35202)
 - [Bambu Lab wiki: Support](https://wiki.bambulab.com/en/software/bambu-studio/support)
 - [OrcaSlicer wiki: Support advanced settings](https://www.orcaslicer.com/wiki/print_settings/support/support_settings_advanced)
 - [Polymaker wiki: Support structures](https://wiki.polymaker.com/the-basics/3d-slicers/support-structures)
