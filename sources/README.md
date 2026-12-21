@@ -24,6 +24,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | 2026-12-20 | @sovynx3d | [Scarf seam and ironing](instagram/2026-12-20-sovynx3d-scarf-seam-and-ironing.md) | [Scarf seams and ironing guide](../techniques/print-quality/scarf-seams-and-ironing/README.md) |
 | 2026-12-20 | @sovynx3d | [Clean 100 mm bridges](instagram/2026-11-30-sovynx3d-bridging.md) | [Bridging guide](../techniques/print-quality/bridging/README.md) |
 | 2026-12-20 | @deep3dprint | [Five fixes for supports that rip the part](instagram/2026-12-20-deep3dprint-support-gap-fixes.md) | [Easy support removal guide](../techniques/slicer-settings/easy-support-removal/README.md) |
+| 2026-12-20 | @sovynx3d | [Four SolidWorks fixes](instagram/2026-12-20-sovynx3d-solidworks-print-fixes.md) | [CAD rules for FDM guide](../techniques/design-for-printing/cad-rules-for-fdm/README.md) |
 
 ## Web
 

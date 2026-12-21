@@ -28,6 +28,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 - [Dual-view illusion](design-for-printing/dual-view-illusion/README.md): one print that shows a shape from the front and a word from above. Includes a build123d example model.
 - [Concrete planters from a printed master](design-for-printing/concrete-planter-molds/README.md): silicone mold with a hanging printed core, then cast concrete through the foot.
 - [Print orientation for strength](design-for-printing/print-orientation-strength/README.md): why parts are half as strong across layers, when to tilt 45°, and how to make tilted parts print.
+- [CAD rules for FDM](design-for-printing/cad-rules-for-fdm/README.md): a design checklist: bottom chamfers, teardrop holes, clearances, fine export settings and an overhang check, for SolidWorks, Fusion and others.
 - [Accurate holes](design-for-printing/accurate-holes/README.md): why holes print small, slicer hole compensation (and its sign), polyholes, CAD offsets and heat-set insert sizing. Includes a printable hole test plate.
 
 ## Materials
