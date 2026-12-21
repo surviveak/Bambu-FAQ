@@ -6,7 +6,8 @@ slicers: [Bambu Studio, OrcaSlicer]
 sources:
   - ../../../sources/instagram/2026-12-18-impressionado3d-easy-support-removal.md
   - ../../../sources/instagram/2026-12-19-whatsmanufacturing-asa-cf-supports.md
-updated: 2026-12-19
+  - ../../../sources/instagram/2026-12-20-deep3dprint-support-gap-fixes.md
+updated: 2026-12-20
 ---
 
 # Easy support removal
@@ -69,6 +70,21 @@ Carbon-fibre filaments need a hardened nozzle; the H2C and H3C ship with hardene
 
 Change one setting at a time. The quickest way to find your numbers is a Top Z distance test plate from MakerWorld: print it once, then try removing each support.
 
+## What the evidence says about the gap
+
+A third reel (an AI-produced explainer) pulls the advice together around research and slicer documentation. Its five fixes: **gap, trees, interface, material, removal**.
+
+![Bar chart: roughness 139.5 µm at 0.08 mm gap vs 86.5 µm at 0.14 mm with 90% support; 178 vs 177 µm at 70%](images/gap-roughness-study.svg)
+
+1. **Gap: a bigger gap can mean a *smoother* underside.** This sounds backwards, but in a 2021 peer-reviewed study (PLA, 0.8 mm nozzle, 0.2 mm layers), a 0.14 mm top gap left a smoother underside than 0.08 mm under dense support. A gap that's too small partly fuses, and the strands tear off and scar the surface. At lower support density the gap made no difference. That study was mainly about compressive strength on one printer, so treat it as a hint, not a rule. Slicer guidance agrees on the direction:
+   - OrcaSlicer reserves a 0 mm gap for soluble supports.
+   - Prusa's guide suggests 50–75% of a layer.
+   - Many profiles use one full layer.
+2. **Trees: allow a bigger gap.** Tree tips touch the part in small patches, so profiles often use more gap (around 0.25–0.4 mm across slicers). A third-party G-code check reported that Bambu Studio's default *Tree* style may print the gap as a whole layer, whatever you type, while *Normal* and *Tree Slim* follow the setting. Check the sliced preview before trusting the number.
+3. **Interface and density together.** More interface layers give a flatter roof but, in OrcaSlicer's words, are "harder to peel off". Tune interface spacing and support density alongside the gap, not on their own.
+4. **Material: an interface that won't stick** (next section). The reel quotes a pull test where PLA on PLA held about 20 MPa and PLA on PETG about 0.55 MPa, tens of times weaker.
+5. **Removal: blade and glasses.** Prusa's guide notes that stuck supports can be "violently ejected" in a random direction when they let go. Wear eye protection, cut away from your hand, and use flush cutters or a deburring blade rather than prying with a knife toward your fingers.
+
 ## Multi-material option (H2C, AMS)
 
 ![Printing the support roof in a different filament](images/support-material.svg)
@@ -79,6 +95,7 @@ On a printer that can switch filaments, print **only the support interface** in 
 - When you pick a support filament, Bambu Studio offers to apply its recommended settings: 0 top Z distance, 0 interface spacing, concentric pattern, and independent support layer height off.
 - Keep **Support/raft base** on the part's filament, so you only spend support filament on the few interface layers.
 - On the H2C, give the interface filament its own Vortek hotend if you can, to cut down on purge waste.
+- **PLA and PETG don't always separate easily.** Most testing (and Bambu's own PETG-for-PLA advice) finds them weakly bonded, but a 2025 study measured PLA–PETG bonds close to the materials' own strength under its print conditions. Print a small test before trusting it on a big part. Bambu's dedicated support filaments are the safer choice.
 
 ## Quick start (PLA, 0.2 mm layers)
 
@@ -96,6 +113,9 @@ On a printer that can switch filaments, print **only the support interface** in 
 - [Source notes: @impressionado3d, support removal reel](../../../sources/instagram/2026-12-18-impressionado3d-easy-support-removal.md)
 - [Source notes: @whatsmanufacturing, ASA-CF support settings reel](../../../sources/instagram/2026-12-19-whatsmanufacturing-asa-cf-supports.md)
 - [Bambu Studio base process profile (default support values)](https://github.com/bambulab/BambuStudio/blob/master/resources/profiles/BBL/process/fdm_process_common.json)
+- [Source notes: @deep3dprint, five fixes for supports that won't come off](../../../sources/instagram/2026-12-20-deep3dprint-support-gap-fixes.md)
+- Feng et al., *Analysis of the Influencing Factors of FDM-Supported Positions for the Compressive Strength of Printing Components*, [Materials 2021, 14(14), 4008](https://www.mdpi.com/1996-1944/14/14/4008).
+- Richter & Wu, *Interfacial adhesion between dissimilar thermoplastics fabricated via material extrusion-based multi-material additive manufacturing*, Materials & Design 252 (2025) 113688.
 - [Bambu Lab wiki: Support](https://wiki.bambulab.com/en/software/bambu-studio/support)
 - [OrcaSlicer wiki: Support advanced settings](https://www.orcaslicer.com/wiki/print_settings/support/support_settings_advanced)
 - [Polymaker wiki: Support structures](https://wiki.polymaker.com/the-basics/3d-slicers/support-structures)
