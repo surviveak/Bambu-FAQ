@@ -26,6 +26,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | 2026-12-20 | @deep3dprint | [Five fixes for supports that rip the part](instagram/2026-12-20-deep3dprint-support-gap-fixes.md) | [Easy support removal guide](../techniques/slicer-settings/easy-support-removal/README.md) |
 | 2026-12-20 | @sovynx3d | [Four SolidWorks fixes](instagram/2026-12-20-sovynx3d-solidworks-print-fixes.md) | [CAD rules for FDM guide](../techniques/design-for-printing/cad-rules-for-fdm/README.md) |
 | 2026-12-20 | @sovynx3d | [Woven support roof](instagram/2026-12-20-sovynx3d-woven-support-roof.md) | [Easy support removal guide](../techniques/slicer-settings/easy-support-removal/README.md) |
+| 2026-12-21 | @deep3dprint | [Silica packet in a bag](instagram/2026-12-21-deep3dprint-silica-packet-in-bag.md) | [Drying and storing filament](../techniques/materials/drying-and-storing-filament/README.md) |
 
 ## Web
 

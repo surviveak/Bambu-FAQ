@@ -9,7 +9,8 @@ sources:
   - ../../../sources/youtube/2024-10-19-cnc-kitchen-desiccant-bags.md
   - ../../../sources/youtube/2024-02-24-cnc-kitchen-solid-state-dehumidifier.md
   - ../../../sources/youtube/2018-02-02-cnc-kitchen-filament-dry-box.md
-updated: 2026-12-19
+  - ../../../sources/instagram/2026-12-21-deep3dprint-silica-packet-in-bag.md
+updated: 2026-12-21
 ---
 
 # Drying and storing filament: how, how long, and what actually works
@@ -66,6 +67,14 @@ What the 2024 tests showed:
 - **The spools hold far more water than the air.** A half-spool of PLA that sat in a 50% RH room for a year released 3.7 g, about 100× the water in the box's air. About half of that came from the **cardboard core**. So **dry first, then store**, or the spools will use up the desiccant and dampen each other.
 - **Membrane (solid-state) dehumidifiers** are the reliable, maintenance-free option. They draw about 4 W, roughly €10 a year at 24/7. But they're expensive (the big unit was €169), fragile, need a little airflow, and let moisture back in when unpowered. They also produce oxygen inside the box, which is worth thinking about. Good for a big storage box.
 
+### A packet in a bag stores; it doesn't rescue
+
+![Chart: the same desiccant reached about 30% RH in a zip freezer bag but about 10% in an airtight box](images/bag-vs-box.svg)
+
+- **Zip bags leak.** In one forum user's test the same desiccant stalled at about 30% RH in a freezer bag but reached about 10% in an airtight box within half an hour. Zip bags are semi-permeable to water vapour, so they're fine for days, not months. Use a gasketed box, or the resealable foil (Mylar) bag the spool came in.
+- **That's the air, not the filament.** A wet spool in a dry box takes a very long time to dry. A sealed bag with desiccant keeps a *dry* spool dry; a *wet* one needs the dryer. Room-temperature drying with very dry air (for example a molecular sieve, around 15% RH) does work but takes days, whereas heat takes hours (about 4–6 h for PLA and PETG).
+- **Don't trust a reading at the bottom of the scale.** Cheap round hygrometers often floor at 10% and are typically only within about ±5 points. Use them to spot a *rise*, which means it's time to regenerate.
+
 ### The desiccant-bag trap
 
 ![Chart: silica holds 26 g of water per 100 g at 50% RH but only 10 g at 20%; a box of freshly dried PLA rose from 16% to ~35% RH when a used bag was added](images/desiccant-capacity.svg)
@@ -105,5 +114,7 @@ What the 2024 tests showed:
 - CNC Kitchen, *Don't use desiccant bags unless you do this!* (2024): [notes](../../../sources/youtube/2024-10-19-cnc-kitchen-desiccant-bags.md)
 - CNC Kitchen, *Solid-state dehumidifier: the ultimate filament dry box* (2024; units from Rohsal): [notes](../../../sources/youtube/2024-02-24-cnc-kitchen-solid-state-dehumidifier.md)
 - CNC Kitchen, *Filament dry box* (2018): [notes](../../../sources/youtube/2018-02-02-cnc-kitchen-filament-dry-box.md)
+- @deep3dprint, *Silica packets and wet filament* (Instagram reel, 2026): [notes](../../../sources/instagram/2026-12-21-deep3dprint-silica-packet-in-bag.md)
+- Bambu Lab forum: [zip bags are semi-permeable; round hygrometers floor at 10%](https://forum.bambulab.com/t/help-me-understand/263930)
 - MatterHackers, [Bambu Lab H3C listing](https://www.matterhackers.com/store/l/bambu-lab-h3c-tool-changer-3d-printer/sk/M5M56N3J) (AMS 3H drying up to 85 °C).
 - Bambu Lab Wiki, [AMS 2 Pro for drying](https://wiki.bambulab.com/en/ams-2-pro/ams-2-pro-for-drying-in-x1-p1-series) (65 °C limit, PLA 45–55 °C for 6–8 h).
