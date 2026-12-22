@@ -49,6 +49,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 - [Easy support removal](slicer-settings/easy-support-removal/README.md): support settings that release cleanly without wrecking the underside, an ASA-CF recipe, plus the multi-material interface trick.
 - [Batch plates: clone, fill and arrange](slicer-settings/batch-plates-clone-and-arrange/README.md): fill a plate or make an exact number of copies, pick a safe spacing, and protect a big production plate.
 - [STEP vs STL, and what arc fitting really does](slicer-settings/step-vs-stl-and-arc-fitting/README.md): why STEP imports print smoother curves, how fine an STL needs to be, when G2/G3 arcs actually help, and why STEP or parametric files are far easier to edit.
+- [Reducing multicolour purge waste](slicer-settings/reducing-purge-waste/README.md): copies per plate, flush objects, flushing volumes, H2C/H3C hotend mapping.
 
 ## Finishing
 

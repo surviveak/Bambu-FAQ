@@ -64,6 +64,7 @@ A full plate means one failure can cost hours and a lot of filament. Comments on
 
 ## Related
 
+- [Reducing multicolour purge waste](../reducing-purge-waste/README.md): why more copies per plate cut purge per part.
 - [Easy support removal](../easy-support-removal/README.md)
 - [Flow rate and fast printing](../flow-rate-and-fast-printing/README.md)
 - [Calibration that matters](../../print-quality/calibration-that-matters/README.md)
