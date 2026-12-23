@@ -30,6 +30,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 - [Print orientation for strength](design-for-printing/print-orientation-strength/README.md): why parts are half as strong across layers, when to tilt 45°, and how to make tilted parts print.
 - [CAD rules for FDM](design-for-printing/cad-rules-for-fdm/README.md): a design checklist: bottom chamfers, teardrop holes, clearances, fine export settings and an overhang check, for SolidWorks, Fusion and others.
 - [Accurate holes](design-for-printing/accurate-holes/README.md): why holes print small, slicer hole compensation (and its sign), polyholes, CAD offsets and heat-set insert sizing. Includes a printable hole test plate.
+- [Print-in-place hinges that move](design-for-printing/print-in-place-hinges/README.md): the contour-compensation fix, design clearances, orientation.
 
 ## Materials
 

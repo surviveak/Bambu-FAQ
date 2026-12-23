@@ -29,6 +29,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | 2026-12-21 | @deep3dprint | [Silica packet in a bag](instagram/2026-12-21-deep3dprint-silica-packet-in-bag.md) | [Drying and storing filament](../techniques/materials/drying-and-storing-filament/README.md) |
 | 2026-12-22 | @sovynx3d | [Purge waste fixes](instagram/2026-12-22-sovynx3d-purge-waste-fixes.md) | [Reducing purge waste](../techniques/slicer-settings/reducing-purge-waste/README.md) |
 | 2026-12-22 | @makerexplained | [Bulging corners, five fixes](instagram/2026-12-22-makerexplained-bulging-corners.md) | [Calibration that matters](../techniques/print-quality/calibration-that-matters/README.md) |
+| 2026-12-23 | @printpal.makes | [Fused print-in-place hinge fix](instagram/2026-12-23-printpal-print-in-place-contour-fix.md) | [Print-in-place hinges](../techniques/design-for-printing/print-in-place-hinges/README.md) |
 
 ## Web
 
