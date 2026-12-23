@@ -5,7 +5,8 @@ printers: [H2C, H3C, any]
 slicers: [Bambu Studio, OrcaSlicer]
 sources:
   - ../../../sources/instagram/2026-12-20-sovynx3d-scarf-seam-and-ironing.md
-updated: 2026-12-20
+  - ../../../sources/instagram/2026-12-23-elirstudio-seam-zits.md
+updated: 2026-12-23
 ---
 
 # Scarf seams and ironing: hide the Z seam, smooth flat tops
@@ -36,6 +37,19 @@ A **scarf seam** spreads the joint out. The loop starts low and ramps up to full
 - Set **seam position** to *Aligned* (or paint the seam) so the scarf lands where you choose.
 - On some filaments the blended band shows as a faint smudge instead of a line. That's normal, and usually far less visible than a seam.
 - OrcaSlicer exposes more scarf controls, such as scarf flow and wipe before the outer loop. If Bambu Studio's options aren't enough for a product you print often, compare the two.
+
+## Zits: blobs at the seam
+
+Every wall is a loop that starts and stops somewhere, and that's the seam. As the nozzle brakes for the stop, the melt is still under pressure and keeps flowing, so a little plastic lands late and piles up into a bump. Fix it in this order:
+
+1. **Calibrate pressure advance** (Bambu: Flow Dynamics) for every filament. This is the root cause; see [Calibration that matters](../calibration-that-matters/README.md#bulging-or-dented-corners-five-checks).
+2. **Choose where the seam goes.** Use *Aligned* or *Back*, or paint it into a corner (Bambu Studio's seam painting has a *Vertical* option for straight lines). **Random doesn't remove zits, it scatters them:** 150 layers means 150 bumps across the visible face. Bambu's own wiki says random seams are the most common cause of dots on a print.
+3. **Leave a seam gap and wipe.** *Seam gap* (Quality › Seam) stops extrusion slightly early, leaving a small gap that the leftover pressure fills. The reel suggests about 10% of the nozzle diameter. A wipe at the end of the outer wall moves inward so any ooze lands inside the part. OrcaSlicer calls this *Wipe on loops*. Results vary by printer: some X1C users got their best seams with a 0% gap once pressure advance was calibrated.
+4. **Slow the outer wall.** Halving the speed roughly halves the pressure built up in the nozzle, so there's less to dump at the stop.
+
+![Diagram: random seams scatter one zit per layer across the face; aligned or back seams stack them in one line; a painted seam hides them in a corner](images/seam-placement.svg)
+
+**Bumps all over the surface, not just at seams,** with popping, steam or fuzzy walls, are usually **wet filament**. Dry it first; see [Drying and storing filament](../../materials/drying-and-storing-filament/README.md).
 
 ## Ironing: smooth flat tops
 
@@ -68,6 +82,8 @@ The top layer is a set of rounded lines, so flat tops show stripes in raking lig
 
 ## Sources
 
+- @elir.studio, *Seam zits* (Instagram reel, 2026): [notes](../../../sources/instagram/2026-12-23-elirstudio-seam-zits.md)
+- Bambu Lab Wiki, [Seam](https://wiki.bambulab.com/en/software/bambu-studio/Seam) and [Dots on the print](https://wiki.bambulab.com/en/knowledge-sharing/dots-on-the-print)
 - [Source notes: @sovynx3d, scarf seam and ironing](../../../sources/instagram/2026-12-20-sovynx3d-scarf-seam-and-ironing.md)
 - Bambu Lab wiki: [Seam](https://wiki.bambulab.com/en/software/bambu-studio/Seam), [Ironing](https://wiki.bambulab.com/en/software/bambu-studio/parameter/ironing), [Bambu Studio 1.9.1 release notes](https://wiki.bambulab.com/en/software/bambu-studio/release/release-note-1-9-1).
 - OrcaSlicer wiki: [Seam settings](https://www.orcaslicer.com/wiki/print_settings/quality/quality_settings_seam), [Ironing](https://www.orcaslicer.com/wiki/print_settings/quality/quality_settings_ironing).

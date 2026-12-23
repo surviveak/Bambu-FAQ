@@ -30,6 +30,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | 2026-12-22 | @sovynx3d | [Purge waste fixes](instagram/2026-12-22-sovynx3d-purge-waste-fixes.md) | [Reducing purge waste](../techniques/slicer-settings/reducing-purge-waste/README.md) |
 | 2026-12-22 | @makerexplained | [Bulging corners, five fixes](instagram/2026-12-22-makerexplained-bulging-corners.md) | [Calibration that matters](../techniques/print-quality/calibration-that-matters/README.md) |
 | 2026-12-23 | @printpal.makes | [Fused print-in-place hinge fix](instagram/2026-12-23-printpal-print-in-place-contour-fix.md) | [Print-in-place hinges](../techniques/design-for-printing/print-in-place-hinges/README.md) |
+| 2026-12-23 | @elir.studio | [Seam zits](instagram/2026-12-23-elirstudio-seam-zits.md) | [Scarf seams and ironing](../techniques/print-quality/scarf-seams-and-ironing/README.md) |
 
 ## Web
 
