@@ -9,7 +9,8 @@ sources:
   - ../../../sources/youtube/2021-10-09-cnc-kitchen-fixed-ugly-layers.md
   - ../../../sources/youtube/2020-01-18-cnc-kitchen-got-rid-of-blobs.md
   - ../../../sources/youtube/2018-03-25-cnc-kitchen-why-prints-warp.md
-updated: 2026-12-19
+  - ../../../sources/instagram/2026-12-22-makerexplained-bulging-corners.md
+updated: 2026-12-22
 ---
 
 # Calibration that matters: dimensions, skew, extruder tension, blobs and warping
@@ -77,6 +78,29 @@ A Cetus printer in the tests had rough, uneven layers for two years. The usual s
 
 The cause was **an off-centre bore in the extruder drive gear**. The gear wobbled, so the amount of filament fed changed through every rotation, giving a repeating over/under-extrusion. It was spotted by running the extruder fast with G-code and watching the gear. Swapping the gear (plus a new spring-loaded idler) made the printer print "just shy of perfect".
 
+## Bulging or dented corners: five checks
+
+![Diagram: a corner with a blob means pressure advance too low; a sharp corner is right; a rounded or dented corner means it's too high](images/corner-pa.svg)
+
+The nozzle slows into every corner, but the pressure in the melt zone lags behind, so plastic keeps coming out. Work through these in order:
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| **Blobs or bulges at corners** | Pressure advance too low | Calibrate it. On Bambu printers it's called **Flow Dynamics**. |
+| **Rounded or dented corners, gaps just after them** | Pressure advance too high | Lower the value. |
+| **Walls thick everywhere, not just corners** | Flow ratio too high | Calibrate flow rate. Corners won't fix this. |
+| **Bulges only on the outer wall** | Outer wall printed fast; big slow-down at each corner | Lower the outer-wall speed (or acceleration). |
+| **Small part looks melted, especially the corners** | Layers too short to cool | More minimum layer time, or print several copies so each layer has time to cool. |
+
+On the H2C and H3C:
+
+- **Turn on Flow Dynamics calibration** in the print dialog. For a filament you know, you can also save a manual value in Calibration › Flow Dynamics › Manage results.
+- **Calibrate manually** if corners still bulge with that filament: Bambu Studio's **Calibration** tab has Flow Dynamics (pressure advance) and Flow Rate tests.
+- **Calibrate each hotend or tool separately.** Each one can need its own value, so check the result is saved against the hotend you're actually printing with.
+- **Several copies is free cooling time.** It's the same trick as in [reducing purge waste](../../slicer-settings/reducing-purge-waste/README.md).
+
+Elephant's foot can look like a bulge at the bottom corners only; see [Elephant foot](../elephant-foot/README.md).
+
 ## Random blobs on smooth walls: too many tiny moves
 
 On an Alfawise printer, even vase-mode prints had zits. The head was **stuttering**: the fine mesh produced thousands of tiny moves, more than the controller could process. Each pause let pressure build in the Bowden tube and push out a blob. (Normal seam blobs are different; wipe, coasting and retraction handle those.)
@@ -105,6 +129,8 @@ Plastic shrinks as it cools from over 200 °C. Each new layer contracts and pull
 
 ## Sources
 
+- @makerexplained, *Bulging corners: 5 fixes* (Instagram reel, 2026): [notes](../../../sources/instagram/2026-12-22-makerexplained-bulging-corners.md)
+- Bambu Lab Wiki, [Flow dynamics calibration](https://wiki.bambulab.com/en/software/bambu-studio/calibration_pa)
 - CNC Kitchen, *Calibration cubes: more harm than good?* (2024): [notes](../../../sources/youtube/2024-01-27-cnc-kitchen-calibration-cubes.md)
 - CNC Kitchen, *Everything about extruder pre-tension* (2022): [notes](../../../sources/youtube/2022-05-07-cnc-kitchen-extruder-pre-tension.md)
 - CNC Kitchen, *(How) I fixed the ugly layers on my 3D printer* (2021): [notes](../../../sources/youtube/2021-10-09-cnc-kitchen-fixed-ugly-layers.md)
