@@ -32,6 +32,7 @@ Paraphrased, timestamped notes on the videos and articles the technique guides a
 | 2026-12-23 | @printpal.makes | [Fused print-in-place hinge fix](instagram/2026-12-23-printpal-print-in-place-contour-fix.md) | [Print-in-place hinges](../techniques/design-for-printing/print-in-place-hinges/README.md) |
 | 2026-12-23 | @elir.studio | [Seam zits](instagram/2026-12-23-elirstudio-seam-zits.md) | [Scarf seams and ironing](../techniques/print-quality/scarf-seams-and-ironing/README.md) |
 | 2026-12-28 | @rawmechatronics | [Calibrated with a document scanner](instagram/2026-12-28-rawmechatronics-scanner-calibration.md) | [Calibrating with a flatbed scanner](../techniques/print-quality/scanner-calibration/README.md) |
+| 2026-12-28 | @hen3drik | [Electroplated cosplay crown](instagram/2026-12-28-hen3drik-electroplated-crown.md) | [Electroplating 3D prints](../techniques/finishing/electroplating-3d-prints/README.md) |
 
 ## Web
 
