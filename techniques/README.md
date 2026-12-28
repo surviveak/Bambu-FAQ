@@ -14,6 +14,7 @@ One guide per technique or problem. Each guide lives in its own folder with its 
 - [Surface textures and non-planar tricks](print-quality/surface-textures-and-non-planar/README.md): Z anti-aliasing for smooth top surfaces, displacement textures instead of fuzzy skin, conical slicing for supportless overhangs, and embossed build plates.
 - [Layer adhesion: temperature, cooling, speed and chamber](print-quality/layer-adhesion/README.md): CNC Kitchen's test data on the four settings that make layers bond, with a recipe per material.
 - [Elephant foot](print-quality/elephant-foot/README.md): lip at the base of prints. Five fixes, with diagrams and an animation.
+- [Calibrating with a flatbed scanner (TrueToSize)](print-quality/scanner-calibration/README.md): scan single-line tests at 1200 dpi to measure extruder slip, flow, pressure advance (Klipper).
 
 ## Design for printing
 

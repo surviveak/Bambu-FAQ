@@ -122,6 +122,7 @@ Plastic shrinks as it cools from over 200 °C. Each new layer contracts and pull
 
 ## Related
 
+- [Calibrating with a flatbed scanner](../scanner-calibration/README.md): measure flow and extruder slip from a scan (Klipper).
 - [Elephant foot](../elephant-foot/README.md)
 - [Accurate holes](../../design-for-printing/accurate-holes/README.md)
 - [Flow rate and fast printing](../../slicer-settings/flow-rate-and-fast-printing/README.md)
