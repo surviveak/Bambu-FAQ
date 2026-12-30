@@ -5,7 +5,8 @@ printers: [any]
 slicers: [Bambu Studio, OrcaSlicer, PrusaSlicer]
 sources:
   - ../../../sources/youtube/2025-10-26-cnc-kitchen-print-orientation.md
-updated: 2026-12-19
+  - ../../../sources/instagram/2026-12-30-rawmechatronics-print-orientation-tool.md
+updated: 2026-12-30
 ---
 
 # Print orientation for strength
@@ -54,6 +55,34 @@ Two takeaways:
 | Corner bracket | One arm always weak | One arm always weak | **On its tip, tilted**: the weakest arm gets stronger, the others lose a little |
 | Vacuum hose adapter | Most support, can split | Layers across the load at the stress point | **45°**: about 30% stronger layers, not aligned with the stress points |
 
+## Let a tool work it out: Print Orientation
+
+A free browser tool, **[Print Orientation](https://rawmechatronics.com/tools/print-orientation/)** (open source, MIT, [code on GitHub](https://github.com/RawMechatronicsOrg/3d-printing-tools/tree/main/print-orientation)), does this trade-off for you. Nothing to install; your STL is processed in the browser.
+
+1. **Open STL.** Or start with one of the examples: a wall hook, a sensor mount, a bar mount.
+2. **Mark where it's held** (*Held*: e.g. the screw holes) and **where it's loaded** (*Pulled*), then set the force direction with the arrow.
+3. **Let it run.** It tries about 1,400 ways to lay the part on the bed (every flat side plus 700 directions over a hemisphere, both ends of each). One run took 11–24 seconds on a desktop.
+4. **Read the results:**
+   - **Up to three options:** *strongest layers*, *fewest supports*, and one *in between* if there's a good one. Each shows how well the layers hold (relative to the strongest option) and an estimated support volume.
+   - **A chart of every direction tried**, plus a heat map of where layers are pulled apart.
+   - **By hand:** turn the part with its rings to try your own orientation.
+5. **Download STL this way up**, import it into Bambu Studio, and **check it there**: supports, bed contact, seams.
+
+![Chart: each orientation plotted by support volume against layer strength; the wall hook on its side holds 100% with 11.2 cm³ of supports, on its back 23% with 4.1 cm³](images/strength-vs-supports.svg)
+
+**How it judges strength:** it runs a simple finite-element (voxel) stress model of your load, then measures how hard each layer is pulled apart across the build direction. The weakest layer decides. Supports are estimated under every surface that faces down and leans more than 50° from vertical.
+
+**What it doesn't know** (from the author's own list):
+
+- **The percentages come from a model.** No part designed with it has been tested to failure, and it doesn't predict the breaking load; it only compares orientations.
+- **It treats the part as solid plastic.** Infill, walls and line direction inside a layer aren't modelled, and only pull across layers counts, not shear.
+- **The support estimate is approximate.** Bambu Studio may generate more or less, and whether you can actually remove them is up to you.
+- **Results within about 10% of each other are effectively equal.**
+
+**On the H2C and H3C:** Bambu Studio's auto-orient aims for a stable, low-support placement, not strength. For a bracket, hook or clip that will carry load, run it through this tool first, then fine-tune the tilt and supports in the slicer.
+
+**From the command line:** the same code runs in Python with `numpy`, `scipy` and `matplotlib` (`python orient.py part.stl --hold … --pull … --force …`), and takes setup files with several loads. The browser version can't read setup files. *This guide was written from the tool, its README and a trial of the built-in wall-hook example; I haven't run the Python version.*
+
 ## Getting a tilted part to print
 
 ![Cutting a flat and adding a brim](images/tilted-print-tricks.svg)
@@ -81,6 +110,8 @@ Export the STL **in the orientation it should be printed**, so people who downlo
 
 ## Sources
 
+- @rawmechatronics, *Print Orientation* (Instagram reel, 2026): [notes](../../../sources/instagram/2026-12-30-rawmechatronics-print-orientation-tool.md)
+- Raw Mechatronics, [Print Orientation tool](https://rawmechatronics.com/tools/print-orientation/) and [README](https://github.com/RawMechatronicsOrg/3d-printing-tools/tree/main/print-orientation)
 - [Source notes: CNC Kitchen, Stop Printing Flat](../../../sources/youtube/2025-10-26-cnc-kitchen-print-orientation.md)
 - [CNC Kitchen video on YouTube](https://www.youtube.com/watch?v=7aJ4dDyyf20)
 
